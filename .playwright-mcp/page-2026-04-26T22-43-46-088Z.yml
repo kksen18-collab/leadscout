@@ -1,0 +1,58 @@
+- generic [ref=e2]:
+  - generic:
+    - navigation "Primary"
+  - main [ref=e6]:
+    - generic [ref=e8]:
+      - link "Indeed Home" [ref=e10] [cursor=pointer]:
+        - /url: https://www.indeed.com/
+        - img [ref=e11]
+      - generic [ref=e14]:
+        - heading "To see more than one page of jobs, create an account or sign in" [level=1] [ref=e16]
+        - generic [ref=e17]:
+          - button "Continue with Google" [ref=e19] [cursor=pointer]:
+            - img [ref=e20]
+            - generic [ref=e25]: Continue with Google
+          - button "Continue with Apple" [ref=e27] [cursor=pointer]:
+            - img [ref=e28]
+            - generic [ref=e30]: Continue with Apple
+          - button "Continue with email" [ref=e32] [cursor=pointer]:
+            - generic [ref=e33]: Continue with email
+        - generic [ref=e36]:
+          - text: By clicking any of the ‘Continue’ options below, you understand and agree to Indeed's
+          - link "Terms (Opens in a new window)" [ref=e37] [cursor=pointer]:
+            - /url: https://www.indeed.com/legal?hl=en&co=US#tos
+            - text: Terms
+          - text: . You also acknowledge our
+          - link "Cookie (Opens in a new window)" [ref=e38] [cursor=pointer]:
+            - /url: https://www.indeed.com/legal?hl=en&co=US#CP
+            - text: Cookie
+          - text: and
+          - link "Privacy (Opens in a new window)" [ref=e39] [cursor=pointer]:
+            - /url: https://www.indeed.com/legal?hl=en&co=US#PP
+            - text: Privacy
+          - text: policies.
+        - link "Go home" [ref=e40] [cursor=pointer]:
+          - /url: https://www.indeed.com/
+          - img [ref=e41]
+          - text: Go home
+  - contentinfo [ref=e47]:
+    - generic [ref=e48]:
+      - list
+      - list [ref=e49]:
+        - listitem [ref=e50]: © 2026 Indeed
+        - listitem [ref=e51]:
+          - link "Your Privacy Choices" [ref=e53] [cursor=pointer]:
+            - /url: https://www.indeed.com/legal/ccpa-dns?hl=en
+            - text: Your Privacy Choices
+            - img [ref=e55]
+        - listitem [ref=e60]:
+          - link "Accessibility at Indeed" [ref=e62] [cursor=pointer]:
+            - /url: https://www.indeed.com/esg/accessibility?hl=en
+        - listitem [ref=e63]:
+          - link "Privacy Center and Ad Choices" [ref=e65] [cursor=pointer]:
+            - /url: https://hrtechprivacy.com/brands/indeed#privacypolicy
+        - listitem [ref=e66]:
+          - link "Terms" [ref=e68] [cursor=pointer]:
+            - /url: https://www.indeed.com/legal?hl=en
+      - list:
+        - listitem

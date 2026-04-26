@@ -1,0 +1,78 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - paragraph [ref=e4]: Get new remote AI jobs sent to
+    - textbox "Type your email..." [ref=e5]
+    - generic [ref=e6] [cursor=pointer]: Subscribe
+    - generic [ref=e7] [cursor=pointer]: ×
+  - generic [ref=e8]:
+    - link "Health insurance" [ref=e10] [cursor=pointer]:
+      - /url: /nomad-health-individual
+    - link "Post a job →" [ref=e11] [cursor=pointer]:
+      - /url: /hire-remotely?discount_code=e920567a88929023fcaa31c852690d37&ref=top
+    - link "Log in" [ref=e12] [cursor=pointer]:
+      - /url: /login
+  - generic [ref=e14]:
+    - 'link "👉 Hiring for a Remote AI position? Claim your 10% discount and post a job on the 🏆 #1 Remote Jobs board." [ref=e15] [cursor=pointer]':
+      - /url: /hire-remotely?discount_code=e920567a88929023fcaa31c852690d37&ref=center
+      - paragraph [ref=e16]: 👉 Hiring for a Remote AI position?
+      - generic [ref=e17]: Claim your 10% discount
+      - text: "and post a job on the 🏆 #1 Remote Jobs board."
+    - table [ref=e19]:
+      - rowgroup [ref=e20]:
+        - row "💵 Salary 🎪 Benefits 🦴 Sort by 🤖 AI Remove this filter ❌ Clear 12 results" [ref=e21]:
+          - columnheader "💵 Salary 🎪 Benefits 🦴 Sort by 🤖 AI Remove this filter ❌ Clear 12 results" [ref=e22]:
+            - img [ref=e24]
+            - textbox "🔍 Search" [ref=e27]
+            - textbox "🌏 Location" [ref=e29]
+            - generic [ref=e31]: 💵 Salary
+            - generic [ref=e33]: 🎪 Benefits
+            - combobox [ref=e34]:
+              - option "🦴 Sort by" [selected]
+              - option "🆕 Latest jobs"
+              - option "💵 Highest paid"
+              - option "👀 Most viewed"
+              - option "✅ Most applied"
+              - option "🔥 Hottest"
+              - option "🎪 Most benefits"
+            - generic [ref=e35]:
+              - generic [ref=e36]:
+                - text: 🤖 AI
+                - img "Remove this filter" [ref=e37]
+              - generic [ref=e38]: ❌ Clear 12 results
+      - rowgroup [ref=e39]:
+        - row [ref=e40] [cursor=pointer]:
+          - cell [ref=e41]
+        - row [ref=e42]:
+          - cell [ref=e43]
+        - row [ref=e44] [cursor=pointer]:
+          - cell [ref=e45]
+        - row [ref=e46]:
+          - cell [ref=e47]
+        - row [ref=e48] [cursor=pointer]:
+          - cell [ref=e49]
+        - row [ref=e50]:
+          - cell [ref=e51]
+        - row [ref=e52] [cursor=pointer]:
+          - cell [ref=e53]
+        - row [ref=e54]:
+          - cell [ref=e55]
+        - row [ref=e56] [cursor=pointer]:
+          - cell [ref=e57]
+        - row [ref=e58]:
+          - cell [ref=e59]
+        - row [ref=e60] [cursor=pointer]:
+          - cell [ref=e61]
+        - row [ref=e62]:
+          - cell [ref=e63]
+        - row [ref=e64] [cursor=pointer]:
+          - cell [ref=e65]
+        - row [ref=e66]:
+          - cell [ref=e67]
+        - row [ref=e68] [cursor=pointer]:
+          - cell [ref=e69]
+        - row [ref=e70]:
+          - cell [ref=e71]
+        - row [ref=e72] [cursor=pointer]:
+          - cell [ref=e73]
+        - row [ref=e74]:
+          - cell [ref=e75]

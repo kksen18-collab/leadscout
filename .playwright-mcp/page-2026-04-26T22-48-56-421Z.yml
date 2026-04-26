@@ -1,0 +1,1939 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - link "Built In Logo" [ref=e6] [cursor=pointer]:
+        - /url: /
+        - img "Built In Logo" [ref=e7]
+      - generic [ref=e8]:
+        - generic [ref=e9]:
+          - button "search button" [ref=e10] [cursor=pointer]:
+            - generic [ref=e11]: 
+          - text: 
+        - button "For Employers" [disabled] [ref=e13] [cursor=pointer]
+        - generic [ref=e14]:
+          - link "Join" [ref=e16] [cursor=pointer]:
+            - /url: /auth/signup?destination=%2fjobs%3fq%3dartificial%2520intelligence%26location%3dUnited%2520States
+          - link "Log In" [ref=e19] [cursor=pointer]:
+            - /url: /auth/login?destination=%2fjobs%3fq%3dartificial%2520intelligence%26location%3dUnited%2520States
+    - navigation [ref=e20]:
+      - navigation [ref=e23]:
+        - menu [ref=e24]:
+          - menuitem "Jobs" [ref=e25]:
+            - link "Jobs" [ref=e26] [cursor=pointer]:
+              - /url: /jobs
+          - menuitem "Companies" [ref=e27]:
+            - link "Companies" [ref=e28] [cursor=pointer]:
+              - /url: /companies
+          - menuitem "Remote" [ref=e29]:
+            - link "Remote" [ref=e30] [cursor=pointer]:
+              - /url: /jobs/remote
+          - menuitem "Articles" [ref=e31]:
+            - link "Articles" [ref=e32] [cursor=pointer]:
+              - /url: /tech-topics
+          - menuitem "Salaries" [ref=e33]:
+            - link "Salaries" [ref=e34] [cursor=pointer]:
+              - /url: /salaries
+          - menuitem "Best Places To Work" [ref=e35]:
+            - link "Best Places To Work" [ref=e36] [cursor=pointer]:
+              - /url: https://builtin.com/awards/us/2026/best-places-to-work
+          - menuitem "Job Application Tracker" [ref=e37]:
+            - link "Job Application Tracker" [ref=e39] [cursor=pointer]:
+              - /url: /auth/login?destination=%2fhome%23application-tracker-section
+              - generic [ref=e40]: 
+              - text: Job Application Tracker
+  - main [ref=e42]:
+    - generic [ref=e43]:
+      - generic [ref=e48]:
+        - generic [ref=e49]: Get the job you really want.
+        - generic [ref=e50]:
+          - generic [ref=e52]:
+            - textbox "Job Title, Company or Keyword" [ref=e53]
+            - generic: Job Title, Company or Keyword
+            - text: 
+            - button "Search Jobs" [ref=e54] [cursor=pointer]:
+              - generic [ref=e55]: 
+          - button "Remote / Hybrid" [ref=e57] [cursor=pointer]:
+            - generic [ref=e58]:
+              - generic [ref=e59]: 
+              - text: Remote / Hybrid
+          - generic [ref=e62]:
+            - textbox "Location" [ref=e63]:
+              - /placeholder: Select Location
+              - text: United States
+            - generic: Location
+            - button "Use Current Location" [ref=e64] [cursor=pointer]:
+              - generic [ref=e65]: 
+        - generic [ref=e66]:
+          - button "New Jobs" [ref=e68] [cursor=pointer]:
+            - text: New Jobs
+            - generic [ref=e69]: 
+          - generic [ref=e70]:
+            - button "Job Category" [ref=e71] [cursor=pointer]
+            - text:                                        
+          - text: 
+          - button "All Filters" [ref=e73] [cursor=pointer]:
+            - text: All Filters
+            - generic [ref=e74]: 
+          - button "Reset" [ref=e75] [cursor=pointer]
+          - button "Save Job Alert" [ref=e79] [cursor=pointer]:
+            - generic [ref=e80]: 
+            - generic [ref=e81]: Save Job Alert
+      - generic [ref=e84]:
+        - heading "Top Tech Jobs & Startup Jobs" [level=1] [ref=e87]
+        - generic [ref=e88]:
+          - generic [ref=e90]:
+            - generic [ref=e91]:
+              - generic [ref=e92]:
+                - img [ref=e96] [cursor=pointer]
+                - generic [ref=e98]:
+                  - link "Tapestry - Coach and Kate Spade Logo" [ref=e100] [cursor=pointer]:
+                    - /url: /company/tapestry
+                    - img "Tapestry - Coach and Kate Spade Logo" [ref=e102]
+                  - link "Tapestry - Coach and Kate Spade" [ref=e104] [cursor=pointer]:
+                    - /url: /company/tapestry
+                  - heading "Sales Associate III" [level=2] [ref=e106]:
+                    - link "Sales Associate III" [ref=e107] [cursor=pointer]:
+                      - /url: /job/sales-associate-iii/9163962
+                - generic [ref=e109]:
+                  - generic [ref=e110]:
+                    - generic [ref=e111]:
+                      - generic [ref=e112]:  12 Minutes Ago
+                      - text: 
+                    - generic [ref=e114]:
+                      - generic [ref=e116]: 
+                      - generic [ref=e117]: Hybrid
+                    - generic [ref=e118]:
+                      - generic [ref=e120]: 
+                      - generic [ref=e121]: Syracuse, NY, USA
+                  - text:  
+                - button "Collapse Button" [ref=e123] [cursor=pointer]:
+                  - generic [ref=e124]: 
+                  - text: 
+              - text:  
+            - generic [ref=e125]:
+              - generic [ref=e126]:
+                - img [ref=e130] [cursor=pointer]
+                - generic [ref=e132]:
+                  - link "Tapestry - Coach and Kate Spade Logo" [ref=e134] [cursor=pointer]:
+                    - /url: /company/tapestry
+                    - img "Tapestry - Coach and Kate Spade Logo" [ref=e136]
+                  - link "Tapestry - Coach and Kate Spade" [ref=e138] [cursor=pointer]:
+                    - /url: /company/tapestry
+                  - heading "Sales Support Associate II" [level=2] [ref=e140]:
+                    - link "Sales Support Associate II" [ref=e141] [cursor=pointer]:
+                      - /url: /job/sales-support-associate-ii/9006729
+                - generic [ref=e143]:
+                  - generic [ref=e144]:
+                    - generic [ref=e145]:
+                      - generic [ref=e146]:  Reposted 4 Hours Ago
+                      - text: 
+                    - generic [ref=e148]:
+                      - generic [ref=e150]: 
+                      - generic [ref=e151]: Hybrid
+                    - generic [ref=e152]:
+                      - generic [ref=e154]: 
+                      - generic [ref=e155]: Glendale, CA, USA
+                  - text:  
+                - button "Collapse Button" [ref=e157] [cursor=pointer]:
+                  - generic [ref=e158]: 
+                  - text: 
+              - text:  
+            - generic [ref=e159]:
+              - generic [ref=e160]:
+                - img [ref=e164] [cursor=pointer]
+                - generic [ref=e166]:
+                  - link "Tapestry - Coach and Kate Spade Logo" [ref=e168] [cursor=pointer]:
+                    - /url: /company/tapestry
+                    - img "Tapestry - Coach and Kate Spade Logo" [ref=e170]
+                  - link "Tapestry - Coach and Kate Spade" [ref=e172] [cursor=pointer]:
+                    - /url: /company/tapestry
+                  - heading "Sales Support Associate III" [level=2] [ref=e174]:
+                    - link "Sales Support Associate III" [ref=e175] [cursor=pointer]:
+                      - /url: /job/sales-support-associate-iii/9163288
+                - generic [ref=e177]:
+                  - generic [ref=e178]:
+                    - generic [ref=e179]:
+                      - generic [ref=e180]:  6 Hours Ago
+                      - text: 
+                    - generic [ref=e182]:
+                      - generic [ref=e184]: 
+                      - generic [ref=e185]: Hybrid
+                    - generic [ref=e186]:
+                      - generic [ref=e188]: 
+                      - generic [ref=e189]: Aurora, OH, USA
+                  - text:  
+                - button "Collapse Button" [ref=e191] [cursor=pointer]:
+                  - generic [ref=e192]: 
+                  - text: 
+              - text:  
+            - generic [ref=e193]:
+              - generic [ref=e194]:
+                - img [ref=e198] [cursor=pointer]
+                - generic [ref=e200]:
+                  - link "WHOOP Logo" [ref=e202] [cursor=pointer]:
+                    - /url: /company/whoop
+                    - img "WHOOP Logo" [ref=e204]
+                  - link "WHOOP" [ref=e206] [cursor=pointer]:
+                    - /url: /company/whoop
+                  - heading "Software Engineer II (Backend, Hardware Accelerate)" [level=2] [ref=e208]:
+                    - link "Software Engineer II (Backend, Hardware Accelerate)" [ref=e209] [cursor=pointer]:
+                      - /url: /job/software-engineer-ii-backend-hardware-accelerate/9163933
+                - generic [ref=e211]:
+                  - generic [ref=e212]:
+                    - generic [ref=e213]:
+                      - generic [ref=e214]:  16 Minutes Ago
+                      - text: 
+                      - generic [ref=e216]:
+                        - generic [ref=e217]: 
+                        - text: Easy Apply
+                    - generic [ref=e219]:
+                      - generic [ref=e221]: 
+                      - generic [ref=e222]: Hybrid
+                    - generic [ref=e223]:
+                      - generic [ref=e225]: 
+                      - generic [ref=e226]: Boston, MA, USA
+                  - text:  
+                - button "Collapse Button" [ref=e228] [cursor=pointer]:
+                  - generic [ref=e229]: 
+                  - text: 
+              - text: 
+            - generic [ref=e230]:
+              - generic [ref=e231]:
+                - img [ref=e235] [cursor=pointer]
+                - generic [ref=e237]:
+                  - link "WHOOP Logo" [ref=e239] [cursor=pointer]:
+                    - /url: /company/whoop
+                    - img "WHOOP Logo" [ref=e241]
+                  - link "WHOOP" [ref=e243] [cursor=pointer]:
+                    - /url: /company/whoop
+                  - heading "Manager, Business Analytics (Brand Marketing)" [level=2] [ref=e245]:
+                    - link "Manager, Business Analytics (Brand Marketing)" [ref=e246] [cursor=pointer]:
+                      - /url: /job/manager-business-analytics-brand-marketing/8755894
+                - generic [ref=e248]:
+                  - generic [ref=e249]:
+                    - generic [ref=e250]:
+                      - generic [ref=e251]:  Reposted 22 Hours Ago
+                      - text: 
+                      - generic [ref=e253]:
+                        - generic [ref=e254]: 
+                        - text: Easy Apply
+                    - generic [ref=e256]:
+                      - generic [ref=e258]: 
+                      - generic [ref=e259]: Hybrid
+                    - generic [ref=e260]:
+                      - generic [ref=e262]: 
+                      - generic [ref=e263]: Boston, MA, USA
+                  - text:  
+                - button "Collapse Button" [ref=e265] [cursor=pointer]:
+                  - generic [ref=e266]: 
+                  - text: 
+              - text: 
+            - generic [ref=e267]:
+              - generic [ref=e268]:
+                - img [ref=e272] [cursor=pointer]
+                - generic [ref=e274]:
+                  - link "WHOOP Logo" [ref=e276] [cursor=pointer]:
+                    - /url: /company/whoop
+                    - img "WHOOP Logo" [ref=e278]
+                  - link "WHOOP" [ref=e280] [cursor=pointer]:
+                    - /url: /company/whoop
+                  - heading "Visual Merchandising Operations Manager" [level=2] [ref=e282]:
+                    - link "Visual Merchandising Operations Manager" [ref=e283] [cursor=pointer]:
+                      - /url: /job/visual-merchandising-operations-manager/8610258
+                - generic [ref=e285]:
+                  - generic [ref=e286]:
+                    - generic [ref=e287]:
+                      - generic [ref=e288]:  Reposted 22 Hours Ago
+                      - text: 
+                      - generic [ref=e290]:
+                        - generic [ref=e291]: 
+                        - text: Easy Apply
+                    - generic [ref=e293]:
+                      - generic [ref=e295]: 
+                      - generic [ref=e296]: Hybrid
+                    - generic [ref=e297]:
+                      - generic [ref=e299]: 
+                      - generic [ref=e300]: Boston, MA, USA
+                  - text:   
+                - button "Collapse Button" [ref=e302] [cursor=pointer]:
+                  - generic [ref=e303]: 
+                  - text: 
+              - text:  
+            - generic [ref=e304]:
+              - generic [ref=e305]:
+                - img [ref=e309] [cursor=pointer]
+                - generic [ref=e311]:
+                  - link "Spectrum Logo" [ref=e313] [cursor=pointer]:
+                    - /url: /company/spectrum-0
+                    - img "Spectrum Logo" [ref=e315]
+                  - link "Spectrum" [ref=e317] [cursor=pointer]:
+                    - /url: /company/spectrum-0
+                  - heading "Mid-Market Account Executive, Spectrum Business" [level=2] [ref=e319]:
+                    - link "Mid-Market Account Executive, Spectrum Business" [ref=e320] [cursor=pointer]:
+                      - /url: /job/mid-market-account-executive-spectrum-business/9163924
+                - generic [ref=e322]:
+                  - generic [ref=e323]:
+                    - generic [ref=e324]:
+                      - generic [ref=e325]:  17 Minutes Ago
+                      - text: 
+                    - generic [ref=e327]:
+                      - generic [ref=e329]: 
+                      - generic [ref=e330]: In-Office
+                    - generic [ref=e331]:
+                      - generic [ref=e333]: 
+                      - generic [ref=e334]: Syracuse, NY, USA
+                  - text:  
+                - button "Collapse Button" [ref=e336] [cursor=pointer]:
+                  - generic [ref=e337]: 
+                  - text: 
+              - text:  
+            - generic [ref=e338]:
+              - generic [ref=e339]:
+                - img [ref=e343] [cursor=pointer]
+                - generic [ref=e345]:
+                  - link "Spectrum Logo" [ref=e347] [cursor=pointer]:
+                    - /url: /company/spectrum-0
+                    - img "Spectrum Logo" [ref=e349]
+                  - link "Spectrum" [ref=e351] [cursor=pointer]:
+                    - /url: /company/spectrum-0
+                  - heading "Vertical Account Executive, Healthcare" [level=2] [ref=e353]:
+                    - link "Vertical Account Executive, Healthcare" [ref=e354] [cursor=pointer]:
+                      - /url: /job/vertical-account-executive-healthcare/9163923
+                - generic [ref=e356]:
+                  - generic [ref=e357]:
+                    - generic [ref=e358]:
+                      - generic [ref=e359]:  17 Minutes Ago
+                      - text: 
+                    - generic [ref=e361]:
+                      - generic [ref=e363]: 
+                      - generic [ref=e364]: In-Office
+                    - generic [ref=e365]:
+                      - generic [ref=e367]: 
+                      - generic [ref=e368]: Los Angeles, CA, USA
+                  - text:  
+                - button "Collapse Button" [ref=e370] [cursor=pointer]:
+                  - generic [ref=e371]: 
+                  - text: 
+              - text:  
+            - generic [ref=e372]:
+              - generic [ref=e373]:
+                - img [ref=e377] [cursor=pointer]
+                - generic [ref=e379]:
+                  - link "Spectrum Logo" [ref=e381] [cursor=pointer]:
+                    - /url: /company/spectrum-0
+                    - img "Spectrum Logo" [ref=e383]
+                  - link "Spectrum" [ref=e385] [cursor=pointer]:
+                    - /url: /company/spectrum-0
+                  - heading "Principal Engineer I - - Solutions Engineering" [level=2] [ref=e387]:
+                    - link "Principal Engineer I - - Solutions Engineering" [ref=e388] [cursor=pointer]:
+                      - /url: /job/principal-engineer-i-solutions-engineering/9163176
+                - generic [ref=e390]:
+                  - generic [ref=e391]:
+                    - generic [ref=e392]:
+                      - generic [ref=e393]:  6 Hours Ago
+                      - text: 
+                    - generic [ref=e395]:
+                      - generic [ref=e397]: 
+                      - generic [ref=e398]: In-Office
+                    - generic [ref=e399]:
+                      - generic [ref=e401]: 
+                      - generic [ref=e402]: Tampa, FL, USA
+                  - text:  
+                - button "Collapse Button" [ref=e404] [cursor=pointer]:
+                  - generic [ref=e405]: 
+                  - text: 
+              - text:  
+            - generic [ref=e406]:
+              - generic [ref=e407]:
+                - img [ref=e411] [cursor=pointer]
+                - generic [ref=e413]:
+                  - link "Capital One Logo" [ref=e415] [cursor=pointer]:
+                    - /url: /company/capital-one
+                    - img "Capital One Logo" [ref=e417]
+                  - link "Capital One" [ref=e419] [cursor=pointer]:
+                    - /url: /company/capital-one
+                  - heading "Manager, Brand Sponsorships & Experiential Marketing" [level=2] [ref=e421]:
+                    - link "Manager, Brand Sponsorships & Experiential Marketing" [ref=e422] [cursor=pointer]:
+                      - /url: /job/manager-brand-sponsorships-experiential-marketing/9017397
+                - generic [ref=e424]:
+                  - generic [ref=e425]:
+                    - generic [ref=e426]:
+                      - generic [ref=e427]:  Reposted 4 Hours Ago
+                      - text: 
+                    - generic [ref=e429]:
+                      - generic [ref=e431]: 
+                      - generic [ref=e432]: Hybrid
+                    - generic [ref=e433]:
+                      - generic [ref=e435]: 
+                      - tooltip "Job locations" [ref=e437] [cursor=pointer]: 2 Locations
+                  - text:  
+                - button "Collapse Button" [ref=e439] [cursor=pointer]:
+                  - generic [ref=e440]: 
+                  - text: 
+              - text:  
+            - generic [ref=e441]:
+              - generic [ref=e442]:
+                - img [ref=e446] [cursor=pointer]
+                - generic [ref=e448]:
+                  - link "Wipfli Logo" [ref=e450] [cursor=pointer]:
+                    - /url: /company/wipfli
+                    - img "Wipfli Logo" [ref=e452]
+                  - link "Wipfli" [ref=e454] [cursor=pointer]:
+                    - /url: /company/wipfli
+                  - heading "Audit Manager - Real Estate" [level=2] [ref=e456]:
+                    - link "Audit Manager - Real Estate" [ref=e457] [cursor=pointer]:
+                      - /url: /job/audit-manager-real-estate/7109455
+                - generic [ref=e459]:
+                  - generic [ref=e460]:
+                    - generic [ref=e461]:
+                      - generic [ref=e462]:  Reposted 4 Hours Ago
+                      - text: 
+                    - generic [ref=e464]:
+                      - generic [ref=e466]: 
+                      - generic [ref=e467]: Remote or Hybrid
+                    - generic [ref=e468]:
+                      - generic [ref=e470]: 
+                      - generic [ref=e471]: Denver, CO, USA
+                  - text:  
+                - button "Collapse Button" [ref=e473] [cursor=pointer]:
+                  - generic [ref=e474]: 
+                  - text: 
+              - text:  
+            - generic [ref=e475]:
+              - generic [ref=e476]:
+                - img [ref=e480] [cursor=pointer]
+                - generic [ref=e482]:
+                  - link "Wipfli Logo" [ref=e484] [cursor=pointer]:
+                    - /url: /company/wipfli
+                    - img "Wipfli Logo" [ref=e486]
+                  - link "Wipfli" [ref=e488] [cursor=pointer]:
+                    - /url: /company/wipfli
+                  - heading "Audit Manager, Manufacturing & Distribution" [level=2] [ref=e490]:
+                    - link "Audit Manager, Manufacturing & Distribution" [ref=e491] [cursor=pointer]:
+                      - /url: /job/audit-manager-manufacturing-distribution/7274788
+                - generic [ref=e493]:
+                  - generic [ref=e494]:
+                    - generic [ref=e495]:
+                      - generic [ref=e496]:  Reposted 4 Hours Ago
+                      - text: 
+                    - generic [ref=e498]:
+                      - generic [ref=e500]: 
+                      - generic [ref=e501]: Remote or Hybrid
+                    - generic [ref=e502]:
+                      - generic [ref=e504]: 
+                      - generic [ref=e505]: Madison, WI, USA
+                  - text: 
+                - button "Collapse Button" [ref=e507] [cursor=pointer]:
+                  - generic [ref=e508]: 
+                  - text: 
+              - text: 
+            - generic [ref=e509]:
+              - generic [ref=e510]:
+                - img [ref=e514] [cursor=pointer]
+                - generic [ref=e516]:
+                  - link "Wipfli Logo" [ref=e518] [cursor=pointer]:
+                    - /url: /company/wipfli
+                    - img "Wipfli Logo" [ref=e520]
+                  - link "Wipfli" [ref=e522] [cursor=pointer]:
+                    - /url: /company/wipfli
+                  - heading "Audit Manager, Manufacturing & Distribution" [level=2] [ref=e524]:
+                    - link "Audit Manager, Manufacturing & Distribution" [ref=e525] [cursor=pointer]:
+                      - /url: /job/audit-manager-manufacturing-distribution/9163577
+                - generic [ref=e527]:
+                  - generic [ref=e528]:
+                    - generic [ref=e529]:
+                      - generic [ref=e530]:  4 Hours Ago
+                      - text: 
+                    - generic [ref=e532]:
+                      - generic [ref=e534]: 
+                      - generic [ref=e535]: Remote or Hybrid
+                    - generic [ref=e536]:
+                      - generic [ref=e538]: 
+                      - generic [ref=e539]: United States
+                  - text:  
+                - button "Collapse Button" [ref=e541] [cursor=pointer]:
+                  - generic [ref=e542]: 
+                  - text: 
+              - text:  
+          - generic [ref=e544]:
+            - generic [ref=e547]:
+              - generic [ref=e548]: New
+              - heading "Cut your apply time in half." [level=2] [ref=e549]
+              - paragraph [ref=e550]:
+                - text: Use our
+                - strong [ref=e551]: AI Assistant
+                - text: to automatically fill your job applications.
+              - link "Use For Free" [ref=e552] [cursor=pointer]:
+                - /url: /auth/login?destination=%2fjobs
+                - text: Use For Free
+                - generic [ref=e553]: 
+            - img "Application Tracker Preview" [ref=e555]
+          - generic [ref=e557]:
+            - generic [ref=e558]:
+              - generic [ref=e559]:
+                - img [ref=e563] [cursor=pointer]
+                - generic [ref=e565]:
+                  - link "Micron Technology Logo" [ref=e567] [cursor=pointer]:
+                    - /url: /company/micron-technology
+                    - img "Micron Technology Logo" [ref=e569]
+                  - link "Micron Technology" [ref=e571] [cursor=pointer]:
+                    - /url: /company/micron-technology
+                  - heading "DMTS, Systems Architect" [level=2] [ref=e573]:
+                    - link "DMTS, Systems Architect" [ref=e574] [cursor=pointer]:
+                      - /url: /job/dmts-systems-architect/8905460
+                - generic [ref=e576]:
+                  - generic [ref=e577]:
+                    - generic [ref=e578]:
+                      - generic [ref=e579]:  Reposted 5 Hours Ago
+                      - text: 
+                    - generic [ref=e581]:
+                      - generic [ref=e583]: 
+                      - generic [ref=e584]: In-Office
+                    - generic [ref=e585]:
+                      - generic [ref=e587]: 
+                      - tooltip "Job locations" [ref=e589] [cursor=pointer]: 2 Locations
+                  - text:  
+                - button "Collapse Button" [ref=e591] [cursor=pointer]:
+                  - generic [ref=e592]: 
+                  - text: 
+              - text:  
+            - generic [ref=e593]:
+              - generic [ref=e594]:
+                - img [ref=e598] [cursor=pointer]
+                - generic [ref=e600]:
+                  - link "Micron Technology Logo" [ref=e602] [cursor=pointer]:
+                    - /url: /company/micron-technology
+                    - img "Micron Technology Logo" [ref=e604]
+                  - link "Micron Technology" [ref=e606] [cursor=pointer]:
+                    - /url: /company/micron-technology
+                  - heading "Senior PCVD Equipment Engineer" [level=2] [ref=e608]:
+                    - link "Senior PCVD Equipment Engineer" [ref=e609] [cursor=pointer]:
+                      - /url: /job/senior-pcvd-equipment-engineer/9156833
+                - generic [ref=e611]:
+                  - generic [ref=e612]:
+                    - generic [ref=e613]:
+                      - generic [ref=e614]:  Reposted 5 Hours Ago
+                      - text: 
+                    - generic [ref=e616]:
+                      - generic [ref=e618]: 
+                      - generic [ref=e619]: In-Office
+                    - generic [ref=e620]:
+                      - generic [ref=e622]: 
+                      - generic [ref=e623]: Boise, ID, USA
+                  - text: 
+                - button "Collapse Button" [ref=e625] [cursor=pointer]:
+                  - generic [ref=e626]: 
+                  - text: 
+              - text: 
+            - generic [ref=e627]:
+              - generic [ref=e628]:
+                - img [ref=e632] [cursor=pointer]
+                - generic [ref=e634]:
+                  - link "Micron Technology Logo" [ref=e636] [cursor=pointer]:
+                    - /url: /company/micron-technology
+                    - img "Micron Technology Logo" [ref=e638]
+                  - link "Micron Technology" [ref=e640] [cursor=pointer]:
+                    - /url: /company/micron-technology
+                  - heading "Sr. PMO Program Manager" [level=2] [ref=e642]:
+                    - link "Sr. PMO Program Manager" [ref=e643] [cursor=pointer]:
+                      - /url: /job/sr-pmo-program-manager/8879315
+                - generic [ref=e645]:
+                  - generic [ref=e646]:
+                    - generic [ref=e647]:
+                      - generic [ref=e648]:  Reposted 6 Hours Ago
+                      - text: 
+                    - generic [ref=e650]:
+                      - generic [ref=e652]: 
+                      - generic [ref=e653]: In-Office
+                    - generic [ref=e654]:
+                      - generic [ref=e656]: 
+                      - generic [ref=e657]: Boise, ID, USA
+                  - text: 
+                - button "Collapse Button" [ref=e659] [cursor=pointer]:
+                  - generic [ref=e660]: 
+                  - text: 
+              - text: 
+            - generic [ref=e661]:
+              - generic [ref=e662]:
+                - img [ref=e666] [cursor=pointer]
+                - generic [ref=e668]:
+                  - link "Inspira Financial Logo" [ref=e670] [cursor=pointer]:
+                    - /url: /company/inspira-financial
+                    - img "Inspira Financial Logo" [ref=e672]
+                  - link "Inspira Financial" [ref=e674] [cursor=pointer]:
+                    - /url: /company/inspira-financial
+                  - heading "Sr. Platform Software Engineer - AI and Innovation" [level=2] [ref=e676]:
+                    - link "Sr. Platform Software Engineer - AI and Innovation" [ref=e677] [cursor=pointer]:
+                      - /url: /job/sr-platform-software-engineer-ai-and-innovation/8897862
+                - generic [ref=e679]:
+                  - generic [ref=e680]:
+                    - generic [ref=e681]:
+                      - generic [ref=e682]:  Reposted 6 Hours Ago
+                      - text: 
+                    - generic [ref=e684]:
+                      - generic [ref=e686]: 
+                      - generic [ref=e687]: In-Office
+                    - generic [ref=e688]:
+                      - generic [ref=e690]: 
+                      - generic [ref=e691]: Chicago, IL, USA
+                  - text:  
+                - button "Collapse Button" [ref=e693] [cursor=pointer]:
+                  - generic [ref=e694]: 
+                  - text: 
+              - text:  
+            - generic [ref=e695]:
+              - generic [ref=e696]:
+                - img [ref=e700] [cursor=pointer]
+                - generic [ref=e702]:
+                  - link "Inspira Financial Logo" [ref=e704] [cursor=pointer]:
+                    - /url: /company/inspira-financial
+                    - img "Inspira Financial Logo" [ref=e706]
+                  - link "Inspira Financial" [ref=e708] [cursor=pointer]:
+                    - /url: /company/inspira-financial
+                  - heading "Sr. Product Manager- Data Warehouse (Remote)" [level=2] [ref=e710]:
+                    - link "Sr. Product Manager- Data Warehouse (Remote)" [ref=e711] [cursor=pointer]:
+                      - /url: /job/sr-product-manager-data-warehouse-remote/8878435
+                - generic [ref=e713]:
+                  - generic [ref=e714]:
+                    - generic [ref=e715]:
+                      - generic [ref=e716]:  Reposted 6 Hours Ago
+                      - text: 
+                    - generic [ref=e718]:
+                      - generic [ref=e720]: 
+                      - generic [ref=e721]: In-Office or Remote
+                    - generic [ref=e722]:
+                      - generic [ref=e724]: 
+                      - generic [ref=e725]: Chicago, IL, USA
+                  - text:  
+                - button "Collapse Button" [ref=e727] [cursor=pointer]:
+                  - generic [ref=e728]: 
+                  - text: 
+              - text:  
+            - generic [ref=e729]:
+              - generic [ref=e730]:
+                - img [ref=e734] [cursor=pointer]
+                - generic [ref=e736]:
+                  - link "Inspira Financial Logo" [ref=e738] [cursor=pointer]:
+                    - /url: /company/inspira-financial
+                    - img "Inspira Financial Logo" [ref=e740]
+                  - link "Inspira Financial" [ref=e742] [cursor=pointer]:
+                    - /url: /company/inspira-financial
+                  - heading "Health & Benefits - Project Manager (Remote)" [level=2] [ref=e744]:
+                    - link "Health & Benefits - Project Manager (Remote)" [ref=e745] [cursor=pointer]:
+                      - /url: /job/health-benefits-project-manager-remote/9162682
+                - generic [ref=e747]:
+                  - generic [ref=e748]:
+                    - generic [ref=e749]:
+                      - generic [ref=e750]:  18 Hours Ago
+                      - text: 
+                    - generic [ref=e752]:
+                      - generic [ref=e754]: 
+                      - generic [ref=e755]: In-Office or Remote
+                    - generic [ref=e756]:
+                      - generic [ref=e758]: 
+                      - generic [ref=e759]: Chicago, IL, USA
+                  - text:  
+                - button "Collapse Button" [ref=e761] [cursor=pointer]:
+                  - generic [ref=e762]: 
+                  - text: 
+              - text:  
+            - generic [ref=e763]:
+              - generic [ref=e764]:
+                - img [ref=e768] [cursor=pointer]
+                - generic [ref=e770]:
+                  - link "Boeing Logo" [ref=e772] [cursor=pointer]:
+                    - /url: /company/boeing
+                    - img "Boeing Logo" [ref=e774]
+                  - link "Boeing" [ref=e776] [cursor=pointer]:
+                    - /url: /company/boeing
+                  - heading "Associate Flying Test Bed Lab Tech" [level=2] [ref=e778]:
+                    - link "Associate Flying Test Bed Lab Tech" [ref=e779] [cursor=pointer]:
+                      - /url: /job/associate-flying-test-bed-lab-tech/9065190
+                - generic [ref=e781]:
+                  - generic [ref=e782]:
+                    - generic [ref=e783]:
+                      - generic [ref=e784]:  Reposted 6 Hours Ago
+                      - text: 
+                    - generic [ref=e786]:
+                      - generic [ref=e788]: 
+                      - generic [ref=e789]: In-Office
+                    - generic [ref=e790]:
+                      - generic [ref=e792]: 
+                      - generic [ref=e793]: Berkeley, MO, USA
+                  - text:  
+                - button "Collapse Button" [ref=e795] [cursor=pointer]:
+                  - generic [ref=e796]: 
+                  - text: 
+              - text:  
+            - generic [ref=e797]:
+              - generic [ref=e798]:
+                - img [ref=e802] [cursor=pointer]
+                - generic [ref=e804]:
+                  - link "Boeing Logo" [ref=e806] [cursor=pointer]:
+                    - /url: /company/boeing
+                    - img "Boeing Logo" [ref=e808]
+                  - link "Boeing" [ref=e810] [cursor=pointer]:
+                    - /url: /company/boeing
+                  - heading "Audio Visual Programmer (Associate, Mid-Level or Senior)" [level=2] [ref=e812]:
+                    - link "Audio Visual Programmer (Associate, Mid-Level or Senior)" [ref=e813] [cursor=pointer]:
+                      - /url: /job/audio-visual-programmer-associate-mid-level-or-senior/8682310
+                - generic [ref=e815]:
+                  - generic [ref=e816]:
+                    - generic [ref=e817]:
+                      - generic [ref=e818]:  Reposted 6 Hours Ago
+                      - text: 
+                    - generic [ref=e820]:
+                      - generic [ref=e822]: 
+                      - generic [ref=e823]: In-Office
+                    - generic [ref=e824]:
+                      - generic [ref=e826]: 
+                      - generic [ref=e827]: Herndon, VA, USA
+                  - text:  
+                - button "Collapse Button" [ref=e829] [cursor=pointer]:
+                  - generic [ref=e830]: 
+                  - text: 
+              - text:  
+            - generic [ref=e831]:
+              - generic [ref=e832]:
+                - img [ref=e836] [cursor=pointer]
+                - generic [ref=e838]:
+                  - link "Boeing Logo" [ref=e840] [cursor=pointer]:
+                    - /url: /company/boeing
+                    - img "Boeing Logo" [ref=e842]
+                  - link "Boeing" [ref=e844] [cursor=pointer]:
+                    - /url: /company/boeing
+                  - heading "Embedded Software Engineer (Mid-Level or Lead)" [level=2] [ref=e846]:
+                    - link "Embedded Software Engineer (Mid-Level or Lead)" [ref=e847] [cursor=pointer]:
+                      - /url: /job/embedded-software-engineer-mid-level-or-lead/8605728
+                - generic [ref=e849]:
+                  - generic [ref=e850]:
+                    - generic [ref=e851]:
+                      - generic [ref=e852]:  Reposted 6 Hours Ago
+                      - text: 
+                    - generic [ref=e854]:
+                      - generic [ref=e856]: 
+                      - generic [ref=e857]: In-Office
+                    - generic [ref=e858]:
+                      - generic [ref=e860]: 
+                      - generic [ref=e861]: Kirtland AFB, NM, USA
+                  - text:  
+                - button "Collapse Button" [ref=e863] [cursor=pointer]:
+                  - generic [ref=e864]: 
+                  - text: 
+              - text:  
+            - generic [ref=e865]:
+              - generic [ref=e866]:
+                - img [ref=e870] [cursor=pointer]
+                - generic [ref=e872]:
+                  - link "CarGurus Logo" [ref=e874] [cursor=pointer]:
+                    - /url: /company/cargurus
+                    - img "CarGurus Logo" [ref=e876]
+                  - link "CarGurus" [ref=e878] [cursor=pointer]:
+                    - /url: /company/cargurus
+                  - heading "Associate Business Systems Analyst" [level=2] [ref=e880]:
+                    - link "Associate Business Systems Analyst" [ref=e881] [cursor=pointer]:
+                      - /url: /job/associate-business-systems-analyst/9163311
+                - generic [ref=e883]:
+                  - generic [ref=e884]:
+                    - generic [ref=e885]:
+                      - generic [ref=e886]:  6 Hours Ago
+                      - text: 
+                    - generic [ref=e888]:
+                      - generic [ref=e890]: 
+                      - generic [ref=e891]: Hybrid
+                    - generic [ref=e892]:
+                      - generic [ref=e894]: 
+                      - generic [ref=e895]: Boston, MA, USA
+                  - text:  
+                - button "Collapse Button" [ref=e897] [cursor=pointer]:
+                  - generic [ref=e898]: 
+                  - text: 
+              - text:  
+            - generic [ref=e899]:
+              - generic [ref=e900]:
+                - img [ref=e904] [cursor=pointer]
+                - generic [ref=e906]:
+                  - link "CarGurus Logo" [ref=e908] [cursor=pointer]:
+                    - /url: /company/cargurus
+                    - img "CarGurus Logo" [ref=e910]
+                  - link "CarGurus" [ref=e912] [cursor=pointer]:
+                    - /url: /company/cargurus
+                  - heading "Associate Corporate Counsel, Labor & Employment, Litigation" [level=2] [ref=e914]:
+                    - link "Associate Corporate Counsel, Labor & Employment, Litigation" [ref=e915] [cursor=pointer]:
+                      - /url: /job/associate-corporate-counsel-labor-employment-litigation/8608377
+                - generic [ref=e917]:
+                  - generic [ref=e918]:
+                    - generic [ref=e919]:
+                      - generic [ref=e920]:  Reposted 22 Hours Ago
+                      - text: 
+                    - generic [ref=e922]:
+                      - generic [ref=e924]: 
+                      - generic [ref=e925]: Hybrid
+                    - generic [ref=e926]:
+                      - generic [ref=e928]: 
+                      - generic [ref=e929]: Boston, MA, USA
+                  - text:  
+                - button "Collapse Button" [ref=e931] [cursor=pointer]:
+                  - generic [ref=e932]: 
+                  - text: 
+              - text:  
+            - generic [ref=e933]:
+              - generic [ref=e934]:
+                - img [ref=e938] [cursor=pointer]
+                - generic [ref=e940]:
+                  - link "CarGurus Logo" [ref=e942] [cursor=pointer]:
+                    - /url: /company/cargurus
+                    - img "CarGurus Logo" [ref=e944]
+                  - link "CarGurus" [ref=e946] [cursor=pointer]:
+                    - /url: /company/cargurus
+                  - heading "Senior Financial Planning and Analysis Analyst" [level=2] [ref=e948]:
+                    - link "Senior Financial Planning and Analysis Analyst" [ref=e949] [cursor=pointer]:
+                      - /url: /job/senior-financial-planning-and-analysis-analyst/8608443
+                - generic [ref=e951]:
+                  - generic [ref=e952]:
+                    - generic [ref=e953]:
+                      - generic [ref=e954]:  Reposted 22 Hours Ago
+                      - text: 
+                    - generic [ref=e956]:
+                      - generic [ref=e958]: 
+                      - generic [ref=e959]: Hybrid
+                    - generic [ref=e960]:
+                      - generic [ref=e962]: 
+                      - generic [ref=e963]: Boston, MA, USA
+                  - text:  
+                - button "Collapse Button" [ref=e965] [cursor=pointer]:
+                  - generic [ref=e966]: 
+                  - text: 
+              - text:  
+            - generic [ref=e967]:
+              - generic [ref=e968]:
+                - img [ref=e972] [cursor=pointer]
+                - generic [ref=e974]:
+                  - link "Globe Life Logo" [ref=e976] [cursor=pointer]:
+                    - /url: /company/globe-life
+                    - img "Globe Life Logo" [ref=e978]
+                  - link "Globe Life" [ref=e980] [cursor=pointer]:
+                    - /url: /company/globe-life
+                  - heading "Customer Service Representative (Remote)" [level=2] [ref=e982]:
+                    - link "Customer Service Representative (Remote)" [ref=e983] [cursor=pointer]:
+                      - /url: /job/customer-service-representative-remote/9163287
+                - generic [ref=e985]:
+                  - generic [ref=e986]:
+                    - generic [ref=e987]:
+                      - generic [ref=e988]:  6 Hours Ago
+                      - text: 
+                    - generic [ref=e990]:
+                      - generic [ref=e992]: 
+                      - generic [ref=e993]: Remote
+                    - generic [ref=e994]:
+                      - generic [ref=e996]: 
+                      - generic [ref=e997]: USA
+                  - text: 
+                - button "Collapse Button" [ref=e999] [cursor=pointer]:
+                  - generic [ref=e1000]: 
+                  - text: 
+              - text: 
+          - generic [ref=e1001]:
+            - navigation "Articles For the Topic" [ref=e1003]:
+              - list [ref=e1004]:
+                - listitem [ref=e1005]:
+                  - generic:
+                    - generic: 
+                - listitem [ref=e1006]:
+                  - link "Go to page 1":
+                    - /url: /jobs?q=artificial%20intelligence&location=United%20States
+                    - text: "1"
+                - listitem [ref=e1007]:
+                  - link "Go to Page 2" [ref=e1008] [cursor=pointer]:
+                    - /url: /jobs?q=artificial%20intelligence&location=United%20States&page=2
+                    - text: "2"
+                - listitem [ref=e1009]:
+                  - link "Go to Page 3" [ref=e1010] [cursor=pointer]:
+                    - /url: /jobs?q=artificial%20intelligence&location=United%20States&page=3
+                    - text: "3"
+                - listitem [ref=e1011]:
+                  - link "Go to Page 4" [ref=e1012] [cursor=pointer]:
+                    - /url: /jobs?q=artificial%20intelligence&location=United%20States&page=4
+                    - text: "4"
+                - listitem [ref=e1013]:
+                  - link "Go to Page 5" [ref=e1014] [cursor=pointer]:
+                    - /url: /jobs?q=artificial%20intelligence&location=United%20States&page=5
+                    - text: "5"
+                - listitem [ref=e1015]:
+                  - generic [ref=e1016]: ...
+                - listitem [ref=e1017]:
+                  - link "Go to page 1000" [ref=e1018] [cursor=pointer]:
+                    - /url: /jobs?q=artificial%20intelligence&location=United%20States&page=1000
+                    - text: "1000"
+                - listitem [ref=e1019]:
+                  - link "Go to Next Page" [ref=e1020] [cursor=pointer]:
+                    - /url: /jobs?q=artificial%20intelligence&location=United%20States&page=2
+                    - generic [ref=e1021]: 
+            - generic [ref=e1024]:
+              - generic [ref=e1026]:
+                - img "Expert contributor network" [ref=e1028]
+                - generic [ref=e1029]: Let Your Resume Do The Work
+                - generic [ref=e1030]: Upload your resume to be matched with jobs you're a great fit for.
+              - generic [ref=e1035] [cursor=pointer]: Upload Resume
+      - generic [ref=e1036]:
+        - generic [ref=e1039]:
+          - generic [ref=e1040]:
+            - heading "Top Companies Hiring" [level=2] [ref=e1041]
+            - link "See All" [ref=e1042] [cursor=pointer]:
+              - /url: /companies
+          - generic [ref=e1043]:
+            - generic [ref=e1045]:
+              - link "Micron Technology Thumbnail" [ref=e1046] [cursor=pointer]:
+                - /url: /company/micron-technology
+                - img "Micron Technology Thumbnail" [ref=e1048]
+              - generic [ref=e1050]:
+                - text: 
+                - button [ref=e1053] [cursor=pointer]:
+                  - generic [ref=e1054]: 
+              - generic [ref=e1055]:
+                - generic [ref=e1056]:
+                  - link "Micron Technology Logo" [ref=e1057] [cursor=pointer]:
+                    - /url: /company/micron-technology
+                    - img "Micron Technology Logo" [ref=e1059]
+                  - heading "Micron Technology" [level=2] [ref=e1060]:
+                    - link "Micron Technology" [ref=e1061] [cursor=pointer]:
+                      - /url: /company/micron-technology
+                - generic [ref=e1062]: Artificial Intelligence • Hardware • Information Technology • Machine Learning
+                - generic [ref=e1063]:
+                  - generic [ref=e1064]:
+                    - generic [ref=e1066]: 
+                    - generic "Boise, ID<br/>Manassas, VA<br/>Longmont, CO<br/>Folsom, CA<br/>Milpitas, CA<br/>Madhapur, Telangana<br/>Bengaluru, Karnataka<br/> (2)<br/>Sydney<br/>Hyderabad , Telangana <br/>Ulsoor , Bengaluru" [ref=e1067] [cursor=pointer]: 12 Offices
+                  - generic [ref=e1068]:
+                    - generic [ref=e1070]: 
+                    - text: 45000 Employees
+            - generic [ref=e1072]:
+              - link "WHOOP Thumbnail" [ref=e1073] [cursor=pointer]:
+                - /url: /company/whoop
+                - img "WHOOP Thumbnail" [ref=e1075]
+              - generic [ref=e1077]:
+                - text: 
+                - button [ref=e1080] [cursor=pointer]:
+                  - generic [ref=e1081]: 
+              - generic [ref=e1082]:
+                - generic [ref=e1083]:
+                  - link "WHOOP Logo" [ref=e1084] [cursor=pointer]:
+                    - /url: /company/whoop
+                    - img "WHOOP Logo" [ref=e1086]
+                  - heading "WHOOP" [level=2] [ref=e1087]:
+                    - link "WHOOP" [ref=e1088] [cursor=pointer]:
+                      - /url: /company/whoop
+                - generic [ref=e1089]: Fitness • Hardware • Healthtech • Sports • Wearables
+                - generic [ref=e1090]:
+                  - generic [ref=e1091]:
+                    - generic [ref=e1093]: 
+                    - generic "Boston, MA<br/>" [ref=e1094] [cursor=pointer]: 2 Offices
+                  - generic [ref=e1095]:
+                    - generic [ref=e1097]: 
+                    - text: 500 Employees
+            - generic [ref=e1099]:
+              - link "Capital One Thumbnail" [ref=e1100] [cursor=pointer]:
+                - /url: /company/capital-one
+                - img "Capital One Thumbnail" [ref=e1102]
+              - generic [ref=e1104]:
+                - text: 
+                - button [ref=e1107] [cursor=pointer]:
+                  - generic [ref=e1108]: 
+              - generic [ref=e1109]:
+                - generic [ref=e1110]:
+                  - link "Capital One Logo" [ref=e1111] [cursor=pointer]:
+                    - /url: /company/capital-one
+                    - img "Capital One Logo" [ref=e1113]
+                  - heading "Capital One" [level=2] [ref=e1114]:
+                    - link "Capital One" [ref=e1115] [cursor=pointer]:
+                      - /url: /company/capital-one
+                - generic [ref=e1116]: Fintech • Machine Learning • Payments • Software • Financial Services
+                - generic [ref=e1117]:
+                  - generic [ref=e1118]:
+                    - generic [ref=e1120]: 
+                    - generic "McLean, VA<br/>Chicago, IL<br/>New York, NY<br/>Boston, MA<br/>Plano, TX<br/>Richmond, VA<br/>Atlanta, GA<br/>Philadelphia, PA<br/>San Francisco, CA<br/>Bengaluru, Karnataka<br/>Toronto, ON<br/>Mexico City<br/>Nottingham<br/>London" [ref=e1121] [cursor=pointer]: 14 Offices
+                  - generic [ref=e1122]:
+                    - generic [ref=e1124]: 
+                    - text: 55000 Employees
+            - generic [ref=e1126]:
+              - link "Wipfli Thumbnail" [ref=e1127] [cursor=pointer]:
+                - /url: /company/wipfli
+                - img "Wipfli Thumbnail" [ref=e1129]
+              - generic [ref=e1131]:
+                - text: 
+                - button [ref=e1134] [cursor=pointer]:
+                  - generic [ref=e1135]: 
+              - generic [ref=e1136]:
+                - generic [ref=e1137]:
+                  - link "Wipfli Logo" [ref=e1138] [cursor=pointer]:
+                    - /url: /company/wipfli
+                    - img "Wipfli Logo" [ref=e1140]
+                  - heading "Wipfli" [level=2] [ref=e1141]:
+                    - link "Wipfli" [ref=e1142] [cursor=pointer]:
+                      - /url: /company/wipfli
+                - generic [ref=e1143]: Cloud • Fintech • Software • Business Intelligence • Consulting • Financial Services
+                - generic [ref=e1144]:
+                  - generic [ref=e1145]:
+                    - generic [ref=e1147]: 
+                    - generic "Milwaukee, WI<br/>Philadelphia, PA<br/>Denver, CO<br/>Chicago, IL<br/>Irvine, CA<br/>Atlanta, GA<br/>Pune<br/>Bengaluru<br/>Gujarat<br/>Angeles<br/>Augusta, ME<br/>Bedford, NH<br/>Billings, MT<br/>Bozeman, MT<br/>Detroit, MI<br/>Duluth, MN<br/>Hyderabad<br/>Eau Claire, WI<br/>Great Falls, MT<br/>Green Bay, WI<br/>Havre, MT<br/>Helena, MT<br/>Idaho Falls, ID<br/>Kalispell, MT<br/>La Crosse, WI<br/>Lincolnshire, IL<br/>Loveland, CO<br/>Madison, WI<br/>Middlebury, CT<br/>Minneapolis, MN<br/>Missoula, MT<br/>Naperville, IL<br/>Radnor, PA<br/>Reston, VA<br/>Rockford, IL<br/>Scottsdale, AZ<br/>Siloam Springs, AR<br/> South Portland, ME<br/>Spokane, WA<br/>St. Charles, MO<br/>St. Louis, MO<br/>Sterling, IL<br/>Tinley Park, IL<br/>Washington, DC<br/>Wausau, WI" [ref=e1148] [cursor=pointer]: 45 Offices
+                  - generic [ref=e1149]:
+                    - generic [ref=e1151]: 
+                    - text: 3000 Employees
+            - generic [ref=e1153]:
+              - link "Tapestry - Coach and Kate Spade Thumbnail" [ref=e1154] [cursor=pointer]:
+                - /url: /company/tapestry
+                - img "Tapestry - Coach and Kate Spade Thumbnail" [ref=e1156]
+              - generic [ref=e1158]:
+                - text: 
+                - button [ref=e1161] [cursor=pointer]:
+                  - generic [ref=e1162]: 
+              - generic [ref=e1163]:
+                - generic [ref=e1164]:
+                  - link "Tapestry - Coach and Kate Spade Logo" [ref=e1165] [cursor=pointer]:
+                    - /url: /company/tapestry
+                    - img "Tapestry - Coach and Kate Spade Logo" [ref=e1167]
+                  - heading "Tapestry - Coach and Kate Spade" [level=2] [ref=e1168]:
+                    - link "Tapestry - Coach and Kate Spade" [ref=e1169] [cursor=pointer]:
+                      - /url: /company/tapestry
+                - generic [ref=e1170]: eCommerce • Fashion • Other • Retail • Sales • Wearables • Design
+                - generic [ref=e1171]:
+                  - generic [ref=e1172]:
+                    - generic [ref=e1174]: 
+                    - generic "New York, NY<br/>North Bergen, NJ<br/>Jacksonville, FL<br/>North Las Vegas, NV<br/>London<br/>Milan<br/>Alicante" [ref=e1175] [cursor=pointer]: 7 Offices
+                  - generic [ref=e1176]:
+                    - generic [ref=e1178]: 
+                    - text: 16000 Employees
+            - generic [ref=e1180]:
+              - link "Spectrum Thumbnail" [ref=e1181] [cursor=pointer]:
+                - /url: /company/spectrum-0
+                - img "Spectrum Thumbnail" [ref=e1183]
+              - generic [ref=e1185]:
+                - text: 
+                - button [ref=e1188] [cursor=pointer]:
+                  - generic [ref=e1189]: 
+              - generic [ref=e1190]:
+                - generic [ref=e1191]:
+                  - link "Spectrum Logo" [ref=e1192] [cursor=pointer]:
+                    - /url: /company/spectrum-0
+                    - img "Spectrum Logo" [ref=e1194]
+                  - heading "Spectrum" [level=2] [ref=e1195]:
+                    - link "Spectrum" [ref=e1196] [cursor=pointer]:
+                      - /url: /company/spectrum-0
+                - generic [ref=e1197]: Information Technology • Internet of Things • Mobile • On-Demand • Software
+                - generic [ref=e1198]:
+                  - generic [ref=e1199]:
+                    - generic [ref=e1201]: 
+                    - generic "Stamford, CT<br/>Denver, CO<br/>St Louis, MO<br/>Charlotte, NC<br/>Austin, TX<br/>Los Angeles, CA<br/>Stamford , CT" [ref=e1202] [cursor=pointer]: 7 Offices
+                  - generic [ref=e1203]:
+                    - generic [ref=e1205]: 
+                    - text: 100000 Employees
+        - generic [ref=e1207]:
+          - heading "Popular Job Searches" [level=3] [ref=e1208]
+          - generic [ref=e1210]:
+            - generic [ref=e1211]:
+              - link "Tech Jobs & Startup Jobs" [ref=e1212] [cursor=pointer]:
+                - /url: https://builtin.com/jobs
+                - generic [ref=e1213]: Tech Jobs & Startup Jobs
+              - link "Hybrid Jobs" [ref=e1214] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/hybrid
+                - generic [ref=e1215]: Hybrid Jobs
+              - link "Remote Tech Jobs" [ref=e1216] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote
+                - generic [ref=e1217]: Remote Tech Jobs
+              - link ".NET Developer Jobs" [ref=e1218] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/net
+                - generic [ref=e1219]: .NET Developer Jobs
+              - link "Account Executive (AE) Jobs" [ref=e1220] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/sales/account-executive
+                - generic [ref=e1221]: Account Executive (AE) Jobs
+              - link "Account Manager (AM) Jobs" [ref=e1222] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/sales/account-management
+                - generic [ref=e1223]: Account Manager (AM) Jobs
+              - link "Accountant Jobs" [ref=e1224] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/finance/search/accountant
+                - generic [ref=e1225]: Accountant Jobs
+              - link "Accounting Manager Jobs" [ref=e1226] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/finance/search/accounting-manager
+                - generic [ref=e1227]: Accounting Manager Jobs
+              - link "Administrative Assistant Jobs" [ref=e1228] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/operations/search/administrative-assistant
+                - generic [ref=e1229]: Administrative Assistant Jobs
+              - link "Aerospace Thermal Engineering Jobs" [ref=e1230] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/search/thermal-engineer
+                - generic [ref=e1231]: Aerospace Thermal Engineering Jobs
+              - link "AI Engineer Jobs" [ref=e1232] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/jobs/dev-engineering/search/artificial-intelligence-engineer
+                - generic [ref=e1233]: AI Engineer Jobs
+              - link "Analysis Reporting Jobs" [ref=e1234] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/data-analytics/analysis-reporting
+                - generic [ref=e1235]: Analysis Reporting Jobs
+              - link "Analytics Jobs" [ref=e1236] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/data-analytics/analytics
+                - generic [ref=e1237]: Analytics Jobs
+              - link "Android Developer Jobs" [ref=e1238] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/android
+                - generic [ref=e1239]: Android Developer Jobs
+              - link "Application Security Engineer Jobs" [ref=e1240] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/cybersecurity-it/search/application-security-engineer
+                - generic [ref=e1241]: Application Security Engineer Jobs
+              - link "Art Director Jobs" [ref=e1242] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/design-ux/search/art-director
+                - generic [ref=e1243]: Art Director Jobs
+              - link "Artificial Intelligence Jobs" [ref=e1244] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/artificial-intelligence
+                - generic [ref=e1245]: Artificial Intelligence Jobs
+              - link "Assistant Controller Jobs" [ref=e1246] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/finance/search/assistant-controller
+                - generic [ref=e1247]: Assistant Controller Jobs
+              - link "Associate Product Manager Jobs" [ref=e1248] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/product/search/associate-product-manager
+                - generic [ref=e1249]: Associate Product Manager Jobs
+              - link "Automation Engineer Jobs" [ref=e1250] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/search/automation-engineer
+                - generic [ref=e1251]: Automation Engineer Jobs
+              - link "Backend Developer Jobs" [ref=e1252] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/search/backend-developer
+                - generic [ref=e1253]: Backend Developer Jobs
+              - link "Blockchain Developer Jobs" [ref=e1254] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/search/blockchain-developer
+                - generic [ref=e1255]: Blockchain Developer Jobs
+              - link "Brand Manager Jobs" [ref=e1256] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/marketing/search/brand-manager
+                - generic [ref=e1257]: Brand Manager Jobs
+              - link "Business Analyst Jobs" [ref=e1258] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/data-analytics/search/business-analyst
+                - generic [ref=e1259]: Business Analyst Jobs
+              - link "Business Development Manager Jobs" [ref=e1260] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/sales/search/business-development-manager
+                - generic [ref=e1261]: Business Development Manager Jobs
+              - link "Business Intelligence Jobs" [ref=e1262] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/data-analytics/business-intelligence
+                - generic [ref=e1263]: Business Intelligence Jobs
+              - link "Business Systems Analyst Jobs" [ref=e1264] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/data-analytics/search/business-systems-analyst
+                - generic [ref=e1265]: Business Systems Analyst Jobs
+              - link "C# Jobs" [ref=e1266] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/c-sharp
+                - generic [ref=e1267]: C# Jobs
+              - link "C++ Jobs" [ref=e1268] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/cpp
+                - generic [ref=e1269]: C++ Jobs
+              - link "Chief of Staff Jobs" [ref=e1270] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/operations/search/chief-of-staff
+                - generic [ref=e1271]: Chief of Staff Jobs
+              - link "Chief Operating Officer Jobs" [ref=e1272] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/operations/search/chief-operating-officer
+                - generic [ref=e1273]: Chief Operating Officer Jobs
+              - link "Cloud Architect Jobs" [ref=e1274] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/search/cloud-architect
+                - generic [ref=e1275]: Cloud Architect Jobs
+              - link "Cloud Engineer Jobs" [ref=e1276] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/search/cloud-engineer
+                - generic [ref=e1277]: Cloud Engineer Jobs
+              - link "Cloud Security Engineer Jobs" [ref=e1278] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/cybersecurity-it/search/cloud-security-engineer
+                - generic [ref=e1279]: Cloud Security Engineer Jobs
+              - link "Communications Specialist Jobs" [ref=e1280] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/marketing/search/communications-specialist
+                - generic [ref=e1281]: Communications Specialist Jobs
+              - link "Community Manager Jobs" [ref=e1282] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/operations/search/community-manager
+                - generic [ref=e1283]: Community Manager Jobs
+              - link "Compliance Analyst Jobs" [ref=e1284] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/data-analytics/search/compliance-analyst
+                - generic [ref=e1285]: Compliance Analyst Jobs
+              - link "Content Creator Jobs" [ref=e1286] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/content/search/content-creator
+                - generic [ref=e1287]: Content Creator Jobs
+              - link "Content Jobs" [ref=e1288] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/content
+                - generic [ref=e1289]: Content Jobs
+              - link "Content Manager Jobs" [ref=e1290] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/content/search/content-manager
+                - generic [ref=e1291]: Content Manager Jobs
+              - link "Content Writer Jobs" [ref=e1292] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/content/search/content-writer
+                - generic [ref=e1293]: Content Writer Jobs
+              - link "Controller Jobs" [ref=e1294] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/finance/search/controller
+                - generic [ref=e1295]: Controller Jobs
+              - link "Copywriter Jobs" [ref=e1296] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/content/search/copywriter
+                - generic [ref=e1297]: Copywriter Jobs
+              - link "Cost Accountant Jobs" [ref=e1298] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/finance/search/cost-accountant
+                - generic [ref=e1299]: Cost Accountant Jobs
+              - link "Creative Director Jobs" [ref=e1300] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/design-ux/search/creative-director
+                - generic [ref=e1301]: Creative Director Jobs
+              - link "Customer Service Representative Jobs" [ref=e1302] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/customer-success/search/customer-service-representative
+                - generic [ref=e1303]: Customer Service Representative Jobs
+              - link "Customer Success Jobs" [ref=e1304] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/customer-success
+                - generic [ref=e1305]: Customer Success Jobs
+              - link "Customer Success Manager Jobs" [ref=e1306] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/sales/search/customer-success-manager
+                - generic [ref=e1307]: Customer Success Manager Jobs
+              - link "Cyber Security Analyst Jobs" [ref=e1308] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/cybersecurity-it/search/cyber-security-analyst
+                - generic [ref=e1309]: Cyber Security Analyst Jobs
+              - link "Cyber Security Engineer Jobs" [ref=e1310] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/cybersecurity-it/search/cybersecurity-engineer
+                - generic [ref=e1311]: Cyber Security Engineer Jobs
+              - link "Cyber Security Jobs" [ref=e1312] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/cybersecurity-it/security
+                - generic [ref=e1313]: Cyber Security Jobs
+              - link "Data & Analytics Jobs" [ref=e1314] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/data-analytics
+                - generic [ref=e1315]: Data & Analytics Jobs
+              - link "Data Analyst Jobs" [ref=e1316] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/data-analytics/search/data-analyst
+                - generic [ref=e1317]: Data Analyst Jobs
+              - link "Data Engineer Jobs" [ref=e1318] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/data-analytics/data-engineering
+                - generic [ref=e1319]: Data Engineer Jobs
+              - link "Data Management Jobs" [ref=e1320] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/data-analytics/management
+                - generic [ref=e1321]: Data Management Jobs
+              - link "Data Science Jobs" [ref=e1322] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/data-analytics/data-science
+                - generic [ref=e1323]: Data Science Jobs
+              - link "Database Administrator Jobs" [ref=e1324] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/data-analytics/search/database-administrator
+                - generic [ref=e1325]: Database Administrator Jobs
+              - link "Design Engineer Jobs" [ref=e1326] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/search/design-engineer
+                - generic [ref=e1327]: Design Engineer Jobs
+              - link "Desktop Support Jobs" [ref=e1328] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/cybersecurity-it/search/desktop-support
+                - generic [ref=e1329]: Desktop Support Jobs
+              - link "DevOps Engineer Jobs" [ref=e1330] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/search/devops-engineer
+                - generic [ref=e1331]: DevOps Engineer Jobs
+              - link "DevOps Jobs" [ref=e1332] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/devops
+                - generic [ref=e1333]: DevOps Jobs
+              - link "DevSecOps Engineer Jobs" [ref=e1334] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/cybersecurity-it/search/devsecops-engineer
+                - generic [ref=e1335]: DevSecOps Engineer Jobs
+              - link "Director of Engineering Jobs" [ref=e1336] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/search/director-of-engineering
+                - generic [ref=e1337]: Director of Engineering Jobs
+              - link "Director of IT Jobs" [ref=e1338] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/cybersecurity-it/search/director-of-it
+                - generic [ref=e1339]: Director of IT Jobs
+              - link "Director of Operations Jobs" [ref=e1340] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/operations/search/director-of-operations
+                - generic [ref=e1341]: Director of Operations Jobs
+              - link "Editor Jobs" [ref=e1342] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/content/search/editor
+                - generic [ref=e1343]: Editor Jobs
+              - link "Electrical Engineering Jobs" [ref=e1344] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/search/electrical-engineer
+                - generic [ref=e1345]: Electrical Engineering Jobs
+              - link "Embedded Software Engineer Jobs" [ref=e1346] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/search/embedded-software-engineer
+                - generic [ref=e1347]: Embedded Software Engineer Jobs
+              - link "Engineering Jobs" [ref=e1348] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/search/engineering
+                - generic [ref=e1349]: Engineering Jobs
+              - link "Engineering Manager Jobs" [ref=e1350] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/search/engineering-manager
+                - generic [ref=e1351]: Engineering Manager Jobs
+              - link "Environmental Engineering Jobs" [ref=e1352] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/search/environmental-engineer
+                - generic [ref=e1353]: Environmental Engineering Jobs
+              - link "Executive Assistant Jobs" [ref=e1354] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/operations/search/executive-assistant
+                - generic [ref=e1355]: Executive Assistant Jobs
+              - link "Field Engineer Jobs" [ref=e1356] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/jobs/dev-engineering/search/field-engineer
+                - generic [ref=e1357]: Field Engineer Jobs
+              - link "Field Service Technician Jobs" [ref=e1358] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/customer-success/search/field-service-technician
+                - generic [ref=e1359]: Field Service Technician Jobs
+              - link "Finance Jobs" [ref=e1360] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/finance
+                - generic [ref=e1361]: Finance Jobs
+              - link "Finance Manager Jobs" [ref=e1362] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/finance/search/finance-manager
+                - generic [ref=e1363]: Finance Manager Jobs
+              - link "Financial Analyst Jobs" [ref=e1364] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/finance/search/financial-analyst
+                - generic [ref=e1365]: Financial Analyst Jobs
+              - link "Front End Developer Jobs" [ref=e1366] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/front-end
+                - generic [ref=e1367]: Front End Developer Jobs
+              - link "Full Stack Developer Jobs" [ref=e1368] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/search/full-stack-developer
+                - generic [ref=e1369]: Full Stack Developer Jobs
+              - link "Game Designer Jobs" [ref=e1370] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/design-ux/search/game-designer
+                - generic [ref=e1371]: Game Designer Jobs
+              - link "Game Developer Jobs" [ref=e1372] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/search/game-developer
+                - generic [ref=e1373]: Game Developer Jobs
+              - link "General Manager Jobs" [ref=e1374] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/operations/search/general-manager
+                - generic [ref=e1375]: General Manager Jobs
+              - link "GIS Analyst Jobs" [ref=e1376] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/data-analytics/search/gis-analyst
+                - generic [ref=e1377]: GIS Analyst Jobs
+              - link "Golang Jobs" [ref=e1378] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/golang
+                - generic [ref=e1379]: Golang Jobs
+              - link "Graphic Designer Jobs" [ref=e1380] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/design-ux/search/graphic-designer
+                - generic [ref=e1381]: Graphic Designer Jobs
+              - link "Hardware Engineer Jobs" [ref=e1382] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/hardware
+                - generic [ref=e1383]: Hardware Engineer Jobs
+              - link "HR Jobs" [ref=e1384] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/hr
+                - generic [ref=e1385]: HR Jobs
+              - link "Industrial Engineering Jobs" [ref=e1386] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/search/industrial-engineer
+                - generic [ref=e1387]: Industrial Engineering Jobs
+              - link "Instructional Designer Jobs" [ref=e1388] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/design-ux/search/instructional-designer
+                - generic [ref=e1389]: Instructional Designer Jobs
+              - link "iOS Developer Jobs" [ref=e1390] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/ios
+                - generic [ref=e1391]: iOS Developer Jobs
+              - link "IT Jobs" [ref=e1392] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/cybersecurity-it/it
+                - generic [ref=e1393]: IT Jobs
+              - link "IT Manager Jobs" [ref=e1394] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/cybersecurity-it/search/it-manager
+                - generic [ref=e1395]: IT Manager Jobs
+              - link "IT Support Specialist Jobs" [ref=e1396] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/cybersecurity-it/search/it-support-specialist
+                - generic [ref=e1397]: IT Support Specialist Jobs
+              - link "IT Systems Administrator Jobs" [ref=e1398] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/cybersecurity-it/search/it-systems-administrator
+                - generic [ref=e1399]: IT Systems Administrator Jobs
+              - link "Java Developer Jobs" [ref=e1400] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/java
+                - generic [ref=e1401]: Java Developer Jobs
+              - link "Javascript Jobs" [ref=e1402] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/javascript
+                - generic [ref=e1403]: Javascript Jobs
+              - link "Legal Jobs" [ref=e1404] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/legal
+                - generic [ref=e1405]: Legal Jobs
+              - link "Linux Jobs" [ref=e1406] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/linux
+                - generic [ref=e1407]: Linux Jobs
+              - link "Linux Systems Administrator Jobs" [ref=e1408] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/cybersecurity-it/search/linux-systems-administrator
+                - generic [ref=e1409]: Linux Systems Administrator Jobs
+              - link "Machine Learning Engineer Jobs" [ref=e1410] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/data-analytics/search/machine-learning-engineer
+                - generic [ref=e1411]: Machine Learning Engineer Jobs
+              - link "Machine Learning Jobs" [ref=e1412] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/data-analytics/machine-learning
+                - generic [ref=e1413]: Machine Learning Jobs
+              - link "Management Trainee Jobs" [ref=e1414] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/operations/search/management-trainee
+                - generic [ref=e1415]: Management Trainee Jobs
+              - link "Manufacturing Engineer Jobs" [ref=e1416] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/search/manufacturing-engineer
+                - generic [ref=e1417]: Manufacturing Engineer Jobs
+              - link "Marketing Analyst Jobs" [ref=e1418] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/marketing/search/marketing-analyst
+                - generic [ref=e1419]: Marketing Analyst Jobs
+              - link "Marketing Assistant Jobs" [ref=e1420] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/marketing/search/marketing-assistant
+                - generic [ref=e1421]: Marketing Assistant Jobs
+              - link "Marketing Associate Jobs" [ref=e1422] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/marketing/search/marketing-associate
+                - generic [ref=e1423]: Marketing Associate Jobs
+              - link "Marketing Coordinator Jobs" [ref=e1424] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/marketing/search/marketing-coordinator
+                - generic [ref=e1425]: Marketing Coordinator Jobs
+              - link "Marketing Jobs" [ref=e1426] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/marketing
+                - generic [ref=e1427]: Marketing Jobs
+              - link "Marketing Manager Jobs" [ref=e1428] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/marketing/search/marketing-manager
+                - generic [ref=e1429]: Marketing Manager Jobs
+              - link "Mechanical Engineering Jobs" [ref=e1430] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/search/mechanical-engineer
+                - generic [ref=e1431]: Mechanical Engineering Jobs
+              - link "Network Administrator Jobs" [ref=e1432] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/cybersecurity-it/search/network-administrator
+                - generic [ref=e1433]: Network Administrator Jobs
+              - link "Network Engineer Jobs" [ref=e1434] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/search/network-engineer
+                - generic [ref=e1435]: Network Engineer Jobs
+              - link "Office Administrator Jobs" [ref=e1436] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/operations/search/office-administrator
+                - generic [ref=e1437]: Office Administrator Jobs
+              - link "Office Coordinator Jobs" [ref=e1438] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/operations/search/office-coordinator
+                - generic [ref=e1439]: Office Coordinator Jobs
+              - link "Office Manager Jobs" [ref=e1440] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/operations/office-management
+                - generic [ref=e1441]: Office Manager Jobs
+              - link "Operations Analyst Jobs" [ref=e1442] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/data-analytics/search/operations-analyst
+                - generic [ref=e1443]: Operations Analyst Jobs
+              - link "Operations Jobs" [ref=e1444] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/operations
+                - generic [ref=e1445]: Operations Jobs
+              - link "Operations Manager Jobs" [ref=e1446] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/operations/operations-management
+                - generic [ref=e1447]: Operations Manager Jobs
+              - link "Payroll Specialist Jobs" [ref=e1448] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/finance/search/payroll-specialist
+                - generic [ref=e1449]: Payroll Specialist Jobs
+              - link "PHP Developer Jobs" [ref=e1450] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/php
+                - generic [ref=e1451]: PHP Developer Jobs
+              - link "Process Engineer Jobs" [ref=e1452] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/search/process-engineer
+                - generic [ref=e1453]: Process Engineer Jobs
+              - link "Product Analyst Jobs" [ref=e1454] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/product/search/product-analyst
+                - generic [ref=e1455]: Product Analyst Jobs
+              - link "Product Designer Jobs" [ref=e1456] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/design-ux/search/product-designer
+                - generic [ref=e1457]: Product Designer Jobs
+              - link "Product Manager Jobs" [ref=e1458] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/product
+                - generic [ref=e1459]: Product Manager Jobs
+              - link "Product Marketing Manager Jobs" [ref=e1460] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/marketing/search/product-marketing-manager
+                - generic [ref=e1461]: Product Marketing Manager Jobs
+              - link "Product Owner Jobs" [ref=e1462] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/product/search/product-owner
+                - generic [ref=e1463]: Product Owner Jobs
+              - link "Program Coordinator Jobs" [ref=e1464] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/project-management/search/program-coordinator
+                - generic [ref=e1465]: Program Coordinator Jobs
+              - link "Program Director Jobs" [ref=e1466] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/project-management/search/program-director
+                - generic [ref=e1467]: Program Director Jobs
+              - link "Program Manager Jobs" [ref=e1468] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/project-management/search/program-manager
+                - generic [ref=e1469]: Program Manager Jobs
+              - link "Project Coordinator Jobs" [ref=e1470] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/project-management/search/project-coordinator
+                - generic [ref=e1471]: Project Coordinator Jobs
+              - link "Project Engineer Jobs" [ref=e1472] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/search/project-engineer
+                - generic [ref=e1473]: Project Engineer Jobs
+              - link "Project Manager Jobs" [ref=e1474] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/project-management
+                - generic [ref=e1475]: Project Manager Jobs
+              - link "Prompt Engineering Jobs" [ref=e1476] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/search/prompt-engineer
+                - generic [ref=e1477]: Prompt Engineering Jobs
+              - link "Python Jobs" [ref=e1478] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/python
+                - generic [ref=e1479]: Python Jobs
+              - link "QA Jobs" [ref=e1480] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/qa
+                - generic [ref=e1481]: QA Jobs
+              - link "Quality Manager Jobs" [ref=e1482] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/operations/search/quality-manager
+                - generic [ref=e1483]: Quality Manager Jobs
+              - link "Receptionist Jobs" [ref=e1484] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/operations/search/receptionist
+                - generic [ref=e1485]: Receptionist Jobs
+              - link "Research Associate Jobs" [ref=e1486] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/data-analytics/search/research-associate
+                - generic [ref=e1487]: Research Associate Jobs
+              - link "Robotics Engineer Jobs" [ref=e1488] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/search/robotics-engineer
+                - generic [ref=e1489]: Robotics Engineer Jobs
+              - link "Ruby on Rails Jobs" [ref=e1490] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/ruby
+                - generic [ref=e1491]: Ruby on Rails Jobs
+              - link "Sales Development Representative Jobs" [ref=e1492] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/sales/sales-developement
+                - generic [ref=e1493]: Sales Development Representative Jobs
+              - link "Sales Development Representative Jobs" [ref=e1494] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/sales/search/sales-development-representative
+                - generic [ref=e1495]: Sales Development Representative Jobs
+              - link "Sales Engineer Jobs" [ref=e1496] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/sales/sales-engineer
+                - generic [ref=e1497]: Sales Engineer Jobs
+              - link "Sales Jobs" [ref=e1498] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/sales
+                - generic [ref=e1499]: Sales Jobs
+              - link "Sales Leadership Jobs" [ref=e1500] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/sales/leadership
+                - generic [ref=e1501]: Sales Leadership Jobs
+              - link "Sales Manager Jobs" [ref=e1502] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/sales/search/sales-manager
+                - generic [ref=e1503]: Sales Manager Jobs
+              - link "Sales Operations Jobs" [ref=e1504] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/sales/sales-operations
+                - generic [ref=e1505]: Sales Operations Jobs
+              - link "Sales Representative Jobs" [ref=e1506] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/sales/search/sales-representative
+                - generic [ref=e1507]: Sales Representative Jobs
+              - link "Salesforce Administrator Jobs" [ref=e1508] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/search/salesforce-administrator
+                - generic [ref=e1509]: Salesforce Administrator Jobs
+              - link "Salesforce Developer Jobs" [ref=e1510] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/salesforce
+                - generic [ref=e1511]: Salesforce Developer Jobs
+              - link "Scala Jobs" [ref=e1512] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/scala
+                - generic [ref=e1513]: Scala Jobs
+              - link "Scrum Master Jobs" [ref=e1514] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/project-management/search/scrum-master
+                - generic [ref=e1515]: Scrum Master Jobs
+              - link "Security Engineer Jobs" [ref=e1516] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/cybersecurity-it/search/security-engineer
+                - generic [ref=e1517]: Security Engineer Jobs
+              - link "Service Desk Analyst Jobs" [ref=e1518] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/cybersecurity-it/search/service-desk-analyst
+                - generic [ref=e1519]: Service Desk Analyst Jobs
+              - link "Sharepoint Developer Jobs" [ref=e1520] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/search/sharepoint-developer
+                - generic [ref=e1521]: Sharepoint Developer Jobs
+              - link "Site Reliability Engineer Jobs" [ref=e1522] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/search/site-reliability-engineer
+                - generic [ref=e1523]: Site Reliability Engineer Jobs
+              - link "Social Media Coordinator Jobs" [ref=e1524] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/marketing/search/social-media-coordinator
+                - generic [ref=e1525]: Social Media Coordinator Jobs
+              - link "Social Media Manager Jobs" [ref=e1526] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/marketing/search/social-media-manager
+                - generic [ref=e1527]: Social Media Manager Jobs
+              - link "Software Engineer Jobs" [ref=e1528] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering
+                - generic [ref=e1529]: Software Engineer Jobs
+              - link "Software Engineering Manager Jobs" [ref=e1530] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/management
+                - generic [ref=e1531]: Software Engineering Manager Jobs
+              - link "Solutions Architect Jobs" [ref=e1532] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/search/solutions-architect
+                - generic [ref=e1533]: Solutions Architect Jobs
+              - link "SQL Developer Jobs" [ref=e1534] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/search/sql-developer
+                - generic [ref=e1535]: SQL Developer Jobs
+              - link "Staff Accountant Jobs" [ref=e1536] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/finance/search/staff-accountant
+                - generic [ref=e1537]: Staff Accountant Jobs
+              - link "Structural Engineer Jobs" [ref=e1538] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/search/structural-engineer
+                - generic [ref=e1539]: Structural Engineer Jobs
+              - link "Supply Chain Manager Jobs" [ref=e1540] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/operations/search/supply-chain-manager
+                - generic [ref=e1541]: Supply Chain Manager Jobs
+              - link "Support Engineer Jobs" [ref=e1542] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/cybersecurity-it/search/support-engineer
+                - generic [ref=e1543]: Support Engineer Jobs
+              - link "System Engineer Jobs" [ref=e1544] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/search/system-engineer
+                - generic [ref=e1545]: System Engineer Jobs
+              - link "Systems Administrator Jobs" [ref=e1546] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/cybersecurity-it/search/systems-administrator
+                - generic [ref=e1547]: Systems Administrator Jobs
+              - link "Systems Analyst Jobs" [ref=e1548] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/data-analytics/search/systems-analyst
+                - generic [ref=e1549]: Systems Analyst Jobs
+              - link "Tech Support Jobs" [ref=e1550] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/cybersecurity-it/technical-support
+                - generic [ref=e1551]: Tech Support Jobs
+              - link "Technical Program Manager Jobs" [ref=e1552] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/project-management/search/technical-program-manager
+                - generic [ref=e1553]: Technical Program Manager Jobs
+              - link "Technical Support Analyst Jobs" [ref=e1554] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/cybersecurity-it/search/technical-support-analyst
+                - generic [ref=e1555]: Technical Support Analyst Jobs
+              - link "Technical Support Engineer Jobs" [ref=e1556] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/cybersecurity-it/search/technical-support-engineer
+                - generic [ref=e1557]: Technical Support Engineer Jobs
+              - link "Technical Support Representative Jobs" [ref=e1558] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/cybersecurity-it/search/technical-support-representative
+                - generic [ref=e1559]: Technical Support Representative Jobs
+              - link "Technical Writer Jobs" [ref=e1560] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/content/search/technical-writer
+                - generic [ref=e1561]: Technical Writer Jobs
+              - link "Test Engineer Jobs" [ref=e1562] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/search/test-engineer
+                - generic [ref=e1563]: Test Engineer Jobs
+              - link "UX Designer Jobs" [ref=e1564] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/design-ux
+                - generic [ref=e1565]: UX Designer Jobs
+              - link "Web Designer Jobs" [ref=e1566] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/design-ux/search/web-designer
+                - generic [ref=e1567]: Web Designer Jobs
+              - link "Web Developer Jobs" [ref=e1568] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dev-engineering/search/web-developer
+                - generic [ref=e1569]: Web Developer Jobs
+            - generic [ref=e1570]:
+              - heading "US Jobs" [level=3] [ref=e1571]
+              - link "Tech Jobs & Startup Jobs in Albuquerque, NM" [ref=e1572] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/albuquerque
+                - generic [ref=e1573]: Tech Jobs & Startup Jobs in Albuquerque, NM
+              - link "Tech Jobs & Startup Jobs in Ann Arbor, MI" [ref=e1574] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/ann-arbor
+                - generic [ref=e1575]: Tech Jobs & Startup Jobs in Ann Arbor, MI
+              - link "Tech Jobs & Startup Jobs in Atlanta, GA" [ref=e1576] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/atlanta
+                - generic [ref=e1577]: Tech Jobs & Startup Jobs in Atlanta, GA
+              - link "Tech Jobs & Startup Jobs in Baltimore, MD" [ref=e1578] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/baltimore
+                - generic [ref=e1579]: Tech Jobs & Startup Jobs in Baltimore, MD
+              - link "Tech Jobs & Startup Jobs in Baton Rouge, LA" [ref=e1580] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/baton-rouge
+                - generic [ref=e1581]: Tech Jobs & Startup Jobs in Baton Rouge, LA
+              - link "Tech Jobs & Startup Jobs in Birmingham, AL" [ref=e1582] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/birmingham
+                - generic [ref=e1583]: Tech Jobs & Startup Jobs in Birmingham, AL
+              - link "Tech Jobs & Startup Jobs in Boise, ID" [ref=e1584] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/boise
+                - generic [ref=e1585]: Tech Jobs & Startup Jobs in Boise, ID
+              - link "Tech Jobs & Startup Jobs in Boston, MA" [ref=e1586] [cursor=pointer]:
+                - /url: https://www.builtinboston.com/jobs
+                - generic [ref=e1587]: Tech Jobs & Startup Jobs in Boston, MA
+              - link "Tech Jobs & Startup Jobs in Buffalo, NY" [ref=e1588] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/buffalo
+                - generic [ref=e1589]: Tech Jobs & Startup Jobs in Buffalo, NY
+              - link "Tech Jobs & Startup Jobs in Charleston, SC" [ref=e1590] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/charleston
+                - generic [ref=e1591]: Tech Jobs & Startup Jobs in Charleston, SC
+              - link "Tech Jobs & Startup Jobs in Charlotte, NC" [ref=e1592] [cursor=pointer]:
+                - /url: https://builtincharlotte.com/jobs
+                - generic [ref=e1593]: Tech Jobs & Startup Jobs in Charlotte, NC
+              - link "Tech Jobs & Startup Jobs in Chicago, IL" [ref=e1594] [cursor=pointer]:
+                - /url: https://www.builtinchicago.org/jobs
+                - generic [ref=e1595]: Tech Jobs & Startup Jobs in Chicago, IL
+              - link "Tech Jobs & Startup Jobs in Cincinnati, OH" [ref=e1596] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/cincinnati
+                - generic [ref=e1597]: Tech Jobs & Startup Jobs in Cincinnati, OH
+              - link "Tech Jobs & Startup Jobs in Cleveland, OH" [ref=e1598] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/cleveland
+                - generic [ref=e1599]: Tech Jobs & Startup Jobs in Cleveland, OH
+              - link "Tech Jobs & Startup Jobs in Columbus, OH" [ref=e1600] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/columbus
+                - generic [ref=e1601]: Tech Jobs & Startup Jobs in Columbus, OH
+              - link "Tech Jobs & Startup Jobs in Dallas, TX" [ref=e1602] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dallas-fort-worth
+                - generic [ref=e1603]: Tech Jobs & Startup Jobs in Dallas, TX
+              - link "Tech Jobs & Startup Jobs in Dayton, OH" [ref=e1604] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/dayton
+                - generic [ref=e1605]: Tech Jobs & Startup Jobs in Dayton, OH
+              - link "Tech Jobs & Startup Jobs in Denver & Boulder, CO" [ref=e1606] [cursor=pointer]:
+                - /url: https://www.builtincolorado.com/jobs
+                - generic [ref=e1607]: Tech Jobs & Startup Jobs in Denver & Boulder, CO
+              - link "Tech Jobs & Startup Jobs in Des Moines, IA" [ref=e1608] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/des-moines
+                - generic [ref=e1609]: Tech Jobs & Startup Jobs in Des Moines, IA
+              - link "Tech Jobs & Startup Jobs in Detroit, MI" [ref=e1610] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/detroit
+                - generic [ref=e1611]: Tech Jobs & Startup Jobs in Detroit, MI
+              - link "Tech Jobs & Startup Jobs in Fayetteville, AR" [ref=e1612] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/fayetteville-springdale-rogers
+                - generic [ref=e1613]: Tech Jobs & Startup Jobs in Fayetteville, AR
+              - link "Tech Jobs & Startup Jobs in Greensboro, NC" [ref=e1614] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/greensboro
+                - generic [ref=e1615]: Tech Jobs & Startup Jobs in Greensboro, NC
+              - link "Tech Jobs & Startup Jobs in Hampton, VA" [ref=e1616] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/hampton-roads
+                - generic [ref=e1617]: Tech Jobs & Startup Jobs in Hampton, VA
+              - link "Tech Jobs & Startup Jobs in Hartford, CT" [ref=e1618] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/hartford
+                - generic [ref=e1619]: Tech Jobs & Startup Jobs in Hartford, CT
+              - link "Tech Jobs & Startup Jobs in Houston, TX" [ref=e1620] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/houston
+                - generic [ref=e1621]: Tech Jobs & Startup Jobs in Houston, TX
+              - link "Tech Jobs & Startup Jobs in Huntsville, AL" [ref=e1622] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/huntsville
+                - generic [ref=e1623]: Tech Jobs & Startup Jobs in Huntsville, AL
+              - link "Tech Jobs & Startup Jobs in Indianapolis, IN" [ref=e1624] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/indianapolis
+                - generic [ref=e1625]: Tech Jobs & Startup Jobs in Indianapolis, IN
+              - link "Tech Jobs & Startup Jobs in Jacksonville, FL" [ref=e1626] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/jacksonville
+                - generic [ref=e1627]: Tech Jobs & Startup Jobs in Jacksonville, FL
+              - link "Tech Jobs & Startup Jobs in Kansas City, MO" [ref=e1628] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/kansas-city
+                - generic [ref=e1629]: Tech Jobs & Startup Jobs in Kansas City, MO
+              - link "Tech Jobs & Startup Jobs in Las Vegas, NV" [ref=e1630] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/las-vegas
+                - generic [ref=e1631]: Tech Jobs & Startup Jobs in Las Vegas, NV
+              - link "Tech Jobs & Startup Jobs in Lexington, KY" [ref=e1632] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/lexington-ky
+                - generic [ref=e1633]: Tech Jobs & Startup Jobs in Lexington, KY
+              - link "Tech Jobs & Startup Jobs in Lincoln, NE" [ref=e1634] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/lincoln
+                - generic [ref=e1635]: Tech Jobs & Startup Jobs in Lincoln, NE
+              - link "Tech Jobs & Startup Jobs in Little Rock, AR" [ref=e1636] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/little-rock
+                - generic [ref=e1637]: Tech Jobs & Startup Jobs in Little Rock, AR
+              - link "Tech Jobs & Startup Jobs in Los Angeles, CA" [ref=e1638] [cursor=pointer]:
+                - /url: https://www.builtinla.com/jobs
+                - generic [ref=e1639]: Tech Jobs & Startup Jobs in Los Angeles, CA
+              - link "Tech Jobs & Startup Jobs in Louisville, KY" [ref=e1640] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/louisville
+                - generic [ref=e1641]: Tech Jobs & Startup Jobs in Louisville, KY
+              - link "Tech Jobs & Startup Jobs in Madison, WI" [ref=e1642] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/madison
+                - generic [ref=e1643]: Tech Jobs & Startup Jobs in Madison, WI
+              - link "Tech Jobs & Startup Jobs in Memphis, TN" [ref=e1644] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/memphis
+                - generic [ref=e1645]: Tech Jobs & Startup Jobs in Memphis, TN
+              - link "Tech Jobs & Startup Jobs in Miami, FL" [ref=e1646] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/miami
+                - generic [ref=e1647]: Tech Jobs & Startup Jobs in Miami, FL
+              - link "Tech Jobs & Startup Jobs in Milwaukee, WI" [ref=e1648] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/milwaukee
+                - generic [ref=e1649]: Tech Jobs & Startup Jobs in Milwaukee, WI
+              - link "Tech Jobs & Startup Jobs in Minneapolis, MN" [ref=e1650] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/minneapolis-saint-paul
+                - generic [ref=e1651]: Tech Jobs & Startup Jobs in Minneapolis, MN
+              - link "Tech Jobs & Startup Jobs in Nashville, TN" [ref=e1652] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/nashville
+                - generic [ref=e1653]: Tech Jobs & Startup Jobs in Nashville, TN
+              - link "Tech Jobs & Startup Jobs in New Orleans, LA" [ref=e1654] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/new-orleans
+                - generic [ref=e1655]: Tech Jobs & Startup Jobs in New Orleans, LA
+              - link "Tech Jobs & Startup Jobs in New York City, NY" [ref=e1656] [cursor=pointer]:
+                - /url: https://www.builtinnyc.com/jobs
+                - generic [ref=e1657]: Tech Jobs & Startup Jobs in New York City, NY
+              - link "Tech Jobs & Startup Jobs in Ogden, UT" [ref=e1658] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/ogden
+                - generic [ref=e1659]: Tech Jobs & Startup Jobs in Ogden, UT
+              - link "Tech Jobs & Startup Jobs in Oklahoma City, OK" [ref=e1660] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/oklahoma-city
+                - generic [ref=e1661]: Tech Jobs & Startup Jobs in Oklahoma City, OK
+              - link "Tech Jobs & Startup Jobs in Omaha, NE" [ref=e1662] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/omaha
+                - generic [ref=e1663]: Tech Jobs & Startup Jobs in Omaha, NE
+              - link "Tech Jobs & Startup Jobs in Orlando, FL" [ref=e1664] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/orlando
+                - generic [ref=e1665]: Tech Jobs & Startup Jobs in Orlando, FL
+              - link "Tech Jobs & Startup Jobs in Palm Bay, FL" [ref=e1666] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/palm-bay-melbourne-titusville
+                - generic [ref=e1667]: Tech Jobs & Startup Jobs in Palm Bay, FL
+              - link "Tech Jobs & Startup Jobs in Pensacola, FL" [ref=e1668] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/pensacola
+                - generic [ref=e1669]: Tech Jobs & Startup Jobs in Pensacola, FL
+              - link "Tech Jobs & Startup Jobs in Peoria, IL" [ref=e1670] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/peoria
+                - generic [ref=e1671]: Tech Jobs & Startup Jobs in Peoria, IL
+              - link "Tech Jobs & Startup Jobs in Philadelphia, PA" [ref=e1672] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/philadelphia
+                - generic [ref=e1673]: Tech Jobs & Startup Jobs in Philadelphia, PA
+              - link "Tech Jobs & Startup Jobs in Phoenix, AZ" [ref=e1674] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/phoenix-mesa-scottsdale
+                - generic [ref=e1675]: Tech Jobs & Startup Jobs in Phoenix, AZ
+              - link "Tech Jobs & Startup Jobs in Pittsburgh, PA" [ref=e1676] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/pittsburgh
+                - generic [ref=e1677]: Tech Jobs & Startup Jobs in Pittsburgh, PA
+              - link "Tech Jobs & Startup Jobs in Portland, OR" [ref=e1678] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/portland
+                - generic [ref=e1679]: Tech Jobs & Startup Jobs in Portland, OR
+              - link "Tech Jobs & Startup Jobs in Portland, ME" [ref=e1680] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/portland-me
+                - generic [ref=e1681]: Tech Jobs & Startup Jobs in Portland, ME
+              - link "Tech Jobs & Startup Jobs in Providence, RI" [ref=e1682] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/providence
+                - generic [ref=e1683]: Tech Jobs & Startup Jobs in Providence, RI
+              - link "Tech Jobs & Startup Jobs in Provo, UT" [ref=e1684] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/provo
+                - generic [ref=e1685]: Tech Jobs & Startup Jobs in Provo, UT
+              - link "Tech Jobs & Startup Jobs in Raleigh, NC" [ref=e1686] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/raleigh-durham
+                - generic [ref=e1687]: Tech Jobs & Startup Jobs in Raleigh, NC
+              - link "Tech Jobs & Startup Jobs in Reno, NV" [ref=e1688] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/reno
+                - generic [ref=e1689]: Tech Jobs & Startup Jobs in Reno, NV
+              - link "Tech Jobs & Startup Jobs in Richmond, VA" [ref=e1690] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/richmond
+                - generic [ref=e1691]: Tech Jobs & Startup Jobs in Richmond, VA
+              - link "Tech Jobs & Startup Jobs in Rochester, NY" [ref=e1692] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/rochester
+                - generic [ref=e1693]: Tech Jobs & Startup Jobs in Rochester, NY
+              - link "Tech Jobs & Startup Jobs in Sacramento, CA" [ref=e1694] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/sacramento
+                - generic [ref=e1695]: Tech Jobs & Startup Jobs in Sacramento, CA
+              - link "Tech Jobs & Startup Jobs in Salt Lake City, UT" [ref=e1696] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/salt-lake-city
+                - generic [ref=e1697]: Tech Jobs & Startup Jobs in Salt Lake City, UT
+              - link "Tech Jobs & Startup Jobs in San Antonio, TX" [ref=e1698] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/san-antonio
+                - generic [ref=e1699]: Tech Jobs & Startup Jobs in San Antonio, TX
+              - link "Tech Jobs & Startup Jobs in San Diego, CA" [ref=e1700] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/san-diego
+                - generic [ref=e1701]: Tech Jobs & Startup Jobs in San Diego, CA
+              - link "Tech Jobs & Startup Jobs in San Francisco, CA" [ref=e1702] [cursor=pointer]:
+                - /url: https://www.builtinsf.com/jobs
+                - generic [ref=e1703]: Tech Jobs & Startup Jobs in San Francisco, CA
+              - link "Tech Jobs & Startup Jobs in San Luis Obispo, CA" [ref=e1704] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/san-luis-obispo
+                - generic [ref=e1705]: Tech Jobs & Startup Jobs in San Luis Obispo, CA
+              - link "Tech Jobs & Startup Jobs in Santa Cruz, CA" [ref=e1706] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/santa-cruz
+                - generic [ref=e1707]: Tech Jobs & Startup Jobs in Santa Cruz, CA
+              - link "Tech Jobs & Startup Jobs in Seattle, WA" [ref=e1708] [cursor=pointer]:
+                - /url: https://www.builtinseattle.com/jobs
+                - generic [ref=e1709]: Tech Jobs & Startup Jobs in Seattle, WA
+              - link "Tech Jobs & Startup Jobs in Spokane, WA" [ref=e1710] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/spokane
+                - generic [ref=e1711]: Tech Jobs & Startup Jobs in Spokane, WA
+              - link "Tech Jobs & Startup Jobs in St. Louis, MO" [ref=e1712] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/st-louis
+                - generic [ref=e1713]: Tech Jobs & Startup Jobs in St. Louis, MO
+              - link "Tech Jobs & Startup Jobs in Tallahassee, FL" [ref=e1714] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/tallahassee
+                - generic [ref=e1715]: Tech Jobs & Startup Jobs in Tallahassee, FL
+              - link "Tech Jobs & Startup Jobs in Tampa Bay, FL" [ref=e1716] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/tampa-bay
+                - generic [ref=e1717]: Tech Jobs & Startup Jobs in Tampa Bay, FL
+              - link "Tech Jobs & Startup Jobs in Tucson, AZ" [ref=e1718] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/tucson
+                - generic [ref=e1719]: Tech Jobs & Startup Jobs in Tucson, AZ
+              - link "Tech Jobs & Startup Jobs in Tulsa, OK" [ref=e1720] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/tulsa
+                - generic [ref=e1721]: Tech Jobs & Startup Jobs in Tulsa, OK
+              - link "Tech Jobs & Startup Jobs in Washington, DC" [ref=e1722] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/washington-dc
+                - generic [ref=e1723]: Tech Jobs & Startup Jobs in Washington, DC
+              - link "Tech Jobs & Startup Jobs in Wichita, KS" [ref=e1724] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/wichita
+                - generic [ref=e1725]: Tech Jobs & Startup Jobs in Wichita, KS
+              - link "Tech Jobs & Startup Jobs in Wilmington, NC" [ref=e1726] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/wilmington
+                - generic [ref=e1727]: Tech Jobs & Startup Jobs in Wilmington, NC
+            - generic [ref=e1728]:
+              - heading "International Jobs" [level=3] [ref=e1729]
+              - link "Tech Jobs & Startup Jobs in Bangalore" [ref=e1730] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/as/india/bangalore
+                - generic [ref=e1731]: Tech Jobs & Startup Jobs in Bangalore
+              - link "Tech Jobs & Startup Jobs in Brazil" [ref=e1732] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/sam/brazil
+                - generic [ref=e1733]: Tech Jobs & Startup Jobs in Brazil
+              - link "Tech Jobs & Startup Jobs in Czechia" [ref=e1734] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/eu/czechia
+                - generic [ref=e1735]: Tech Jobs & Startup Jobs in Czechia
+              - link "Tech Jobs & Startup Jobs in Germany" [ref=e1736] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/eu/germany
+                - generic [ref=e1737]: Tech Jobs & Startup Jobs in Germany
+              - link "Tech Jobs & Startup Jobs in Hungary" [ref=e1738] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/eu/hungary
+                - generic [ref=e1739]: Tech Jobs & Startup Jobs in Hungary
+              - link "Tech Jobs & Startup Jobs in India" [ref=e1740] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/as/india
+                - generic [ref=e1741]: Tech Jobs & Startup Jobs in India
+              - link "Tech Jobs & Startup Jobs in Israel" [ref=e1742] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/mena/israel
+                - generic [ref=e1743]: Tech Jobs & Startup Jobs in Israel
+              - link "Tech Jobs & Startup Jobs in Italy" [ref=e1744] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/eu/italy
+                - generic [ref=e1745]: Tech Jobs & Startup Jobs in Italy
+              - link "Tech Jobs & Startup Jobs in Japan" [ref=e1746] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/as/japan
+                - generic [ref=e1747]: Tech Jobs & Startup Jobs in Japan
+              - link "Tech Jobs & Startup Jobs in Malaysia" [ref=e1748] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/as/malaysia
+                - generic [ref=e1749]: Tech Jobs & Startup Jobs in Malaysia
+              - link "Tech Jobs & Startup Jobs in Mexico" [ref=e1750] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/na/mexico
+                - generic [ref=e1751]: Tech Jobs & Startup Jobs in Mexico
+              - link "Tech Jobs & Startup Jobs in Netherlands" [ref=e1752] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/eu/netherlands
+                - generic [ref=e1753]: Tech Jobs & Startup Jobs in Netherlands
+              - link "Tech Jobs & Startup Jobs in New Zealand" [ref=e1754] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/oc/new-zealand
+                - generic [ref=e1755]: Tech Jobs & Startup Jobs in New Zealand
+              - link "Tech Jobs & Startup Jobs in Poland" [ref=e1756] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/eu/poland
+                - generic [ref=e1757]: Tech Jobs & Startup Jobs in Poland
+              - link "Tech Jobs & Startup Jobs in Romania" [ref=e1758] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/eu/romania
+                - generic [ref=e1759]: Tech Jobs & Startup Jobs in Romania
+              - link "Tech Jobs & Startup Jobs in Spain" [ref=e1760] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/eu/spain
+                - generic [ref=e1761]: Tech Jobs & Startup Jobs in Spain
+              - link "Tech Jobs & Startup Jobs in the Philippines" [ref=e1762] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/as/philippines
+                - generic [ref=e1763]: Tech Jobs & Startup Jobs in the Philippines
+              - link "Tech Jobs & Startup Jobs in Turkey" [ref=e1764] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/mena/turkey
+                - generic [ref=e1765]: Tech Jobs & Startup Jobs in Turkey
+  - generic:            
+  - contentinfo [ref=e1766]:
+    - generic [ref=e1768]:
+      - generic [ref=e1769]:
+        - generic [ref=e1770]:
+          - link "BuiltIn" [ref=e1772] [cursor=pointer]:
+            - /url: /
+            - img "BuiltIn" [ref=e1773]
+          - img "United We Tech" [ref=e1775]
+          - generic [ref=e1776]: Built In is the online community for startups and tech companies. Find startup jobs, tech news and events.
+          - generic [ref=e1777]:
+            - link "facebook" [ref=e1778] [cursor=pointer]:
+              - /url: https://facebook.com/builtinhq
+              - generic [ref=e1779]: 
+            - link "twitter" [ref=e1780] [cursor=pointer]:
+              - /url: https://twitter.com/builtin
+              - generic [ref=e1781]: 
+            - link "instagram" [ref=e1782] [cursor=pointer]:
+              - /url: https://www.instagram.com/builtin
+              - generic [ref=e1783]: 
+            - link "LinkedIn" [ref=e1784] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/3763094
+              - generic [ref=e1785]: 
+        - generic [ref=e1786]:
+          - generic [ref=e1787]: About
+          - navigation "About" [ref=e1788]:
+            - link "Our Story" [ref=e1790] [cursor=pointer]:
+              - /url: https://builtin.com/our-story
+            - link "Careers" [ref=e1792] [cursor=pointer]:
+              - /url: https://employers.builtin.com/careers/
+            - link "Our Staff Writers" [ref=e1794] [cursor=pointer]:
+              - /url: https://builtin.com/our-staff
+            - link "Content Descriptions" [ref=e1796] [cursor=pointer]:
+              - /url: https://builtin.com/content-descriptions
+        - generic [ref=e1797]:
+          - generic [ref=e1798]: Get Involved
+          - navigation "Get Involved" [ref=e1799]:
+            - link "Recruit With Built In" [ref=e1801] [cursor=pointer]:
+              - /url: https://employers.builtin.com/membership?utm_medium=BIReferral&utm_source=foremployers
+            - link "Become an Expert Contributor" [ref=e1803] [cursor=pointer]:
+              - /url: https://builtin.com/expert-contributors
+        - generic [ref=e1804]:
+          - generic [ref=e1805]: Resources
+          - navigation "Resources" [ref=e1806]:
+            - link "Customer Support" [ref=e1808] [cursor=pointer]:
+              - /url: https://knowledgebase.builtin.com/s/
+            - link "Share Feedback" [ref=e1810] [cursor=pointer]:
+              - /url: https://form.jotform.com/223044927257054
+            - link "Report a Bug" [ref=e1812] [cursor=pointer]:
+              - /url: https://knowledgebase.builtin.com/s/contactsupport
+            - link "Tech Job Tools + Career Resources" [ref=e1814] [cursor=pointer]:
+              - /url: https://builtin.com/articles/grow-your-career
+            - link "Browse Jobs" [ref=e1816] [cursor=pointer]:
+              - /url: https://builtin.com/browse-jobs
+            - link "Tech A-Z" [ref=e1818] [cursor=pointer]:
+              - /url: https://builtin.com/tech-dictionary
+        - generic [ref=e1819]:
+          - generic [ref=e1820]: Tech Hubs
+          - navigation "Tech Hubs" [ref=e1821]:
+            - link "Our Sites" [ref=e1823] [cursor=pointer]:
+              - /url: https://builtin.com/our-sites
+      - generic [ref=e1824]:
+        - navigation "Footer Bottom Navigation" [ref=e1825]:
+          - link "Learning Lab User Agreement" [ref=e1826] [cursor=pointer]:
+            - /url: https://builtin.com/learning-lab-user-agreement
+          - link "Accessibility Statement" [ref=e1827] [cursor=pointer]:
+            - /url: https://builtin.com/accessibility-statement
+          - link "Copyright Policy" [ref=e1828] [cursor=pointer]:
+            - /url: https://builtin.com/copyright-policy
+          - link "Privacy Policy" [ref=e1829] [cursor=pointer]:
+            - /url: https://builtin.com/privacy-policy
+          - link "Terms of Use" [ref=e1830] [cursor=pointer]:
+            - /url: https://builtin.com/community-terms-of-use
+          - link "Your Privacy Choices/Cookie Settings" [ref=e1831] [cursor=pointer]:
+            - /url: https://builtin.com/california-do-not-sell-my-information
+          - link "CA Notice of Collection" [ref=e1832] [cursor=pointer]:
+            - /url: https://builtin.com/ca-notice-collection
+        - generic [ref=e1833]: © Built In 2026

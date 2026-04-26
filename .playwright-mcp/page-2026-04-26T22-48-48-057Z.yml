@@ -1,0 +1,1499 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - link "Built In Logo" [ref=e6] [cursor=pointer]:
+        - /url: /
+        - img "Built In Logo" [ref=e7]
+      - generic [ref=e8]:
+        - generic [ref=e9]:
+          - button "search button" [ref=e10] [cursor=pointer]:
+            - generic [ref=e11]: 
+          - text: 
+        - button "For Employers" [disabled] [ref=e13] [cursor=pointer]
+        - generic [ref=e14]:
+          - link "Join" [ref=e16] [cursor=pointer]:
+            - /url: /auth/signup?destination=%2fjobs%2fremote%3fq%3dmachine%2520learning
+          - link "Log In" [ref=e19] [cursor=pointer]:
+            - /url: /auth/login?destination=%2fjobs%2fremote%3fq%3dmachine%2520learning
+    - navigation [ref=e20]:
+      - navigation [ref=e23]:
+        - menu [ref=e24]:
+          - menuitem "Jobs" [ref=e25]:
+            - link "Jobs" [ref=e26] [cursor=pointer]:
+              - /url: /jobs
+          - menuitem "Companies" [ref=e27]:
+            - link "Companies" [ref=e28] [cursor=pointer]:
+              - /url: /companies
+          - menuitem "Remote" [ref=e29]:
+            - link "Remote" [ref=e30] [cursor=pointer]:
+              - /url: /jobs/remote
+          - menuitem "Articles" [ref=e31]:
+            - link "Articles" [ref=e32] [cursor=pointer]:
+              - /url: /tech-topics
+          - menuitem "Salaries" [ref=e33]:
+            - link "Salaries" [ref=e34] [cursor=pointer]:
+              - /url: /salaries
+          - menuitem "Best Places To Work" [ref=e35]:
+            - link "Best Places To Work" [ref=e36] [cursor=pointer]:
+              - /url: https://builtin.com/awards/us/2026/best-places-to-work
+          - menuitem "Job Application Tracker" [ref=e37]:
+            - link "Job Application Tracker" [ref=e39] [cursor=pointer]:
+              - /url: /auth/login?destination=%2fhome%23application-tracker-section
+              - generic [ref=e40]: 
+              - text: Job Application Tracker
+  - main [ref=e42]:
+    - generic [ref=e43]:
+      - generic [ref=e48]:
+        - generic [ref=e49]: Get the job you really want.
+        - generic [ref=e50]:
+          - generic [ref=e52]:
+            - textbox "Job Title, Company or Keyword" [ref=e53]
+            - generic: Job Title, Company or Keyword
+            - text: 
+            - button "Search Jobs" [ref=e54] [cursor=pointer]:
+              - generic [ref=e55]: 
+          - button "Fully Remote" [ref=e57] [cursor=pointer]:
+            - generic [ref=e58]:
+              - generic [ref=e59]: 
+              - text: Fully Remote
+          - generic [ref=e62]:
+            - textbox "Location" [ref=e63]:
+              - /placeholder: Select Location
+              - text: United States
+            - generic: Location
+            - button "Use Current Location" [ref=e64] [cursor=pointer]:
+              - generic [ref=e65]: 
+        - generic [ref=e66]:
+          - button "New Jobs" [ref=e68] [cursor=pointer]:
+            - text: New Jobs
+            - generic [ref=e69]: 
+          - generic [ref=e70]:
+            - button "Job Category" [ref=e71] [cursor=pointer]
+            - text:                                        
+          - text: 
+          - button "All Filters" [ref=e73] [cursor=pointer]:
+            - text: All Filters
+            - generic [ref=e74]: 
+          - button "Reset" [ref=e75] [cursor=pointer]
+          - button "Save Job Alert" [ref=e79] [cursor=pointer]:
+            - generic [ref=e80]: 
+            - generic [ref=e81]: Save Job Alert
+      - generic [ref=e84]:
+        - heading "Top Remote Tech Jobs" [level=1] [ref=e87]
+        - generic [ref=e88]:
+          - generic [ref=e90]:
+            - generic [ref=e91]:
+              - generic [ref=e92]:
+                - img [ref=e96] [cursor=pointer]
+                - generic [ref=e98]:
+                  - link "Wipfli Logo" [ref=e100] [cursor=pointer]:
+                    - /url: /company/wipfli
+                    - img "Wipfli Logo" [ref=e102]
+                  - link "Wipfli" [ref=e104] [cursor=pointer]:
+                    - /url: /company/wipfli
+                  - heading "Audit Manager - Real Estate" [level=2] [ref=e106]:
+                    - link "Audit Manager - Real Estate" [ref=e107] [cursor=pointer]:
+                      - /url: /job/audit-manager-real-estate/7109455
+                - generic [ref=e109]:
+                  - generic [ref=e110]:
+                    - generic [ref=e111]:
+                      - generic [ref=e112]:  Reposted 4 Hours Ago
+                      - text: 
+                    - generic [ref=e114]:
+                      - generic [ref=e116]: 
+                      - generic [ref=e117]: Remote or Hybrid
+                    - generic [ref=e118]:
+                      - generic [ref=e120]: 
+                      - generic [ref=e121]: Denver, CO, USA
+                  - text:  
+                - button "Collapse Button" [ref=e123] [cursor=pointer]:
+                  - generic [ref=e124]: 
+                  - text: 
+              - text:  
+            - generic [ref=e125]:
+              - generic [ref=e126]:
+                - img [ref=e130] [cursor=pointer]
+                - generic [ref=e132]:
+                  - link "Wipfli Logo" [ref=e134] [cursor=pointer]:
+                    - /url: /company/wipfli
+                    - img "Wipfli Logo" [ref=e136]
+                  - link "Wipfli" [ref=e138] [cursor=pointer]:
+                    - /url: /company/wipfli
+                  - heading "Audit Manager, Manufacturing & Distribution" [level=2] [ref=e140]:
+                    - link "Audit Manager, Manufacturing & Distribution" [ref=e141] [cursor=pointer]:
+                      - /url: /job/audit-manager-manufacturing-distribution/7274788
+                - generic [ref=e143]:
+                  - generic [ref=e144]:
+                    - generic [ref=e145]:
+                      - generic [ref=e146]:  Reposted 4 Hours Ago
+                      - text: 
+                    - generic [ref=e148]:
+                      - generic [ref=e150]: 
+                      - generic [ref=e151]: Remote or Hybrid
+                    - generic [ref=e152]:
+                      - generic [ref=e154]: 
+                      - generic [ref=e155]: Madison, WI, USA
+                  - text: 
+                - button "Collapse Button" [ref=e157] [cursor=pointer]:
+                  - generic [ref=e158]: 
+                  - text: 
+              - text: 
+            - generic [ref=e159]:
+              - generic [ref=e160]:
+                - img [ref=e164] [cursor=pointer]
+                - generic [ref=e166]:
+                  - link "Wipfli Logo" [ref=e168] [cursor=pointer]:
+                    - /url: /company/wipfli
+                    - img "Wipfli Logo" [ref=e170]
+                  - link "Wipfli" [ref=e172] [cursor=pointer]:
+                    - /url: /company/wipfli
+                  - heading "Audit Manager, Manufacturing & Distribution" [level=2] [ref=e174]:
+                    - link "Audit Manager, Manufacturing & Distribution" [ref=e175] [cursor=pointer]:
+                      - /url: /job/audit-manager-manufacturing-distribution/9163577
+                - generic [ref=e177]:
+                  - generic [ref=e178]:
+                    - generic [ref=e179]:
+                      - generic [ref=e180]:  4 Hours Ago
+                      - text: 
+                    - generic [ref=e182]:
+                      - generic [ref=e184]: 
+                      - generic [ref=e185]: Remote or Hybrid
+                    - generic [ref=e186]:
+                      - generic [ref=e188]: 
+                      - generic [ref=e189]: United States
+                  - text:  
+                - button "Collapse Button" [ref=e191] [cursor=pointer]:
+                  - generic [ref=e192]: 
+                  - text: 
+              - text:  
+            - generic [ref=e193]:
+              - generic [ref=e194]:
+                - img [ref=e198] [cursor=pointer]
+                - generic [ref=e200]:
+                  - link "Inspira Financial Logo" [ref=e202] [cursor=pointer]:
+                    - /url: /company/inspira-financial
+                    - img "Inspira Financial Logo" [ref=e204]
+                  - link "Inspira Financial" [ref=e206] [cursor=pointer]:
+                    - /url: /company/inspira-financial
+                  - heading "Sr. Product Manager- Data Warehouse (Remote)" [level=2] [ref=e208]:
+                    - link "Sr. Product Manager- Data Warehouse (Remote)" [ref=e209] [cursor=pointer]:
+                      - /url: /job/sr-product-manager-data-warehouse-remote/8878435
+                - generic [ref=e211]:
+                  - generic [ref=e212]:
+                    - generic [ref=e213]:
+                      - generic [ref=e214]:  Reposted 6 Hours Ago
+                      - text: 
+                    - generic [ref=e216]:
+                      - generic [ref=e218]: 
+                      - generic [ref=e219]: In-Office or Remote
+                    - generic [ref=e220]:
+                      - generic [ref=e222]: 
+                      - generic [ref=e223]: Chicago, IL, USA
+                  - text:  
+                - button "Collapse Button" [ref=e225] [cursor=pointer]:
+                  - generic [ref=e226]: 
+                  - text: 
+              - text:  
+            - generic [ref=e227]:
+              - generic [ref=e228]:
+                - img [ref=e232] [cursor=pointer]
+                - generic [ref=e234]:
+                  - link "Inspira Financial Logo" [ref=e236] [cursor=pointer]:
+                    - /url: /company/inspira-financial
+                    - img "Inspira Financial Logo" [ref=e238]
+                  - link "Inspira Financial" [ref=e240] [cursor=pointer]:
+                    - /url: /company/inspira-financial
+                  - heading "Health & Benefits - Project Manager (Remote)" [level=2] [ref=e242]:
+                    - link "Health & Benefits - Project Manager (Remote)" [ref=e243] [cursor=pointer]:
+                      - /url: /job/health-benefits-project-manager-remote/9162682
+                - generic [ref=e245]:
+                  - generic [ref=e246]:
+                    - generic [ref=e247]:
+                      - generic [ref=e248]:  18 Hours Ago
+                      - text: 
+                    - generic [ref=e250]:
+                      - generic [ref=e252]: 
+                      - generic [ref=e253]: In-Office or Remote
+                    - generic [ref=e254]:
+                      - generic [ref=e256]: 
+                      - generic [ref=e257]: Chicago, IL, USA
+                  - text:  
+                - button "Collapse Button" [ref=e259] [cursor=pointer]:
+                  - generic [ref=e260]: 
+                  - text: 
+              - text:  
+            - generic [ref=e261]:
+              - generic [ref=e262]:
+                - img [ref=e266] [cursor=pointer]
+                - generic [ref=e268]:
+                  - link "Boeing Logo" [ref=e270] [cursor=pointer]:
+                    - /url: /company/boeing
+                    - img "Boeing Logo" [ref=e272]
+                  - link "Boeing" [ref=e274] [cursor=pointer]:
+                    - /url: /company/boeing
+                  - heading "Technical Solutions Architect - Cybersecurity Analytics (Virtual)" [level=2] [ref=e276]:
+                    - link "Technical Solutions Architect - Cybersecurity Analytics (Virtual)" [ref=e277] [cursor=pointer]:
+                      - /url: /job/technical-solutions-architect-cybersecurity-analytics-virtual/9163320
+                - generic [ref=e279]:
+                  - generic [ref=e280]:
+                    - generic [ref=e281]:
+                      - generic [ref=e282]:  6 Hours Ago
+                      - text: 
+                    - generic [ref=e284]:
+                      - generic [ref=e286]: 
+                      - generic [ref=e287]: In-Office or Remote
+                    - generic [ref=e288]:
+                      - generic [ref=e290]: 
+                      - generic [ref=e291]: Seattle, WA, USA
+                  - text:  
+                - button "Collapse Button" [ref=e293] [cursor=pointer]:
+                  - generic [ref=e294]: 
+                  - text: 
+              - text:  
+            - generic [ref=e295]:
+              - generic [ref=e296]:
+                - img [ref=e300] [cursor=pointer]
+                - generic [ref=e302]:
+                  - link "Boeing Logo" [ref=e304] [cursor=pointer]:
+                    - /url: /company/boeing
+                    - img "Boeing Logo" [ref=e306]
+                  - link "Boeing" [ref=e308] [cursor=pointer]:
+                    - /url: /company/boeing
+                  - heading "US Domestic Regional Growth Director - Remote" [level=2] [ref=e310]:
+                    - link "US Domestic Regional Growth Director - Remote" [ref=e311] [cursor=pointer]:
+                      - /url: /job/us-domestic-regional-growth-director-remote/8260914
+                - generic [ref=e313]:
+                  - generic [ref=e314]:
+                    - generic [ref=e315]:
+                      - generic [ref=e316]:  Reposted 6 Hours Ago
+                      - text: 
+                    - generic [ref=e318]:
+                      - generic [ref=e320]: 
+                      - generic [ref=e321]: In-Office or Remote
+                    - generic [ref=e322]:
+                      - generic [ref=e324]: 
+                      - generic [ref=e325]: Bingen, WA, USA
+                  - text:  
+                - button "Collapse Button" [ref=e327] [cursor=pointer]:
+                  - generic [ref=e328]: 
+                  - text: 
+              - text:  
+            - generic [ref=e329]:
+              - generic [ref=e330]:
+                - img [ref=e334] [cursor=pointer]
+                - generic [ref=e336]:
+                  - link "Globe Life Logo" [ref=e338] [cursor=pointer]:
+                    - /url: /company/globe-life
+                    - img "Globe Life Logo" [ref=e340]
+                  - link "Globe Life" [ref=e342] [cursor=pointer]:
+                    - /url: /company/globe-life
+                  - heading "Customer Service Representative (Remote)" [level=2] [ref=e344]:
+                    - link "Customer Service Representative (Remote)" [ref=e345] [cursor=pointer]:
+                      - /url: /job/customer-service-representative-remote/9163287
+                - generic [ref=e347]:
+                  - generic [ref=e348]:
+                    - generic [ref=e349]:
+                      - generic [ref=e350]:  6 Hours Ago
+                      - text: 
+                    - generic [ref=e352]:
+                      - generic [ref=e354]: 
+                      - generic [ref=e355]: Remote
+                    - generic [ref=e356]:
+                      - generic [ref=e358]: 
+                      - generic [ref=e359]: USA
+                  - text: 
+                - button "Collapse Button" [ref=e361] [cursor=pointer]:
+                  - generic [ref=e362]: 
+                  - text: 
+              - text: 
+            - generic [ref=e363]:
+              - generic [ref=e364]:
+                - img [ref=e368] [cursor=pointer]
+                - generic [ref=e370]:
+                  - link "DraftKings Logo" [ref=e372] [cursor=pointer]:
+                    - /url: /company/draftkings
+                    - img "DraftKings Logo" [ref=e374]
+                  - link "DraftKings" [ref=e376] [cursor=pointer]:
+                    - /url: /company/draftkings
+                  - heading "Human Resources Project Manager" [level=2] [ref=e378]:
+                    - link "Human Resources Project Manager" [ref=e379] [cursor=pointer]:
+                      - /url: /job/human-resources-project-manager/9163268
+                - generic [ref=e381]:
+                  - generic [ref=e382]:
+                    - generic [ref=e383]:
+                      - generic [ref=e384]:  6 Hours Ago
+                      - text: 
+                    - generic [ref=e386]:
+                      - generic [ref=e388]: 
+                      - generic [ref=e389]: Remote or Hybrid
+                    - generic [ref=e390]:
+                      - generic [ref=e392]: 
+                      - generic [ref=e393]: United States
+                  - text:  
+                - button "Collapse Button" [ref=e395] [cursor=pointer]:
+                  - generic [ref=e396]: 
+                  - text: 
+              - text:  
+            - generic [ref=e397]:
+              - generic [ref=e398]:
+                - img [ref=e402] [cursor=pointer]
+                - generic [ref=e404]:
+                  - link "DraftKings Logo" [ref=e406] [cursor=pointer]:
+                    - /url: /company/draftkings
+                    - img "DraftKings Logo" [ref=e408]
+                  - link "DraftKings" [ref=e410] [cursor=pointer]:
+                    - /url: /company/draftkings
+                  - heading "VIP Host, Boston" [level=2] [ref=e412]:
+                    - link "VIP Host, Boston" [ref=e413] [cursor=pointer]:
+                      - /url: /job/vip-host-boston/9163266
+                - generic [ref=e415]:
+                  - generic [ref=e416]:
+                    - generic [ref=e417]:
+                      - generic [ref=e418]:  6 Hours Ago
+                      - text: 
+                    - generic [ref=e420]:
+                      - generic [ref=e422]: 
+                      - generic [ref=e423]: Remote or Hybrid
+                    - generic [ref=e424]:
+                      - generic [ref=e426]: 
+                      - generic [ref=e427]: United States
+                  - text:  
+                - button "Collapse Button" [ref=e429] [cursor=pointer]:
+                  - generic [ref=e430]: 
+                  - text: 
+              - text:  
+            - generic [ref=e431]:
+              - generic [ref=e432]:
+                - img [ref=e436] [cursor=pointer]
+                - generic [ref=e438]:
+                  - link "DraftKings Logo" [ref=e440] [cursor=pointer]:
+                    - /url: /company/draftkings
+                    - img "DraftKings Logo" [ref=e442]
+                  - link "DraftKings" [ref=e444] [cursor=pointer]:
+                    - /url: /company/draftkings
+                  - heading "Senior Director, Gaming Compliance & Risk" [level=2] [ref=e446]:
+                    - link "Senior Director, Gaming Compliance & Risk" [ref=e447] [cursor=pointer]:
+                      - /url: /job/senior-director-gaming-compliance-risk/8480305
+                - generic [ref=e449]:
+                  - generic [ref=e450]:
+                    - generic [ref=e451]:
+                      - generic [ref=e452]:  Reposted 22 Hours Ago
+                      - text: 
+                    - generic [ref=e454]:
+                      - generic [ref=e456]: 
+                      - generic [ref=e457]: Remote or Hybrid
+                    - generic [ref=e458]:
+                      - generic [ref=e460]: 
+                      - generic [ref=e461]: United States
+                  - text:  
+                - button "Collapse Button" [ref=e463] [cursor=pointer]:
+                  - generic [ref=e464]: 
+                  - text: 
+              - text:  
+            - generic [ref=e465]:
+              - generic [ref=e466]:
+                - img [ref=e470] [cursor=pointer]
+                - generic [ref=e472]:
+                  - link "CDW Logo" [ref=e474] [cursor=pointer]:
+                    - /url: /company/cdw
+                    - img "CDW Logo" [ref=e476]
+                  - link "CDW" [ref=e478] [cursor=pointer]:
+                    - /url: /company/cdw
+                  - heading "Renewal Solution Advisor" [level=2] [ref=e480]:
+                    - link "Renewal Solution Advisor" [ref=e481] [cursor=pointer]:
+                      - /url: /job/renewal-solution-advisor/9162695
+                - generic [ref=e483]:
+                  - generic [ref=e484]:
+                    - generic [ref=e485]:
+                      - generic [ref=e486]:  18 Hours Ago
+                      - text: 
+                    - generic [ref=e488]:
+                      - generic [ref=e490]: 
+                      - generic [ref=e491]: Remote or Hybrid
+                    - generic [ref=e492]:
+                      - generic [ref=e494]: 
+                      - generic [ref=e495]: IL, USA
+                  - text:  
+                - button "Collapse Button" [ref=e497] [cursor=pointer]:
+                  - generic [ref=e498]: 
+                  - text: 
+              - text:  
+            - generic [ref=e499]:
+              - generic [ref=e500]:
+                - img [ref=e504] [cursor=pointer]
+                - generic [ref=e506]:
+                  - link "CDW Logo" [ref=e508] [cursor=pointer]:
+                    - /url: /company/cdw
+                    - img "CDW Logo" [ref=e510]
+                  - link "CDW" [ref=e512] [cursor=pointer]:
+                    - /url: /company/cdw
+                  - heading "On Campus Internship - Full Sail University" [level=2] [ref=e514]:
+                    - link "On Campus Internship - Full Sail University" [ref=e515] [cursor=pointer]:
+                      - /url: /job/campus-internship-full-sail-university/9162686
+                - generic [ref=e517]:
+                  - generic [ref=e518]:
+                    - generic [ref=e519]:
+                      - generic [ref=e520]:  18 Hours Ago
+                      - text: 
+                    - generic [ref=e522]:
+                      - generic [ref=e524]: 
+                      - generic [ref=e525]: Remote or Hybrid
+                    - generic [ref=e526]:
+                      - generic [ref=e528]: 
+                      - generic [ref=e529]: FL, USA
+                  - text:  
+                - button "Collapse Button" [ref=e531] [cursor=pointer]:
+                  - generic [ref=e532]: 
+                  - text: 
+              - text:  
+            - generic [ref=e533]:
+              - generic [ref=e534]:
+                - img [ref=e538] [cursor=pointer]
+                - generic [ref=e540]:
+                  - link "CDW Logo" [ref=e542] [cursor=pointer]:
+                    - /url: /company/cdw
+                    - img "CDW Logo" [ref=e544]
+                  - link "CDW" [ref=e546] [cursor=pointer]:
+                    - /url: /company/cdw
+                  - heading "Consulting Solutions Executive - DaaS DX" [level=2] [ref=e548]:
+                    - link "Consulting Solutions Executive - DaaS DX" [ref=e549] [cursor=pointer]:
+                      - /url: /job/consulting-solutions-executive-daas-dx/9023194
+                - generic [ref=e551]:
+                  - generic [ref=e552]:
+                    - generic [ref=e553]:
+                      - generic [ref=e554]:  Reposted 18 Hours Ago
+                      - text: 
+                    - generic [ref=e556]:
+                      - generic [ref=e558]: 
+                      - generic [ref=e559]: Remote or Hybrid
+                    - generic [ref=e560]:
+                      - generic [ref=e562]: 
+                      - generic [ref=e563]: US
+                  - text:  
+                - button "Collapse Button" [ref=e565] [cursor=pointer]:
+                  - generic [ref=e566]: 
+                  - text: 
+              - text:  
+          - generic [ref=e568]:
+            - generic [ref=e571]:
+              - generic [ref=e572]: New
+              - heading "Cut your apply time in half." [level=2] [ref=e573]
+              - paragraph [ref=e574]:
+                - text: Use our
+                - strong [ref=e575]: AI Assistant
+                - text: to automatically fill your job applications.
+              - link "Use For Free" [ref=e576] [cursor=pointer]:
+                - /url: /auth/login?destination=%2fjobs
+                - text: Use For Free
+                - generic [ref=e577]: 
+            - img "Application Tracker Preview" [ref=e579]
+          - generic [ref=e581]:
+            - generic [ref=e582]:
+              - generic [ref=e583]:
+                - img [ref=e587] [cursor=pointer]
+                - generic [ref=e589]:
+                  - link "RigUp Logo" [ref=e591] [cursor=pointer]:
+                    - /url: /company/rigup
+                    - img "RigUp Logo" [ref=e593]
+                  - link "RigUp" [ref=e595] [cursor=pointer]:
+                    - /url: /company/rigup
+                  - heading "Specialist, Accounts Receivable Operations" [level=2] [ref=e597]:
+                    - link "Specialist, Accounts Receivable Operations" [ref=e598] [cursor=pointer]:
+                      - /url: /job/specialist-accounts-receivable-operations/8279256
+                - generic [ref=e600]:
+                  - generic [ref=e601]:
+                    - generic [ref=e602]:
+                      - generic [ref=e603]:  Reposted 18 Hours Ago
+                      - text: 
+                    - generic [ref=e605]:
+                      - generic [ref=e607]: 
+                      - generic [ref=e608]: Remote or Hybrid
+                    - generic [ref=e609]:
+                      - generic [ref=e611]: 
+                      - generic [ref=e612]: USA
+                  - text: 
+                - button "Collapse Button" [ref=e614] [cursor=pointer]:
+                  - generic [ref=e615]: 
+                  - text: 
+              - text: 
+            - generic [ref=e616]:
+              - generic [ref=e617]:
+                - img [ref=e621] [cursor=pointer]
+                - generic [ref=e623]:
+                  - link "RigUp Logo" [ref=e625] [cursor=pointer]:
+                    - /url: /company/rigup
+                    - img "RigUp Logo" [ref=e627]
+                  - link "RigUp" [ref=e629] [cursor=pointer]:
+                    - /url: /company/rigup
+                  - heading "Analyst, Accounts Receivable" [level=2] [ref=e631]:
+                    - link "Analyst, Accounts Receivable" [ref=e632] [cursor=pointer]:
+                      - /url: /job/analyst-accounts-receivable/8951223
+                - generic [ref=e634]:
+                  - generic [ref=e635]:
+                    - generic [ref=e636]:
+                      - generic [ref=e637]:  Reposted 18 Hours Ago
+                      - text: 
+                    - generic [ref=e639]:
+                      - generic [ref=e641]: 
+                      - generic [ref=e642]: Remote or Hybrid
+                    - generic [ref=e643]:
+                      - generic [ref=e645]: 
+                      - generic [ref=e646]: Austin, TX, USA
+                  - text: 
+                - button "Collapse Button" [ref=e648] [cursor=pointer]:
+                  - generic [ref=e649]: 
+                  - text: 
+              - text: 
+            - generic [ref=e650]:
+              - generic [ref=e651]:
+                - img [ref=e655] [cursor=pointer]
+                - generic [ref=e657]:
+                  - link "RigUp Logo" [ref=e659] [cursor=pointer]:
+                    - /url: /company/rigup
+                    - img "RigUp Logo" [ref=e661]
+                  - link "RigUp" [ref=e663] [cursor=pointer]:
+                    - /url: /company/rigup
+                  - heading "Lead, Accounts Receivable Operations" [level=2] [ref=e665]:
+                    - link "Lead, Accounts Receivable Operations" [ref=e666] [cursor=pointer]:
+                      - /url: /job/lead-accounts-receivable-operations/8930419
+                - generic [ref=e668]:
+                  - generic [ref=e669]:
+                    - generic [ref=e670]:
+                      - generic [ref=e671]:  Reposted 18 Hours Ago
+                      - text: 
+                    - generic [ref=e673]:
+                      - generic [ref=e675]: 
+                      - generic [ref=e676]: Remote or Hybrid
+                    - generic [ref=e677]:
+                      - generic [ref=e679]: 
+                      - generic [ref=e680]: USA
+                  - text:  
+                - button "Collapse Button" [ref=e682] [cursor=pointer]:
+                  - generic [ref=e683]: 
+                  - text: 
+              - text:  
+            - generic [ref=e684]:
+              - generic [ref=e685]:
+                - img [ref=e689] [cursor=pointer]
+                - generic [ref=e691]:
+                  - link "Atlassian Logo" [ref=e693] [cursor=pointer]:
+                    - /url: /company/atlassian
+                    - img "Atlassian Logo" [ref=e695]
+                  - link "Atlassian" [ref=e697] [cursor=pointer]:
+                    - /url: /company/atlassian
+                  - heading "Customer Success Manager, Mid Market" [level=2] [ref=e699]:
+                    - link "Customer Success Manager, Mid Market" [ref=e700] [cursor=pointer]:
+                      - /url: /job/customer-success-manager-mid-market/8985793
+                - generic [ref=e702]:
+                  - generic [ref=e703]:
+                    - generic [ref=e704]:
+                      - generic [ref=e705]:  Reposted 20 Hours Ago
+                      - text: 
+                    - generic [ref=e707]:
+                      - generic [ref=e709]: 
+                      - generic [ref=e710]: In-Office or Remote
+                    - generic [ref=e711]:
+                      - generic [ref=e713]: 
+                      - generic [ref=e714]: Austin, TX, USA
+                  - text:  
+                - button "Collapse Button" [ref=e716] [cursor=pointer]:
+                  - generic [ref=e717]: 
+                  - text: 
+              - text:  
+            - generic [ref=e718]:
+              - generic [ref=e719]:
+                - img [ref=e723] [cursor=pointer]
+                - generic [ref=e725]:
+                  - link "Atlassian Logo" [ref=e727] [cursor=pointer]:
+                    - /url: /company/atlassian
+                    - img "Atlassian Logo" [ref=e729]
+                  - link "Atlassian" [ref=e731] [cursor=pointer]:
+                    - /url: /company/atlassian
+                  - heading "Senior Solution Consultant - Cloud Platform" [level=2] [ref=e733]:
+                    - link "Senior Solution Consultant - Cloud Platform" [ref=e734] [cursor=pointer]:
+                      - /url: /job/senior-solution-consultant-cloud-platform/8351833
+                - generic [ref=e736]:
+                  - generic [ref=e737]:
+                    - generic [ref=e738]:
+                      - generic [ref=e739]:  Reposted 22 Hours Ago
+                      - text: 
+                    - generic [ref=e741]:
+                      - generic [ref=e743]: 
+                      - generic [ref=e744]: In-Office or Remote
+                    - generic [ref=e745]:
+                      - generic [ref=e747]: 
+                      - generic [ref=e748]: San Francisco, CA, USA
+                  - text:  
+                - button "Collapse Button" [ref=e750] [cursor=pointer]:
+                  - generic [ref=e751]: 
+                  - text: 
+              - text:  
+            - generic [ref=e752]:
+              - generic [ref=e753]:
+                - img [ref=e757] [cursor=pointer]
+                - generic [ref=e759]:
+                  - link "Atlassian Logo" [ref=e761] [cursor=pointer]:
+                    - /url: /company/atlassian
+                    - img "Atlassian Logo" [ref=e763]
+                  - link "Atlassian" [ref=e765] [cursor=pointer]:
+                    - /url: /company/atlassian
+                  - heading "Account Executive, Mid Market Central" [level=2] [ref=e767]:
+                    - link "Account Executive, Mid Market Central" [ref=e768] [cursor=pointer]:
+                      - /url: /job/account-executive-mid-market-central/8757691
+                - generic [ref=e770]:
+                  - generic [ref=e771]:
+                    - generic [ref=e772]:
+                      - generic [ref=e773]:  Reposted 22 Hours Ago
+                      - text: 
+                    - generic [ref=e775]:
+                      - generic [ref=e777]: 
+                      - generic [ref=e778]: In-Office or Remote
+                    - generic [ref=e779]:
+                      - generic [ref=e781]: 
+                      - generic [ref=e782]: Austin, TX, USA
+                  - text:  
+                - button "Collapse Button" [ref=e784] [cursor=pointer]:
+                  - generic [ref=e785]: 
+                  - text: 
+              - text:  
+            - generic [ref=e786]:
+              - generic [ref=e787]:
+                - img [ref=e791] [cursor=pointer]
+                - generic [ref=e793]:
+                  - link "Pfizer Logo" [ref=e795] [cursor=pointer]:
+                    - /url: /company/pfizer
+                    - img "Pfizer Logo" [ref=e797]
+                  - link "Pfizer" [ref=e799] [cursor=pointer]:
+                    - /url: /company/pfizer
+                  - heading "Specialty Care Field Medical, Director, non-MD" [level=2] [ref=e801]:
+                    - link "Specialty Care Field Medical, Director, non-MD" [ref=e802] [cursor=pointer]:
+                      - /url: /job/specialty-care-field-medical-director-non-md/9162591
+                - generic [ref=e804]:
+                  - generic [ref=e805]:
+                    - generic [ref=e806]:
+                      - generic [ref=e807]:  20 Hours Ago
+                      - text: 
+                    - generic [ref=e809]:
+                      - generic [ref=e811]: 
+                      - generic [ref=e812]: Remote or Hybrid
+                    - generic [ref=e813]:
+                      - generic [ref=e815]: 
+                      - tooltip "Job locations" [ref=e817] [cursor=pointer]: 6 Locations
+                  - text:  
+                - button "Collapse Button" [ref=e819] [cursor=pointer]:
+                  - generic [ref=e820]: 
+                  - text: 
+              - text:  
+            - generic [ref=e821]:
+              - generic [ref=e822]:
+                - img [ref=e826] [cursor=pointer]
+                - generic [ref=e828]:
+                  - link "Pfizer Logo" [ref=e830] [cursor=pointer]:
+                    - /url: /company/pfizer
+                    - img "Pfizer Logo" [ref=e832]
+                  - link "Pfizer" [ref=e834] [cursor=pointer]:
+                    - /url: /company/pfizer
+                  - heading "Specialty Care Field Medical, Director, MD" [level=2] [ref=e836]:
+                    - link "Specialty Care Field Medical, Director, MD" [ref=e837] [cursor=pointer]:
+                      - /url: /job/specialty-care-field-medical-director-md/9162590
+                - generic [ref=e839]:
+                  - generic [ref=e840]:
+                    - generic [ref=e841]:
+                      - generic [ref=e842]:  20 Hours Ago
+                      - text: 
+                    - generic [ref=e844]:
+                      - generic [ref=e846]: 
+                      - generic [ref=e847]: Remote or Hybrid
+                    - generic [ref=e848]:
+                      - generic [ref=e850]: 
+                      - tooltip "Job locations" [ref=e852] [cursor=pointer]: 6 Locations
+                  - text:  
+                - button "Collapse Button" [ref=e854] [cursor=pointer]:
+                  - generic [ref=e855]: 
+                  - text: 
+              - text:  
+            - generic [ref=e856]:
+              - generic [ref=e857]:
+                - img [ref=e861] [cursor=pointer]
+                - generic [ref=e863]:
+                  - link "Pfizer Logo" [ref=e865] [cursor=pointer]:
+                    - /url: /company/pfizer
+                    - img "Pfizer Logo" [ref=e867]
+                  - link "Pfizer" [ref=e869] [cursor=pointer]:
+                    - /url: /company/pfizer
+                  - heading "Senior Oncology Account Specialist Genitourinary Spokane, WA" [level=2] [ref=e871]:
+                    - link "Senior Oncology Account Specialist Genitourinary Spokane, WA" [ref=e872] [cursor=pointer]:
+                      - /url: /job/senior-oncology-account-specialist-genitourinary-spokane-wa/9162589
+                - generic [ref=e874]:
+                  - generic [ref=e875]:
+                    - generic [ref=e876]:
+                      - generic [ref=e877]:  20 Hours Ago
+                      - text: 
+                    - generic [ref=e879]:
+                      - generic [ref=e881]: 
+                      - generic [ref=e882]: Remote or Hybrid
+                    - generic [ref=e883]:
+                      - generic [ref=e885]: 
+                      - tooltip "Job locations" [ref=e887] [cursor=pointer]: 2 Locations
+                  - text:  
+                - button "Collapse Button" [ref=e889] [cursor=pointer]:
+                  - generic [ref=e890]: 
+                  - text: 
+              - text:  
+            - generic [ref=e891]:
+              - generic [ref=e892]:
+                - img [ref=e896] [cursor=pointer]
+                - generic [ref=e898]:
+                  - link "Nourish Logo" [ref=e900] [cursor=pointer]:
+                    - /url: /company/nourish
+                    - img "Nourish Logo" [ref=e902]
+                  - link "Nourish" [ref=e904] [cursor=pointer]:
+                    - /url: /company/nourish
+                  - heading "Recruiting Manager, GTM" [level=2] [ref=e906]:
+                    - link "Recruiting Manager, GTM" [ref=e907] [cursor=pointer]:
+                      - /url: /job/recruiting-manager-gtm/9162587
+                - generic [ref=e909]:
+                  - generic [ref=e910]:
+                    - generic [ref=e911]:
+                      - generic [ref=e912]:  20 Hours Ago
+                      - text: 
+                      - generic [ref=e914]:
+                        - generic [ref=e915]: 
+                        - text: Easy Apply
+                    - generic [ref=e917]:
+                      - generic [ref=e919]: 
+                      - generic [ref=e920]: In-Office or Remote
+                    - generic [ref=e921]:
+                      - generic [ref=e923]: 
+                      - tooltip "Job locations" [ref=e925] [cursor=pointer]: 2 Locations
+                  - text:  
+                - button "Collapse Button" [ref=e927] [cursor=pointer]:
+                  - generic [ref=e928]: 
+                  - text: 
+              - text: 
+          - generic [ref=e929]:
+            - navigation "Articles For the Topic" [ref=e931]:
+              - list [ref=e932]:
+                - listitem [ref=e933]:
+                  - generic:
+                    - generic: 
+                - listitem [ref=e934]:
+                  - link "Go to page 1":
+                    - /url: /jobs/remote?q=machine%20learning
+                    - text: "1"
+                - listitem [ref=e935]:
+                  - link "Go to Page 2" [ref=e936] [cursor=pointer]:
+                    - /url: /jobs/remote?q=machine%20learning&page=2
+                    - text: "2"
+                - listitem [ref=e937]:
+                  - link "Go to Page 3" [ref=e938] [cursor=pointer]:
+                    - /url: /jobs/remote?q=machine%20learning&page=3
+                    - text: "3"
+                - listitem [ref=e939]:
+                  - link "Go to Page 4" [ref=e940] [cursor=pointer]:
+                    - /url: /jobs/remote?q=machine%20learning&page=4
+                    - text: "4"
+                - listitem [ref=e941]:
+                  - link "Go to Page 5" [ref=e942] [cursor=pointer]:
+                    - /url: /jobs/remote?q=machine%20learning&page=5
+                    - text: "5"
+                - listitem [ref=e943]:
+                  - generic [ref=e944]: ...
+                - listitem [ref=e945]:
+                  - link "Go to page 1000" [ref=e946] [cursor=pointer]:
+                    - /url: /jobs/remote?q=machine%20learning&page=1000
+                    - text: "1000"
+                - listitem [ref=e947]:
+                  - link "Go to Next Page" [ref=e948] [cursor=pointer]:
+                    - /url: /jobs/remote?q=machine%20learning&page=2
+                    - generic [ref=e949]: 
+            - generic [ref=e952]:
+              - generic [ref=e954]:
+                - img "Expert contributor network" [ref=e956]
+                - generic [ref=e957]: Let Your Resume Do The Work
+                - generic [ref=e958]: Upload your resume to be matched with jobs you're a great fit for.
+              - generic [ref=e963] [cursor=pointer]: Upload Resume
+      - generic [ref=e964]:
+        - generic [ref=e967]:
+          - generic [ref=e968]:
+            - heading "Top Companies Hiring Remote" [level=2] [ref=e969]
+            - link "See All" [ref=e970] [cursor=pointer]:
+              - /url: /companies
+          - generic [ref=e971]:
+            - generic [ref=e973]:
+              - link "Inspira Financial Thumbnail" [ref=e974] [cursor=pointer]:
+                - /url: /company/inspira-financial
+                - img "Inspira Financial Thumbnail" [ref=e976]
+              - generic [ref=e978]:
+                - text: 
+                - button [ref=e981] [cursor=pointer]:
+                  - generic [ref=e982]: 
+              - generic [ref=e983]:
+                - generic [ref=e984]:
+                  - link "Inspira Financial Logo" [ref=e985] [cursor=pointer]:
+                    - /url: /company/inspira-financial
+                    - img "Inspira Financial Logo" [ref=e987]
+                  - heading "Inspira Financial" [level=2] [ref=e988]:
+                    - link "Inspira Financial" [ref=e989] [cursor=pointer]:
+                      - /url: /company/inspira-financial
+                - generic [ref=e990]: Fintech
+                - generic [ref=e991]:
+                  - generic [ref=e992]:
+                    - generic [ref=e994]: 
+                    - text: Fully Remote
+                  - generic [ref=e995]:
+                    - generic [ref=e997]: 
+                    - text: 1805 Employees
+            - generic [ref=e999]:
+              - link "Boeing Thumbnail" [ref=e1000] [cursor=pointer]:
+                - /url: /company/boeing
+                - img "Boeing Thumbnail" [ref=e1002]
+              - generic [ref=e1004]:
+                - text: 
+                - button [ref=e1007] [cursor=pointer]:
+                  - generic [ref=e1008]: 
+              - generic [ref=e1009]:
+                - generic [ref=e1010]:
+                  - link "Boeing Logo" [ref=e1011] [cursor=pointer]:
+                    - /url: /company/boeing
+                    - img "Boeing Logo" [ref=e1013]
+                  - heading "Boeing" [level=2] [ref=e1014]:
+                    - link "Boeing" [ref=e1015] [cursor=pointer]:
+                      - /url: /company/boeing
+                - generic [ref=e1016]: Aerospace • Information Technology • Software • Cybersecurity • Design • Defense • Manufacturing
+                - generic [ref=e1017]:
+                  - generic [ref=e1018]:
+                    - generic [ref=e1020]: 
+                    - generic "Los Angeles, CA<br/>Bellevue, WA<br/>Renton, WA<br/>Colorado Springs, CO<br/>Huntsville, AL<br/>North Charleston, SC<br/>Chantilly, VA<br/>Herndon, VA<br/>Chicago, IL<br/>Berkeley, MO<br/>Dallas-Fort Worth, TX<br/>Bengaluru, Karnataka <br/>Bristol, England<br/>New Delhi, Delhi<br/>Mumbai, Maharastra<br/>Pune, Maharashtra<br/>Winnipeg, Manitoba<br/>Chennai, Tamil Nadu<br/>Hyderabad, Telangana<br/>Sydney, New South Wales<br/>Richmond, British Columbia<br/>Melbourne, Victoria<br/>London, England<br/>Arlington, VA<br/>New Orleans, LA<br/>Albuquerque, New Mexico<br/>São José Dos Campos, São Paulo<br/>Warszawa, Mazowieckie<br/>Oklahoma City, Oklahoma<br/>Mesa, Arizona<br/>Everett, Washington<br/>Auburn, Washington<br/>Tukwila, Washington" [ref=e1021] [cursor=pointer]: 33 Offices
+                  - generic [ref=e1022]:
+                    - generic [ref=e1024]: 
+                    - text: 170000 Employees
+            - generic [ref=e1026]:
+              - link "CDW Thumbnail" [ref=e1027] [cursor=pointer]:
+                - /url: /company/cdw
+                - img "CDW Thumbnail" [ref=e1029]
+              - generic [ref=e1031]:
+                - text: 
+                - button [ref=e1034] [cursor=pointer]:
+                  - generic [ref=e1035]: 
+              - generic [ref=e1036]:
+                - generic [ref=e1037]:
+                  - link "CDW Logo" [ref=e1038] [cursor=pointer]:
+                    - /url: /company/cdw
+                    - img "CDW Logo" [ref=e1040]
+                  - heading "CDW" [level=2] [ref=e1041]:
+                    - link "CDW" [ref=e1042] [cursor=pointer]:
+                      - /url: /company/cdw
+                - generic [ref=e1043]: Information Technology
+                - generic [ref=e1044]:
+                  - generic [ref=e1045]:
+                    - generic [ref=e1047]: 
+                    - generic "Vernon Hills, IL<br/>Chicago, IL<br/>Tempe, AZ<br/>Plano, TX<br/>Tampa, FL<br/>Mumbai, Maharashtra<br/>London<br/>San Antonio, TX<br/>Austin, TX" [ref=e1048] [cursor=pointer]: 9 Offices
+                  - generic [ref=e1049]:
+                    - generic [ref=e1051]: 
+                    - text: 15100 Employees
+            - generic [ref=e1053]:
+              - link "Wipfli Thumbnail" [ref=e1054] [cursor=pointer]:
+                - /url: /company/wipfli
+                - img "Wipfli Thumbnail" [ref=e1056]
+              - generic [ref=e1058]:
+                - text: 
+                - button [ref=e1061] [cursor=pointer]:
+                  - generic [ref=e1062]: 
+              - generic [ref=e1063]:
+                - generic [ref=e1064]:
+                  - link "Wipfli Logo" [ref=e1065] [cursor=pointer]:
+                    - /url: /company/wipfli
+                    - img "Wipfli Logo" [ref=e1067]
+                  - heading "Wipfli" [level=2] [ref=e1068]:
+                    - link "Wipfli" [ref=e1069] [cursor=pointer]:
+                      - /url: /company/wipfli
+                - generic [ref=e1070]: Cloud • Fintech • Software • Business Intelligence • Consulting • Financial Services
+                - generic [ref=e1071]:
+                  - generic [ref=e1072]:
+                    - generic [ref=e1074]: 
+                    - generic "Milwaukee, WI<br/>Philadelphia, PA<br/>Denver, CO<br/>Chicago, IL<br/>Irvine, CA<br/>Atlanta, GA<br/>Pune<br/>Bengaluru<br/>Gujarat<br/>Angeles<br/>Augusta, ME<br/>Bedford, NH<br/>Billings, MT<br/>Bozeman, MT<br/>Detroit, MI<br/>Duluth, MN<br/>Hyderabad<br/>Eau Claire, WI<br/>Great Falls, MT<br/>Green Bay, WI<br/>Havre, MT<br/>Helena, MT<br/>Idaho Falls, ID<br/>Kalispell, MT<br/>La Crosse, WI<br/>Lincolnshire, IL<br/>Loveland, CO<br/>Madison, WI<br/>Middlebury, CT<br/>Minneapolis, MN<br/>Missoula, MT<br/>Naperville, IL<br/>Radnor, PA<br/>Reston, VA<br/>Rockford, IL<br/>Scottsdale, AZ<br/>Siloam Springs, AR<br/> South Portland, ME<br/>Spokane, WA<br/>St. Charles, MO<br/>St. Louis, MO<br/>Sterling, IL<br/>Tinley Park, IL<br/>Washington, DC<br/>Wausau, WI" [ref=e1075] [cursor=pointer]: 45 Offices
+                  - generic [ref=e1076]:
+                    - generic [ref=e1078]: 
+                    - text: 3000 Employees
+            - generic [ref=e1080]:
+              - link "Globe Life Thumbnail" [ref=e1081] [cursor=pointer]:
+                - /url: /company/globe-life
+                - img "Globe Life Thumbnail" [ref=e1083]
+              - generic [ref=e1085]:
+                - text: 
+                - button [ref=e1088] [cursor=pointer]:
+                  - generic [ref=e1089]: 
+              - generic [ref=e1090]:
+                - generic [ref=e1091]:
+                  - link "Globe Life Logo" [ref=e1092] [cursor=pointer]:
+                    - /url: /company/globe-life
+                    - img "Globe Life Logo" [ref=e1094]
+                  - heading "Globe Life" [level=2] [ref=e1095]:
+                    - link "Globe Life" [ref=e1096] [cursor=pointer]:
+                      - /url: /company/globe-life
+                - generic [ref=e1097]: Insurance • Financial Services
+                - generic [ref=e1098]:
+                  - generic [ref=e1099]:
+                    - generic [ref=e1101]: 
+                    - generic "McKinney, TX<br/>Waco, Texas<br/>Oklahoma City, OK<br/>Culver City, CA<br/>Broadview Heights, Ohio" [ref=e1102] [cursor=pointer]: 5 Offices
+                  - generic [ref=e1103]:
+                    - generic [ref=e1105]: 
+                    - text: 3000 Employees
+            - generic [ref=e1107]:
+              - link "DraftKings Thumbnail" [ref=e1108] [cursor=pointer]:
+                - /url: /company/draftkings
+                - img "DraftKings Thumbnail" [ref=e1110]
+              - generic [ref=e1112]:
+                - text: 
+                - button [ref=e1115] [cursor=pointer]:
+                  - generic [ref=e1116]: 
+              - generic [ref=e1117]:
+                - generic [ref=e1118]:
+                  - link "DraftKings Logo" [ref=e1119] [cursor=pointer]:
+                    - /url: /company/draftkings
+                    - img "DraftKings Logo" [ref=e1121]
+                  - heading "DraftKings" [level=2] [ref=e1122]:
+                    - link "DraftKings" [ref=e1123] [cursor=pointer]:
+                      - /url: /company/draftkings
+                - generic [ref=e1124]: Digital Media • Gaming • Information Technology • Software • Sports • Esports • Big Data Analytics
+                - generic [ref=e1125]:
+                  - generic [ref=e1126]:
+                    - generic [ref=e1128]: 
+                    - generic "Boston, MA<br/>Las Vegas, NV<br/>Hoboken, NJ<br/>Sofia<br/>Plovdiv<br/>London<br/>Dublin, D02 N279<br/><br/>Tel Aviv<br/>New York, NY<br/>Houston, TX" [ref=e1129] [cursor=pointer]: 11 Offices
+                  - generic [ref=e1130]:
+                    - generic [ref=e1132]: 
+                    - text: 6400 Employees
+        - generic [ref=e1134]:
+          - heading "Popular Remote Job Searches" [level=3] [ref=e1135]
+          - generic [ref=e1137]:
+            - generic [ref=e1138]:
+              - link "Remote Tech Jobs" [ref=e1139] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote
+                - generic [ref=e1140]: Remote Tech Jobs
+              - link "Remote .NET Developer Jobs" [ref=e1141] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/dev-engineering/net
+                - generic [ref=e1142]: Remote .NET Developer Jobs
+              - link "Remote Account Executive (AE) Jobs" [ref=e1143] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/sales/account-executive
+                - generic [ref=e1144]: Remote Account Executive (AE) Jobs
+              - link "Remote Account Manager (AM) Jobs" [ref=e1145] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/sales/account-management
+                - generic [ref=e1146]: Remote Account Manager (AM) Jobs
+              - link "Remote Analysis Reporting Jobs" [ref=e1147] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/data-analytics/analysis-reporting
+                - generic [ref=e1148]: Remote Analysis Reporting Jobs
+              - link "Remote Analytics Jobs" [ref=e1149] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/data-analytics/analytics
+                - generic [ref=e1150]: Remote Analytics Jobs
+              - link "Remote Android Developer Jobs" [ref=e1151] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/dev-engineering/android
+                - generic [ref=e1152]: Remote Android Developer Jobs
+              - link "Remote Business Intelligence Jobs" [ref=e1153] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/data-analytics/business-intelligence
+                - generic [ref=e1154]: Remote Business Intelligence Jobs
+              - link "Remote C# Jobs" [ref=e1155] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/dev-engineering/c-sharp
+                - generic [ref=e1156]: Remote C# Jobs
+              - link "Remote C++ Jobs" [ref=e1157] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/dev-engineering/cpp
+                - generic [ref=e1158]: Remote C++ Jobs
+              - link "Remote Content Jobs" [ref=e1159] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/content
+                - generic [ref=e1160]: Remote Content Jobs
+              - link "Remote Customer Success Jobs" [ref=e1161] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/customer-success
+                - generic [ref=e1162]: Remote Customer Success Jobs
+              - link "Remote Cyber Security Jobs" [ref=e1163] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/cybersecurity-it/security
+                - generic [ref=e1164]: Remote Cyber Security Jobs
+              - link "Remote Data & Analytics Jobs" [ref=e1165] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/data-analytics
+                - generic [ref=e1166]: Remote Data & Analytics Jobs
+              - link "Remote Data Engineer Jobs" [ref=e1167] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/data-analytics/data-engineering
+                - generic [ref=e1168]: Remote Data Engineer Jobs
+              - link "Remote Data Management Jobs" [ref=e1169] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/data-analytics/management
+                - generic [ref=e1170]: Remote Data Management Jobs
+              - link "Remote Data Science Jobs" [ref=e1171] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/data-analytics/data-science
+                - generic [ref=e1172]: Remote Data Science Jobs
+              - link "Remote UX Designer Jobs" [ref=e1173] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/design-ux
+                - generic [ref=e1174]: Remote UX Designer Jobs
+              - link "Remote DevOps Jobs" [ref=e1175] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/dev-engineering/devops
+                - generic [ref=e1176]: Remote DevOps Jobs
+              - link "Remote Engineering Manager Jobs" [ref=e1177] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/dev-engineering/management
+                - generic [ref=e1178]: Remote Engineering Manager Jobs
+              - link "Remote Finance Jobs" [ref=e1179] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/finance
+                - generic [ref=e1180]: Remote Finance Jobs
+              - link "Remote Front End Developer Jobs" [ref=e1181] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/dev-engineering/front-end
+                - generic [ref=e1182]: Remote Front End Developer Jobs
+              - link "Remote Golang Jobs" [ref=e1183] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/dev-engineering/golang
+                - generic [ref=e1184]: Remote Golang Jobs
+              - link "Remote Hardware Engineer Jobs" [ref=e1185] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/dev-engineering/hardware
+                - generic [ref=e1186]: Remote Hardware Engineer Jobs
+              - link "Remote HR Jobs" [ref=e1187] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/hr
+                - generic [ref=e1188]: Remote HR Jobs
+              - link "Remote Internships" [ref=e1189] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/internships
+                - generic [ref=e1190]: Remote Internships
+              - link "Remote iOS Developer Jobs" [ref=e1191] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/dev-engineering/ios
+                - generic [ref=e1192]: Remote iOS Developer Jobs
+              - link "Remote IT Jobs" [ref=e1193] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/cybersecurity-it/it
+                - generic [ref=e1194]: Remote IT Jobs
+              - link "Remote Java Developer Jobs" [ref=e1195] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/dev-engineering/java
+                - generic [ref=e1196]: Remote Java Developer Jobs
+              - link "Remote Javascript Jobs" [ref=e1197] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/dev-engineering/javascript
+                - generic [ref=e1198]: Remote Javascript Jobs
+              - link "Remote Legal Jobs" [ref=e1199] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/legal
+                - generic [ref=e1200]: Remote Legal Jobs
+              - link "Remote Linux Jobs" [ref=e1201] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/dev-engineering/linux
+                - generic [ref=e1202]: Remote Linux Jobs
+              - link "Remote Machine Learning Jobs" [ref=e1203] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/data-analytics/machine-learning
+                - generic [ref=e1204]: Remote Machine Learning Jobs
+              - link "Remote Marketing Jobs" [ref=e1205] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/marketing
+                - generic [ref=e1206]: Remote Marketing Jobs
+              - link "Remote Office Manager Jobs" [ref=e1207] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/operations/office-management
+                - generic [ref=e1208]: Remote Office Manager Jobs
+              - link "Remote Operations Jobs" [ref=e1209] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/operations
+                - generic [ref=e1210]: Remote Operations Jobs
+              - link "Remote Operations Manager Jobs" [ref=e1211] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/operations/operations-management
+                - generic [ref=e1212]: Remote Operations Manager Jobs
+              - link "Remote PHP Developer Jobs" [ref=e1213] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/dev-engineering/php
+                - generic [ref=e1214]: Remote PHP Developer Jobs
+              - link "Remote Product Manager Jobs" [ref=e1215] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/product
+                - generic [ref=e1216]: Remote Product Manager Jobs
+              - link "Remote Project Management Jobs" [ref=e1217] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/project-management
+                - generic [ref=e1218]: Remote Project Management Jobs
+              - link "Remote Python Jobs" [ref=e1219] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/dev-engineering/python
+                - generic [ref=e1220]: Remote Python Jobs
+              - link "Remote QA Engineer Jobs" [ref=e1221] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/dev-engineering/qa
+                - generic [ref=e1222]: Remote QA Engineer Jobs
+              - link "Remote Ruby Jobs" [ref=e1223] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/dev-engineering/ruby
+                - generic [ref=e1224]: Remote Ruby Jobs
+              - link "Remote Sales Development Representative Jobs" [ref=e1225] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/sales/sales-developement
+                - generic [ref=e1226]: Remote Sales Development Representative Jobs
+              - link "Remote Sales Engineer Jobs" [ref=e1227] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/sales/sales-engineer
+                - generic [ref=e1228]: Remote Sales Engineer Jobs
+              - link "Remote Sales Jobs" [ref=e1229] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/sales
+                - generic [ref=e1230]: Remote Sales Jobs
+              - link "Remote Sales Leadership Jobs" [ref=e1231] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/sales/leadership
+                - generic [ref=e1232]: Remote Sales Leadership Jobs
+              - link "Remote Sales Operations Jobs" [ref=e1233] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/sales/sales-operations
+                - generic [ref=e1234]: Remote Sales Operations Jobs
+              - link "Remote Salesforce Developer Jobs" [ref=e1235] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/dev-engineering/salesforce
+                - generic [ref=e1236]: Remote Salesforce Developer Jobs
+              - link "Remote Scala Jobs" [ref=e1237] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/dev-engineering/scala
+                - generic [ref=e1238]: Remote Scala Jobs
+              - link "Remote Software Engineer Jobs" [ref=e1239] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/dev-engineering
+                - generic [ref=e1240]: Remote Software Engineer Jobs
+              - link "Remote Tech Support Jobs" [ref=e1241] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/cybersecurity-it/technical-support
+                - generic [ref=e1242]: Remote Tech Support Jobs
+            - generic [ref=e1243]:
+              - heading "US Remote Jobs" [level=3] [ref=e1244]
+              - link "Remote Jobs in Albuquerque, NM" [ref=e1245] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/albuquerque
+                - generic [ref=e1246]: Remote Jobs in Albuquerque, NM
+              - link "Remote Jobs in Ann Arbor, MI" [ref=e1247] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/ann-arbor
+                - generic [ref=e1248]: Remote Jobs in Ann Arbor, MI
+              - link "Remote Jobs in Atlanta, GA" [ref=e1249] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/atlanta
+                - generic [ref=e1250]: Remote Jobs in Atlanta, GA
+              - link "Remote Jobs in Baltimore, MD" [ref=e1251] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/baltimore
+                - generic [ref=e1252]: Remote Jobs in Baltimore, MD
+              - link "Remote Jobs in Baton Rouge, LA" [ref=e1253] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/baton-rouge
+                - generic [ref=e1254]: Remote Jobs in Baton Rouge, LA
+              - link "Remote Jobs in Birmingham, AL" [ref=e1255] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/birmingham
+                - generic [ref=e1256]: Remote Jobs in Birmingham, AL
+              - link "Remote Jobs in Boise, ID" [ref=e1257] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/boise
+                - generic [ref=e1258]: Remote Jobs in Boise, ID
+              - link "Remote Jobs in Boston, MA" [ref=e1259] [cursor=pointer]:
+                - /url: https://www.builtinboston.com/jobs/remote
+                - generic [ref=e1260]: Remote Jobs in Boston, MA
+              - link "Remote Jobs in Buffalo, NY" [ref=e1261] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/buffalo
+                - generic [ref=e1262]: Remote Jobs in Buffalo, NY
+              - link "Remote Jobs in Charleston, SC" [ref=e1263] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/charleston
+                - generic [ref=e1264]: Remote Jobs in Charleston, SC
+              - link "Remote Jobs in Charlotte, NC" [ref=e1265] [cursor=pointer]:
+                - /url: https://builtincharlotte.com/jobs/remote
+                - generic [ref=e1266]: Remote Jobs in Charlotte, NC
+              - link "Remote Jobs in Chicago, IL" [ref=e1267] [cursor=pointer]:
+                - /url: https://www.builtinchicago.org/jobs/remote
+                - generic [ref=e1268]: Remote Jobs in Chicago, IL
+              - link "Remote Jobs in Cincinnati, OH" [ref=e1269] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/cincinnati
+                - generic [ref=e1270]: Remote Jobs in Cincinnati, OH
+              - link "Remote Jobs in Cleveland, OH" [ref=e1271] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/cleveland
+                - generic [ref=e1272]: Remote Jobs in Cleveland, OH
+              - link "Remote Jobs in Columbus, OH" [ref=e1273] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/columbus
+                - generic [ref=e1274]: Remote Jobs in Columbus, OH
+              - link "Remote Jobs in Dallas, TX" [ref=e1275] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/dallas-fort-worth
+                - generic [ref=e1276]: Remote Jobs in Dallas, TX
+              - link "Remote Jobs in Dayton, OH" [ref=e1277] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/dayton
+                - generic [ref=e1278]: Remote Jobs in Dayton, OH
+              - link "Remote Jobs in Denver & Boulder, CO" [ref=e1279] [cursor=pointer]:
+                - /url: https://www.builtincolorado.com/jobs/remote
+                - generic [ref=e1280]: Remote Jobs in Denver & Boulder, CO
+              - link "Remote Jobs in Des Moines, IA" [ref=e1281] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/des-moines
+                - generic [ref=e1282]: Remote Jobs in Des Moines, IA
+              - link "Remote Jobs in Detroit, MI" [ref=e1283] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/detroit
+                - generic [ref=e1284]: Remote Jobs in Detroit, MI
+              - link "Remote Jobs in Fayetteville, AR" [ref=e1285] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/fayetteville-springdale-rogers
+                - generic [ref=e1286]: Remote Jobs in Fayetteville, AR
+              - link "Remote Jobs in Greensboro, NC" [ref=e1287] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/greensboro
+                - generic [ref=e1288]: Remote Jobs in Greensboro, NC
+              - link "Remote Jobs in Hampton, VA" [ref=e1289] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/hampton-roads
+                - generic [ref=e1290]: Remote Jobs in Hampton, VA
+              - link "Remote Jobs in Hartford, CT" [ref=e1291] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/hartford
+                - generic [ref=e1292]: Remote Jobs in Hartford, CT
+              - link "Remote Jobs in Houston, TX" [ref=e1293] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/houston
+                - generic [ref=e1294]: Remote Jobs in Houston, TX
+              - link "Remote Jobs in Huntsville, AL" [ref=e1295] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/huntsville
+                - generic [ref=e1296]: Remote Jobs in Huntsville, AL
+              - link "Remote Jobs in Indianapolis, IN" [ref=e1297] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/indianapolis
+                - generic [ref=e1298]: Remote Jobs in Indianapolis, IN
+              - link "Remote Jobs in Jacksonville, FL" [ref=e1299] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/jacksonville
+                - generic [ref=e1300]: Remote Jobs in Jacksonville, FL
+              - link "Remote Jobs in Kansas City, MO" [ref=e1301] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/kansas-city
+                - generic [ref=e1302]: Remote Jobs in Kansas City, MO
+              - link "Remote Jobs in Las Vegas, NV" [ref=e1303] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/las-vegas
+                - generic [ref=e1304]: Remote Jobs in Las Vegas, NV
+              - link "Remote Jobs in Lexington, KY" [ref=e1305] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/lexington-ky
+                - generic [ref=e1306]: Remote Jobs in Lexington, KY
+              - link "Remote Jobs in Lincoln, NE" [ref=e1307] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/lincoln
+                - generic [ref=e1308]: Remote Jobs in Lincoln, NE
+              - link "Remote Jobs in Little Rock, AR" [ref=e1309] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/little-rock
+                - generic [ref=e1310]: Remote Jobs in Little Rock, AR
+              - link "Remote Jobs in Los Angeles, CA" [ref=e1311] [cursor=pointer]:
+                - /url: https://www.builtinla.com/jobs/remote
+                - generic [ref=e1312]: Remote Jobs in Los Angeles, CA
+              - link "Remote Jobs in Louisville, KY" [ref=e1313] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/louisville
+                - generic [ref=e1314]: Remote Jobs in Louisville, KY
+              - link "Remote Jobs in Madison, WI" [ref=e1315] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/madison
+                - generic [ref=e1316]: Remote Jobs in Madison, WI
+              - link "Remote Jobs in Memphis, TN" [ref=e1317] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/memphis
+                - generic [ref=e1318]: Remote Jobs in Memphis, TN
+              - link "Remote Jobs in Miami, FL" [ref=e1319] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/miami
+                - generic [ref=e1320]: Remote Jobs in Miami, FL
+              - link "Remote Jobs in Milwaukee, WI" [ref=e1321] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/milwaukee
+                - generic [ref=e1322]: Remote Jobs in Milwaukee, WI
+              - link "Remote Jobs in Minneapolis, MN" [ref=e1323] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/minneapolis-saint-paul
+                - generic [ref=e1324]: Remote Jobs in Minneapolis, MN
+              - link "Remote Jobs in Nashville, TN" [ref=e1325] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/nashville
+                - generic [ref=e1326]: Remote Jobs in Nashville, TN
+              - link "Remote Jobs in New Orleans, LA" [ref=e1327] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/new-orleans
+                - generic [ref=e1328]: Remote Jobs in New Orleans, LA
+              - link "Remote Jobs in New York City, NY" [ref=e1329] [cursor=pointer]:
+                - /url: https://www.builtinnyc.com/jobs/remote
+                - generic [ref=e1330]: Remote Jobs in New York City, NY
+              - link "Remote Jobs in Ogden, UT" [ref=e1331] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/ogden
+                - generic [ref=e1332]: Remote Jobs in Ogden, UT
+              - link "Remote Jobs in Oklahoma City, OK" [ref=e1333] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/oklahoma-city
+                - generic [ref=e1334]: Remote Jobs in Oklahoma City, OK
+              - link "Remote Jobs in Omaha, NE" [ref=e1335] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/omaha
+                - generic [ref=e1336]: Remote Jobs in Omaha, NE
+              - link "Remote Jobs in Orlando, FL" [ref=e1337] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/orlando
+                - generic [ref=e1338]: Remote Jobs in Orlando, FL
+              - link "Remote Jobs in Palm Bay, FL" [ref=e1339] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/palm-bay-melbourne-titusville
+                - generic [ref=e1340]: Remote Jobs in Palm Bay, FL
+              - link "Remote Jobs in Pensacola, FL" [ref=e1341] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/pensacola
+                - generic [ref=e1342]: Remote Jobs in Pensacola, FL
+              - link "Remote Jobs in Peoria, IL" [ref=e1343] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/peoria
+                - generic [ref=e1344]: Remote Jobs in Peoria, IL
+              - link "Remote Jobs in Philadelphia, PA" [ref=e1345] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/philadelphia
+                - generic [ref=e1346]: Remote Jobs in Philadelphia, PA
+              - link "Remote Jobs in Phoenix, AZ" [ref=e1347] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/phoenix-mesa-scottsdale
+                - generic [ref=e1348]: Remote Jobs in Phoenix, AZ
+              - link "Remote Jobs in Pittsburgh, PA" [ref=e1349] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/pittsburgh
+                - generic [ref=e1350]: Remote Jobs in Pittsburgh, PA
+              - link "Remote Jobs in Portland, OR" [ref=e1351] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/portland
+                - generic [ref=e1352]: Remote Jobs in Portland, OR
+              - link "Remote Jobs in Portland, ME" [ref=e1353] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/portland-me
+                - generic [ref=e1354]: Remote Jobs in Portland, ME
+              - link "Remote Jobs in Providence, RI" [ref=e1355] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/providence
+                - generic [ref=e1356]: Remote Jobs in Providence, RI
+              - link "Remote Jobs in Provo, UT" [ref=e1357] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/provo
+                - generic [ref=e1358]: Remote Jobs in Provo, UT
+              - link "Remote Jobs in Raleigh, NC" [ref=e1359] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/raleigh-durham
+                - generic [ref=e1360]: Remote Jobs in Raleigh, NC
+              - link "Remote Jobs in Reno, NV" [ref=e1361] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/reno
+                - generic [ref=e1362]: Remote Jobs in Reno, NV
+              - link "Remote Jobs in Richmond, VA" [ref=e1363] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/richmond
+                - generic [ref=e1364]: Remote Jobs in Richmond, VA
+              - link "Remote Jobs in Rochester, NY" [ref=e1365] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/rochester
+                - generic [ref=e1366]: Remote Jobs in Rochester, NY
+              - link "Remote Jobs in Sacramento, CA" [ref=e1367] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/sacramento
+                - generic [ref=e1368]: Remote Jobs in Sacramento, CA
+              - link "Remote Jobs in Salt Lake City, UT" [ref=e1369] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/salt-lake-city
+                - generic [ref=e1370]: Remote Jobs in Salt Lake City, UT
+              - link "Remote Jobs in San Antonio, TX" [ref=e1371] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/san-antonio
+                - generic [ref=e1372]: Remote Jobs in San Antonio, TX
+              - link "Remote Jobs in San Diego, CA" [ref=e1373] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/san-diego
+                - generic [ref=e1374]: Remote Jobs in San Diego, CA
+              - link "Remote Jobs in San Francisco, CA" [ref=e1375] [cursor=pointer]:
+                - /url: https://www.builtinsf.com/jobs/remote
+                - generic [ref=e1376]: Remote Jobs in San Francisco, CA
+              - link "Remote Jobs in San Luis Obispo, CA" [ref=e1377] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/san-luis-obispo
+                - generic [ref=e1378]: Remote Jobs in San Luis Obispo, CA
+              - link "Remote Jobs in Santa Cruz, CA" [ref=e1379] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/santa-cruz
+                - generic [ref=e1380]: Remote Jobs in Santa Cruz, CA
+              - link "Remote Jobs in Seattle, WA" [ref=e1381] [cursor=pointer]:
+                - /url: https://www.builtinseattle.com/jobs/remote
+                - generic [ref=e1382]: Remote Jobs in Seattle, WA
+              - link "Remote Jobs in Spokane, WA" [ref=e1383] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/spokane
+                - generic [ref=e1384]: Remote Jobs in Spokane, WA
+              - link "Remote Jobs in St. Louis, MO" [ref=e1385] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/st-louis
+                - generic [ref=e1386]: Remote Jobs in St. Louis, MO
+              - link "Remote Jobs in Tallahassee, FL" [ref=e1387] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/tallahassee
+                - generic [ref=e1388]: Remote Jobs in Tallahassee, FL
+              - link "Remote Jobs in Tampa Bay, FL" [ref=e1389] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/tampa-bay
+                - generic [ref=e1390]: Remote Jobs in Tampa Bay, FL
+              - link "Remote Jobs in Tucson, AZ" [ref=e1391] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/tucson
+                - generic [ref=e1392]: Remote Jobs in Tucson, AZ
+              - link "Remote Jobs in Tulsa, OK" [ref=e1393] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/tulsa
+                - generic [ref=e1394]: Remote Jobs in Tulsa, OK
+              - link "Remote Jobs in Washington, DC" [ref=e1395] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/washington-dc
+                - generic [ref=e1396]: Remote Jobs in Washington, DC
+              - link "Remote Jobs in Wichita, KS" [ref=e1397] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/wichita
+                - generic [ref=e1398]: Remote Jobs in Wichita, KS
+              - link "Remote Jobs in Wilmington, NC" [ref=e1399] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/wilmington
+                - generic [ref=e1400]: Remote Jobs in Wilmington, NC
+            - generic [ref=e1401]:
+              - heading "International Remote Jobs" [level=3] [ref=e1402]
+              - link "Remote Jobs in Brazil" [ref=e1403] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/sam/brazil
+                - generic [ref=e1404]: Remote Jobs in Brazil
+              - link "Remote Jobs in Czechia" [ref=e1405] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/eu/czechia
+                - generic [ref=e1406]: Remote Jobs in Czechia
+              - link "Remote Jobs in France" [ref=e1407] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/eu/france
+                - generic [ref=e1408]: Remote Jobs in France
+              - link "Remote Jobs in Germany" [ref=e1409] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/eu/germany
+                - generic [ref=e1410]: Remote Jobs in Germany
+              - link "Remote Jobs in Hungary" [ref=e1411] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/eu/hungary
+                - generic [ref=e1412]: Remote Jobs in Hungary
+              - link "Remote Jobs in India" [ref=e1413] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/as/india
+                - generic [ref=e1414]: Remote Jobs in India
+              - link "Remote Jobs in Israel" [ref=e1415] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/mena/israel
+                - generic [ref=e1416]: Remote Jobs in Israel
+              - link "Remote Jobs in Italy" [ref=e1417] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/eu/italy
+                - generic [ref=e1418]: Remote Jobs in Italy
+              - link "Remote Jobs in Japan" [ref=e1419] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/as/japan
+                - generic [ref=e1420]: Remote Jobs in Japan
+              - link "Remote Jobs in Malaysia" [ref=e1421] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/as/malaysia
+                - generic [ref=e1422]: Remote Jobs in Malaysia
+              - link "Remote Jobs in Mexico" [ref=e1423] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/na/mexico
+                - generic [ref=e1424]: Remote Jobs in Mexico
+              - link "Remote Jobs in Netherlands" [ref=e1425] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/eu/netherlands
+                - generic [ref=e1426]: Remote Jobs in Netherlands
+              - link "Remote Jobs in New Zealand" [ref=e1427] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/oc/new-zealand
+                - generic [ref=e1428]: Remote Jobs in New Zealand
+              - link "Remote Jobs in Poland" [ref=e1429] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/eu/poland
+                - generic [ref=e1430]: Remote Jobs in Poland
+              - link "Remote Jobs in Portugal" [ref=e1431] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/eu/portugal
+                - generic [ref=e1432]: Remote Jobs in Portugal
+              - link "Remote Jobs in Romania" [ref=e1433] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/eu/romania
+                - generic [ref=e1434]: Remote Jobs in Romania
+              - link "Remote Jobs in Spain" [ref=e1435] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/eu/spain
+                - generic [ref=e1436]: Remote Jobs in Spain
+              - link "Remote Jobs in Philippines" [ref=e1437] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/as/philippines
+                - generic [ref=e1438]: Remote Jobs in Philippines
+              - link "Remote Jobs in Turkey" [ref=e1439] [cursor=pointer]:
+                - /url: https://builtin.com/jobs/remote/mena/turkey
+                - generic [ref=e1440]: Remote Jobs in Turkey
+  - generic:            
+  - contentinfo [ref=e1441]:
+    - generic [ref=e1443]:
+      - generic [ref=e1444]:
+        - generic [ref=e1445]:
+          - link "BuiltIn" [ref=e1447] [cursor=pointer]:
+            - /url: /
+            - img "BuiltIn" [ref=e1448]
+          - img "United We Tech" [ref=e1450]
+          - generic [ref=e1451]: Built In is the online community for startups and tech companies. Find startup jobs, tech news and events.
+          - generic [ref=e1452]:
+            - link "facebook" [ref=e1453] [cursor=pointer]:
+              - /url: https://facebook.com/builtinhq
+              - generic [ref=e1454]: 
+            - link "twitter" [ref=e1455] [cursor=pointer]:
+              - /url: https://twitter.com/builtin
+              - generic [ref=e1456]: 
+            - link "instagram" [ref=e1457] [cursor=pointer]:
+              - /url: https://www.instagram.com/builtin
+              - generic [ref=e1458]: 
+            - link "LinkedIn" [ref=e1459] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/3763094
+              - generic [ref=e1460]: 
+        - generic [ref=e1461]:
+          - generic [ref=e1462]: About
+          - navigation "About" [ref=e1463]:
+            - link "Our Story" [ref=e1465] [cursor=pointer]:
+              - /url: https://builtin.com/our-story
+            - link "Careers" [ref=e1467] [cursor=pointer]:
+              - /url: https://employers.builtin.com/careers/
+            - link "Our Staff Writers" [ref=e1469] [cursor=pointer]:
+              - /url: https://builtin.com/our-staff
+            - link "Content Descriptions" [ref=e1471] [cursor=pointer]:
+              - /url: https://builtin.com/content-descriptions
+        - generic [ref=e1472]:
+          - generic [ref=e1473]: Get Involved
+          - navigation "Get Involved" [ref=e1474]:
+            - link "Recruit With Built In" [ref=e1476] [cursor=pointer]:
+              - /url: https://employers.builtin.com/membership?utm_medium=BIReferral&utm_source=foremployers
+            - link "Become an Expert Contributor" [ref=e1478] [cursor=pointer]:
+              - /url: https://builtin.com/expert-contributors
+        - generic [ref=e1479]:
+          - generic [ref=e1480]: Resources
+          - navigation "Resources" [ref=e1481]:
+            - link "Customer Support" [ref=e1483] [cursor=pointer]:
+              - /url: https://knowledgebase.builtin.com/s/
+            - link "Share Feedback" [ref=e1485] [cursor=pointer]:
+              - /url: https://form.jotform.com/223044927257054
+            - link "Report a Bug" [ref=e1487] [cursor=pointer]:
+              - /url: https://knowledgebase.builtin.com/s/contactsupport
+            - link "Tech Job Tools + Career Resources" [ref=e1489] [cursor=pointer]:
+              - /url: https://builtin.com/articles/grow-your-career
+            - link "Browse Jobs" [ref=e1491] [cursor=pointer]:
+              - /url: https://builtin.com/browse-jobs
+            - link "Tech A-Z" [ref=e1493] [cursor=pointer]:
+              - /url: https://builtin.com/tech-dictionary
+        - generic [ref=e1494]:
+          - generic [ref=e1495]: Tech Hubs
+          - navigation "Tech Hubs" [ref=e1496]:
+            - link "Our Sites" [ref=e1498] [cursor=pointer]:
+              - /url: https://builtin.com/our-sites
+      - generic [ref=e1499]:
+        - navigation "Footer Bottom Navigation" [ref=e1500]:
+          - link "Learning Lab User Agreement" [ref=e1501] [cursor=pointer]:
+            - /url: https://builtin.com/learning-lab-user-agreement
+          - link "Accessibility Statement" [ref=e1502] [cursor=pointer]:
+            - /url: https://builtin.com/accessibility-statement
+          - link "Copyright Policy" [ref=e1503] [cursor=pointer]:
+            - /url: https://builtin.com/copyright-policy
+          - link "Privacy Policy" [ref=e1504] [cursor=pointer]:
+            - /url: https://builtin.com/privacy-policy
+          - link "Terms of Use" [ref=e1505] [cursor=pointer]:
+            - /url: https://builtin.com/community-terms-of-use
+          - link "Your Privacy Choices/Cookie Settings" [ref=e1506] [cursor=pointer]:
+            - /url: https://builtin.com/california-do-not-sell-my-information
+          - link "CA Notice of Collection" [ref=e1507] [cursor=pointer]:
+            - /url: https://builtin.com/ca-notice-collection
+        - generic [ref=e1508]: © Built In 2026

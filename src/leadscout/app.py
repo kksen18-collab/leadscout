@@ -387,8 +387,14 @@ def create_app() -> gr.Blocks:
         refresh_activity_btn.click(fn=refresh_activity, inputs=[log_state], outputs=[activity_html, log_state])
         clear_activity_btn.click(fn=clear_activity, outputs=[activity_html, log_state])
         refresh_prospects_btn.click(fn=refresh_prospects, outputs=[prospects_html, prospects_state])
-        export_csv_btn.click(fn=lambda: export("csv"), outputs=[export_file])
-        export_json_btn.click(fn=lambda: export("json"), outputs=[export_file])
+        async def export_csv():
+            return await export("csv")
+
+        async def export_json():
+            return await export("json")
+
+        export_csv_btn.click(fn=export_csv, outputs=[export_file])
+        export_json_btn.click(fn=export_json, outputs=[export_file])
 
     return demo
 

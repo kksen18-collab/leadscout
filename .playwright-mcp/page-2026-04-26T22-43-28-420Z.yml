@@ -1,0 +1,964 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#gnav-header-end"
+  - main [ref=e3]:
+    - generic [ref=e5]:
+      - navigation "Primary" [ref=e7]:
+        - generic [ref=e9]:
+          - generic [ref=e10]:
+            - generic [ref=e11]:
+              - button "Skip to main content" [ref=e12] [cursor=pointer]:
+                - generic [ref=e13]: Skip to main content
+              - link "Indeed Home" [ref=e14] [cursor=pointer]:
+                - /url: /?from=gnav-jobsearch--indeedmobile
+                - img [ref=e16]
+              - list [ref=e18]:
+                - listitem [ref=e19]:
+                  - link "Home" [ref=e21] [cursor=pointer]:
+                    - /url: https://www.indeed.com/
+                - listitem [ref=e22]:
+                  - link "Company reviews" [ref=e24] [cursor=pointer]:
+                    - /url: https://www.indeed.com/companies
+                - listitem [ref=e25]:
+                  - link "Find salaries" [ref=e27] [cursor=pointer]:
+                    - /url: https://www.indeed.com/career/salaries
+            - generic [ref=e28]:
+              - list [ref=e29]:
+                - listitem [ref=e30]:
+                  - link "Sign in" [ref=e33] [cursor=pointer]:
+                    - /url: https://secure.indeed.com/auth?hl=en_US&co=US&continue=https%3A%2F%2Fwww.indeed.com%2Fjobs%3Fq%3DAI%252FML%26l%3DUnited%2BStates&tmpl=desktop&from=gnav-util-jobsearch--indeedmobile&jsContinue=https%3A%2F%2Fonboarding.indeed.com%2Fonboarding%3Fhl%3Den_US%26co%3DUS%26from%3Dgnav-jobsearch--indeedmobile&empContinue=https%3A%2F%2Faccount.indeed.com%2Fmyaccess
+              - link "Employers / Post Job" [ref=e38] [cursor=pointer]:
+                - /url: https://www.indeed.com/hire?co=US&hl=en
+          - generic [ref=e39]: Start of main content
+      - generic [ref=e41]:
+        - search [ref=e46]:
+          - generic [ref=e49]:
+            - generic [ref=e51]:
+              - generic [ref=e52]:
+                - generic [ref=e53]: "Keyword : all jobs"
+                - generic [ref=e56]:
+                  - img [ref=e58]
+                  - 'combobox "search: Job title, keywords, or company" [ref=e60]': AI/ML
+                  - button "Clear what input" [ref=e62] [cursor=pointer]:
+                    - img [ref=e63]
+              - separator [ref=e65]:
+                - generic [ref=e66]: "&nbsp;"
+              - generic [ref=e67]:
+                - generic [ref=e68]: Edit location input box label
+                - generic [ref=e71]:
+                  - img [ref=e73]
+                  - combobox "Edit location" [ref=e75]: United States
+                  - button "Clear location input" [ref=e77] [cursor=pointer]:
+                    - img [ref=e78]
+            - button "Search" [ref=e81] [cursor=pointer]
+          - list [ref=e84]:
+            - button "Pay filter" [ref=e86] [cursor=pointer]: Pay
+            - button "Remote filter" [ref=e88] [cursor=pointer]: Remote
+            - button "Job Type filter" [ref=e90] [cursor=pointer]: Job Type
+            - button "Experience level filter" [ref=e92] [cursor=pointer]: Experience level
+            - button "Education filter" [ref=e94] [cursor=pointer]: Education
+            - button "Encouraged to apply filter" [ref=e96] [cursor=pointer]: Encouraged to apply
+            - button "Date posted filter" [ref=e98] [cursor=pointer]: Date posted
+        - generic [ref=e104]:
+          - generic [ref=e105]:
+            - generic [ref=e106]:
+              - link "Upload your resume" [ref=e107] [cursor=pointer]:
+                - /url: /promo/resume?from=serptop3&subfrom=resprmrtop&trk.origin=jobsearch&trk.variant=resprmrtop&trk.tk=1jn5vcfduggpf87l
+              - text: "- Let employers find you"
+              - separator [ref=e108]:
+                - generic [ref=e109]: "&nbsp;"
+            - generic [ref=e110]:
+              - generic [ref=e111]:
+                - heading "AI/ML jobs in United States" [level=1] [ref=e112]
+                - button "help icon" [ref=e115] [cursor=pointer]:
+                  - img "help icon" [ref=e116]
+              - generic [ref=e120]:
+                - generic [ref=e121]: "Sort by:"
+                - generic [ref=e122]:
+                  - text: relevance -
+                  - 'link "Sort by: date" [ref=e123] [cursor=pointer]':
+                    - /url: /jobs?q=AI%2FML&l=United%20States&sort=date
+                    - text: date
+            - list [ref=e127]:
+              - listitem
+              - listitem [ref=e128]:
+                - generic [ref=e130]:
+                  - generic:
+                    - generic [ref=e133]:
+                      - generic [ref=e134]:
+                        - heading "full details of AI / ML Engineer" [level=2] [ref=e135]:
+                          - button "full details of AI / ML Engineer" [pressed] [ref=e136] [cursor=pointer]: AI / ML Engineer
+                        - generic [ref=e141]: Easily apply
+                      - generic [ref=e142]:
+                        - generic [ref=e144]:
+                          - generic [ref=e146]: Magentic Ai
+                          - generic [ref=e148]: Remote
+                        - list [ref=e150]:
+                          - listitem [ref=e151]:
+                            - generic [ref=e154]: From $9,638.15 a year
+                          - listitem [ref=e155]:
+                            - generic [ref=e158]: Full-time
+                      - button "Save job Toggle" [ref=e160] [cursor=pointer]:
+                        - img [ref=e161]
+                    - generic [ref=e163]:
+                      - list [ref=e165]:
+                        - listitem [ref=e166]: Design and build machine learning models that solve real business problems, from.
+                        - listitem [ref=e167]: Experimentation to full production deployment.
+                        - listitem [ref=e168]: "Pay: From $9,638.15 per year."
+                      - list [ref=e172]:
+                        - listitem [ref=e173]:
+                          - generic [ref=e174]:
+                            - text: View all
+                            - link "Magentic Ai jobs in Remote" [ref=e175] [cursor=pointer]:
+                              - /url: /q-magentic-ai-l-remote-jobs.html
+                            - text: "-"
+                            - link "Remote jobs" [ref=e176] [cursor=pointer]:
+                              - /url: /l-remote-jobs.html
+                            - text: "-"
+                            - link "AI/ML Engineer jobs in Remote" [ref=e177] [cursor=pointer]:
+                              - /url: /q-ai-ml-engineer-l-remote-jobs.html
+                        - listitem [ref=e178]:
+                          - generic [ref=e179]:
+                            - text: "Salary Search:"
+                            - link "AI / ML Engineer salaries in Remote" [ref=e180] [cursor=pointer]:
+                              - /url: /career/ai%2Fml-engineer/salaries?campaignid=serp-more&fromjk=d11eadaa93cdacc0&from=serp-more
+              - listitem [ref=e182]:
+                - generic [ref=e184]:
+                  - generic:
+                    - generic [ref=e187]:
+                      - generic [ref=e188]:
+                        - heading "full details of AI Engineer" [level=2] [ref=e189]:
+                          - button "full details of AI Engineer" [ref=e190] [cursor=pointer]: AI Engineer
+                        - generic [ref=e195]: Easily apply
+                      - generic [ref=e196]:
+                        - generic [ref=e198]:
+                          - generic [ref=e200]: Pytho AI
+                          - generic [ref=e201]: San Francisco, CA
+                        - list [ref=e203]:
+                          - listitem [ref=e204]:
+                            - generic [ref=e207]: Full-time
+                          - listitem [ref=e208]:
+                            - generic [ref=e211]: Health insurance
+                      - button "Save job Toggle" [ref=e213] [cursor=pointer]:
+                        - img [ref=e214]
+                    - generic [ref=e216]:
+                      - list [ref=e218]:
+                        - listitem [ref=e219]: You will work across the full ML lifecycle — transforming messy, real-world data into production-grade models deployed in high-stakes environments.
+                      - list [ref=e223]:
+                        - listitem [ref=e224]:
+                          - generic [ref=e225]:
+                            - text: View all
+                            - link "Pytho AI jobs in San Francisco, CA" [ref=e226] [cursor=pointer]:
+                              - /url: /q-pytho-ai-l-san-francisco,-ca-jobs.html
+                            - text: "-"
+                            - link "San Francisco jobs" [ref=e227] [cursor=pointer]:
+                              - /url: /l-san-francisco,-ca-jobs.html
+                            - text: "-"
+                            - link "AI Developer jobs in San Francisco, CA" [ref=e228] [cursor=pointer]:
+                              - /url: /q-ai-developer-l-san-francisco,-ca-jobs.html
+                        - listitem [ref=e229]:
+                          - generic [ref=e230]:
+                            - text: "Salary Search:"
+                            - link "AI Engineer salaries in San Francisco, CA" [ref=e231] [cursor=pointer]:
+                              - /url: /career/ai-developer/salaries/San-Francisco--CA?campaignid=serp-more&fromjk=da6af27e295a0709&from=serp-more
+              - listitem [ref=e233]:
+                - generic [ref=e235]:
+                  - generic:
+                    - generic [ref=e238]:
+                      - generic [ref=e239]:
+                        - heading "full details of AI/ML Engineer" [level=2] [ref=e240]:
+                          - button "full details of AI/ML Engineer" [ref=e241] [cursor=pointer]: AI/ML Engineer
+                        - generic [ref=e246]: Easily apply
+                      - generic [ref=e247]:
+                        - generic [ref=e249]:
+                          - generic [ref=e251]: Expertshub.ai
+                          - generic [ref=e252]: Hybrid work in San Antonio, TX 78218
+                        - list [ref=e254]:
+                          - listitem [ref=e255]:
+                            - generic [ref=e258]: $67,053.59 - $100,000.00 a year
+                          - listitem [ref=e259]:
+                            - generic [ref=e262]: Contract
+                      - button "Save job Toggle" [ref=e264] [cursor=pointer]:
+                        - img [ref=e265]
+                    - generic [ref=e267]:
+                      - list [ref=e269]:
+                        - listitem [ref=e270]: Your expertise will enable us to build intelligent systems, optimize data workflows, and deploy models that transform raw data into actionable intelligence.
+                      - list [ref=e274]:
+                        - listitem [ref=e275]:
+                          - generic [ref=e276]:
+                            - text: View all
+                            - link "Expertshub.ai jobs in San Antonio, TX" [ref=e277] [cursor=pointer]:
+                              - /url: /q-expertshub-ai-l-san-antonio,-tx-jobs.html
+                            - text: "-"
+                            - link "San Antonio jobs" [ref=e278] [cursor=pointer]:
+                              - /url: /l-san-antonio,-tx-jobs.html
+                        - listitem [ref=e279]:
+                          - generic [ref=e280]:
+                            - text: "Salary Search:"
+                            - link "AI/ML Engineer salaries in San Antonio, TX" [ref=e281] [cursor=pointer]:
+                              - /url: /career/ai%2Fml-engineer/salaries/78218--TX?campaignid=serp-more&fromjk=2ad3f1b610f1a070&from=serp-more
+              - listitem [ref=e283]:
+                - generic [ref=e285]:
+                  - generic:
+                    - generic [ref=e288]:
+                      - generic [ref=e289]:
+                        - heading "full details of AI Engineer" [level=2] [ref=e290]:
+                          - button "full details of AI Engineer" [ref=e291] [cursor=pointer]: AI Engineer
+                        - generic [ref=e296]: Easily apply
+                      - generic [ref=e297]:
+                        - generic [ref=e299]:
+                          - generic [ref=e301]: AKIVA AI
+                          - generic [ref=e302]: Remote in United States
+                        - list [ref=e304]:
+                          - listitem [ref=e305]:
+                            - generic [ref=e308]: $125,000 - $225,000 a year
+                          - listitem [ref=e309]:
+                            - generic [ref=e312]: Part-time
+                          - listitem [ref=e313]:
+                            - generic [ref=e316]: 401(k)
+                          - listitem [ref=e317]:
+                            - generic [ref=e320]: Health insurance
+                          - listitem [ref=e321]:
+                            - generic [ref=e324]: 401(k) matching
+                          - listitem [ref=e325]:
+                            - generic [ref=e328]: Paid time off
+                          - listitem [ref=e329]:
+                            - generic [ref=e332]: Vision insurance
+                          - listitem [ref=e333]:
+                            - generic [ref=e336]: Dental insurance
+                      - button "Save job Toggle" [ref=e338] [cursor=pointer]:
+                        - img [ref=e339]
+                    - generic [ref=e341]:
+                      - list [ref=e343]:
+                        - listitem [ref=e344]: AKIVA is an AI-native engineering firm delivering domain-specific solutions and enterprise services from strategy through deployment.
+                      - list [ref=e348]:
+                        - listitem [ref=e349]:
+                          - generic [ref=e350]:
+                            - text: View all
+                            - link "AKIVA AI jobs in United States" [ref=e351] [cursor=pointer]:
+                              - /url: /q-akiva-ai-l-united-states-jobs.html
+                            - text: "-"
+                            - link "United States jobs" [ref=e352] [cursor=pointer]:
+                              - /url: /l-united-states-jobs.html
+                            - text: "-"
+                            - link "AI Developer jobs in United States" [ref=e353] [cursor=pointer]:
+                              - /url: /q-ai-developer-l-united-states-jobs.html
+                        - listitem [ref=e354]:
+                          - generic [ref=e355]:
+                            - text: "Salary Search:"
+                            - link "AI Engineer salaries in United States" [ref=e356] [cursor=pointer]:
+                              - /url: /career/ai-developer/salaries?campaignid=serp-more&fromjk=4040f170186d05f1&from=serp-more
+              - listitem [ref=e358]:
+                - generic [ref=e360]:
+                  - generic:
+                    - generic [ref=e363]:
+                      - generic [ref=e364]:
+                        - heading "full details of AI Research Engineer" [level=2] [ref=e365]:
+                          - button "full details of AI Research Engineer" [ref=e366] [cursor=pointer]: AI Research Engineer
+                        - generic [ref=e371]: Easily apply
+                      - generic [ref=e372]:
+                        - generic [ref=e374]:
+                          - generic [ref=e376]: Xterra AI
+                          - generic [ref=e377]: San Francisco, CA
+                        - list [ref=e379]:
+                          - listitem [ref=e380]:
+                            - generic [ref=e383]: Full-time
+                      - button "Save job Toggle" [ref=e385] [cursor=pointer]:
+                        - img [ref=e386]
+                    - generic [ref=e388]:
+                      - list [ref=e390]:
+                        - listitem [ref=e391]: You'll design and ship systems that other engineers and researchers depend on, and you'll have significant latitude in how those systems are built.
+                      - list [ref=e395]:
+                        - listitem [ref=e396]:
+                          - generic [ref=e397]:
+                            - text: View all
+                            - link "Xterra AI jobs in San Francisco, CA" [ref=e398] [cursor=pointer]:
+                              - /url: /q-xterra-ai-l-san-francisco,-ca-jobs.html
+                            - text: "-"
+                            - link "San Francisco jobs" [ref=e399] [cursor=pointer]:
+                              - /url: /l-san-francisco,-ca-jobs.html
+                            - text: "-"
+                            - link "Research Engineer jobs in San Francisco, CA" [ref=e400] [cursor=pointer]:
+                              - /url: /q-research-engineer-l-san-francisco,-ca-jobs.html
+                        - listitem [ref=e401]:
+                          - generic [ref=e402]:
+                            - text: "Salary Search:"
+                            - link "AI Research Engineer salaries in San Francisco, CA" [ref=e403] [cursor=pointer]:
+                              - /url: /career/research-engineer/salaries/San-Francisco--CA?campaignid=serp-more&fromjk=107f5a488a4bc3c9&from=serp-more
+              - listitem
+              - listitem [ref=e405]:
+                - generic [ref=e407]:
+                  - generic:
+                    - generic [ref=e410]:
+                      - generic [ref=e411]:
+                        - heading "full details of AI Data Engineer" [level=2] [ref=e412]:
+                          - button "full details of AI Data Engineer" [ref=e413] [cursor=pointer]: AI Data Engineer
+                        - generic [ref=e418]: Easily apply
+                      - generic [ref=e419]:
+                        - generic [ref=e421]:
+                          - generic [ref=e423]: Xterra AI
+                          - generic [ref=e424]: San Francisco, CA
+                        - list [ref=e426]:
+                          - listitem [ref=e427]:
+                            - generic [ref=e430]: Full-time
+                      - button "Save job Toggle" [ref=e432] [cursor=pointer]:
+                        - img [ref=e433]
+                    - generic [ref=e435]:
+                      - list [ref=e437]:
+                        - listitem [ref=e438]: "Design and Implement Autonomous Data Pipelines: Develop data ingestion and transformation workflows that leverage AI agents for schema inference, anomaly…"
+                      - list [ref=e442]:
+                        - listitem [ref=e443]:
+                          - generic [ref=e444]:
+                            - text: View all
+                            - link "Xterra AI jobs in San Francisco, CA" [ref=e445] [cursor=pointer]:
+                              - /url: /q-xterra-ai-l-san-francisco,-ca-jobs.html
+                            - text: "-"
+                            - link "San Francisco jobs" [ref=e446] [cursor=pointer]:
+                              - /url: /l-san-francisco,-ca-jobs.html
+                            - text: "-"
+                            - link "Data Engineer jobs in San Francisco, CA" [ref=e447] [cursor=pointer]:
+                              - /url: /q-data-engineer-l-san-francisco,-ca-jobs.html
+                        - listitem [ref=e448]:
+                          - generic [ref=e449]:
+                            - text: "Salary Search:"
+                            - link "AI Data Engineer salaries in San Francisco, CA" [ref=e450] [cursor=pointer]:
+                              - /url: /career/data-engineer/salaries/San-Francisco--CA?campaignid=serp-more&fromjk=d74d7a104a6ab274&from=serp-more
+              - listitem [ref=e452]:
+                - generic [ref=e454]:
+                  - generic:
+                    - generic [ref=e457]:
+                      - generic [ref=e458]:
+                        - heading "full details of AI Automations Product Engineer" [level=2] [ref=e459]:
+                          - button "full details of AI Automations Product Engineer" [ref=e460] [cursor=pointer]: AI Automations Product Engineer
+                        - generic [ref=e462]:
+                          - generic [ref=e465]: Easily apply
+                          - generic [ref=e468]: Often replies in 1 day
+                      - generic [ref=e469]:
+                        - generic [ref=e471]:
+                          - generic [ref=e473]: NineTwoThree AI Studio
+                          - generic [ref=e474]: Remote in Charlotte, NC
+                        - list [ref=e476]:
+                          - listitem [ref=e477]:
+                            - generic [ref=e480]: Contract
+                          - listitem [ref=e481]:
+                            - generic [ref=e484]: Paid sick time
+                          - listitem [ref=e485]:
+                            - generic [ref=e488]: Paid holidays
+                      - button "Save job Toggle" [ref=e490] [cursor=pointer]:
+                        - img [ref=e491]
+                    - generic [ref=e493]:
+                      - list [ref=e495]:
+                        - listitem [ref=e496]: Building, shipping, and supporting AI-powered tools and automations for 923 AI Automation clients.
+                        - listitem [ref=e497]: The role sits at the intersection of product thinking and AI…
+                      - list [ref=e501]:
+                        - listitem [ref=e502]:
+                          - generic [ref=e503]:
+                            - text: View all
+                            - link "NineTwoThree AI Studio jobs in Charlotte, NC" [ref=e504] [cursor=pointer]:
+                              - /url: /q-ninetwothree-ai-studio-l-charlotte,-nc-jobs.html
+                            - text: "-"
+                            - link "Charlotte jobs" [ref=e505] [cursor=pointer]:
+                              - /url: /l-charlotte,-nc-jobs.html
+                            - text: "-"
+                            - link "Automation Engineer jobs in Charlotte, NC" [ref=e506] [cursor=pointer]:
+                              - /url: /q-automation-engineer-l-charlotte,-nc-jobs.html
+                        - listitem [ref=e507]:
+                          - generic [ref=e508]:
+                            - text: "Salary Search:"
+                            - link "AI Automations Product Engineer salaries in Charlotte, NC" [ref=e509] [cursor=pointer]:
+                              - /url: /career/automation-engineer/salaries/Charlotte--NC?campaignid=serp-more&fromjk=2039c11bf92d4b1a&from=serp-more
+                        - listitem [ref=e510]:
+                          - generic [ref=e511]:
+                            - text: See popular
+                            - link "questions & answers about NineTwoThree AI Studio" [ref=e512] [cursor=pointer]:
+                              - /url: /cmp/Ninetwothree-Ai-Studio/faq
+              - listitem [ref=e514]:
+                - generic [ref=e516]:
+                  - generic:
+                    - generic [ref=e519]:
+                      - generic [ref=e520]:
+                        - heading "full details of AI & ML Engineer" [level=2] [ref=e521]:
+                          - button "full details of AI & ML Engineer" [ref=e522] [cursor=pointer]: AI & ML Engineer
+                        - generic [ref=e527]: Easily apply
+                      - generic [ref=e528]:
+                        - generic [ref=e530]:
+                          - generic [ref=e532]: Asteri AI, Inc.
+                          - generic [ref=e533]: Remote in United States
+                        - list [ref=e535]:
+                          - listitem [ref=e536]:
+                            - generic [ref=e539]: Full-time
+                      - button "Save job Toggle" [ref=e541] [cursor=pointer]:
+                        - img [ref=e542]
+                    - generic [ref=e544]:
+                      - list [ref=e546]:
+                        - listitem [ref=e547]: Our platform orchestrates AI and human work with enterprise-grade governance, auditability, and measurement built for production environments at scale.
+                      - list [ref=e551]:
+                        - listitem [ref=e552]:
+                          - generic [ref=e553]:
+                            - text: View all
+                            - link "Asteri AI, Inc. jobs in United States" [ref=e554] [cursor=pointer]:
+                              - /url: /q-asteri-ai,-inc-l-united-states-jobs.html
+                            - text: "-"
+                            - link "United States jobs" [ref=e555] [cursor=pointer]:
+                              - /url: /l-united-states-jobs.html
+                            - text: "-"
+                            - link "AI/ML Engineer jobs in United States" [ref=e556] [cursor=pointer]:
+                              - /url: /q-ai-ml-engineer-l-united-states-jobs.html
+                        - listitem [ref=e557]:
+                          - generic [ref=e558]:
+                            - text: "Salary Search:"
+                            - link "AI & ML Engineer salaries in United States" [ref=e559] [cursor=pointer]:
+                              - /url: /career/ai%2Fml-engineer/salaries?campaignid=serp-more&fromjk=a185963b81cb6545&from=serp-more
+              - listitem [ref=e561]:
+                - generic [ref=e563]:
+                  - generic:
+                    - generic [ref=e566]:
+                      - generic [ref=e567]:
+                        - heading "full details of Data Scientist / Generative AI Data Engineer" [level=2] [ref=e568]:
+                          - button "full details of Data Scientist / Generative AI Data Engineer" [ref=e569] [cursor=pointer]: Data Scientist / Generative AI Data Engineer
+                        - generic [ref=e574]: Easily apply
+                      - generic [ref=e575]:
+                        - generic [ref=e577]:
+                          - generic [ref=e579]: Expertshub.ai
+                          - generic [ref=e580]: Hybrid work in Dallas, TX 75215
+                        - list [ref=e582]:
+                          - listitem [ref=e583]:
+                            - generic [ref=e586]: $100,488.90 - $121,018.89 a year
+                          - listitem [ref=e587]:
+                            - generic [ref=e590]: Contract
+                      - button "Save job Toggle" [ref=e592] [cursor=pointer]:
+                        - img [ref=e593]
+                    - generic [ref=e595]:
+                      - list [ref=e597]:
+                        - listitem [ref=e598]: Lead project workstreams effectively, balancing technical and functional while ensuring quality deliverables.
+                        - listitem [ref=e599]: Serve as a hands-on leader, actively contributing…
+                      - list [ref=e603]:
+                        - listitem [ref=e604]:
+                          - generic [ref=e605]:
+                            - text: View all
+                            - link "Expertshub.ai jobs in Dallas, TX" [ref=e606] [cursor=pointer]:
+                              - /url: /q-expertshub-ai-l-dallas,-tx-jobs.html
+                            - text: "-"
+                            - link "Dallas jobs" [ref=e607] [cursor=pointer]:
+                              - /url: /l-dallas,-tx-jobs.html
+                            - text: "-"
+                            - link "Data Scientist jobs in Dallas, TX" [ref=e608] [cursor=pointer]:
+                              - /url: /q-data-scientist-l-dallas,-tx-jobs.html
+                        - listitem [ref=e609]:
+                          - generic [ref=e610]:
+                            - text: "Salary Search:"
+                            - link "Data Scientist / Generative AI Data Engineer salaries in Dallas, TX" [ref=e611] [cursor=pointer]:
+                              - /url: /career/data-scientist/salaries/75215--TX?campaignid=serp-more&fromjk=ed655252edeea719&from=serp-more
+              - listitem [ref=e613]:
+                - generic [ref=e615]:
+                  - generic:
+                    - generic [ref=e618]:
+                      - generic [ref=e619]:
+                        - heading "full details of Senior AI/ML Engineer" [level=2] [ref=e620]:
+                          - button "full details of Senior AI/ML Engineer" [ref=e621] [cursor=pointer]: Senior AI/ML Engineer
+                        - generic [ref=e626]: Easily apply
+                      - generic [ref=e627]:
+                        - generic [ref=e629]:
+                          - generic [ref=e631]: Wallaroo.AI
+                          - generic [ref=e632]: Remote
+                        - list [ref=e634]:
+                          - listitem [ref=e635]:
+                            - generic [ref=e638]: Full-time
+                          - listitem [ref=e639]:
+                            - generic [ref=e642]: Pet insurance
+                          - listitem [ref=e643]:
+                            - generic [ref=e646]: 401(k)
+                          - listitem [ref=e647]:
+                            - generic [ref=e650]: Health insurance
+                          - listitem [ref=e651]:
+                            - generic [ref=e654]: Vision insurance
+                          - listitem [ref=e655]:
+                            - generic [ref=e658]: Dental insurance
+                          - listitem [ref=e659]:
+                            - generic [ref=e662]: Flexible spending account
+                      - button "Save job Toggle" [ref=e664] [cursor=pointer]:
+                        - img [ref=e665]
+                    - generic [ref=e667]:
+                      - list [ref=e669]:
+                        - listitem [ref=e670]: We're looking for an expert with a passion for LLM deployment, inference, and lifecycle, coupled with a deep understanding of LLM architectures and cutting-edge…
+                      - list [ref=e674]:
+                        - listitem [ref=e675]:
+                          - generic [ref=e676]:
+                            - text: View all
+                            - link "Wallaroo.AI jobs in Remote" [ref=e677] [cursor=pointer]:
+                              - /url: /q-wallaroo-ai-l-remote-jobs.html
+                            - text: "-"
+                            - link "Remote jobs" [ref=e678] [cursor=pointer]:
+                              - /url: /l-remote-jobs.html
+                        - listitem [ref=e679]:
+                          - generic [ref=e680]:
+                            - text: "Salary Search:"
+                            - link "Senior AI/ML Engineer salaries in Remote" [ref=e681] [cursor=pointer]:
+                              - /url: /career/senior-ai%2Fml-engineer/salaries?campaignid=serp-more&fromjk=f48f386f885d7419&from=serp-more
+              - listitem
+              - listitem [ref=e683]:
+                - generic [ref=e685]:
+                  - generic:
+                    - generic [ref=e688]:
+                      - heading "full details of AI Engineer" [level=2] [ref=e690]:
+                        - button "full details of AI Engineer" [ref=e691] [cursor=pointer]: AI Engineer
+                      - generic [ref=e692]:
+                        - generic [ref=e694]:
+                          - generic [ref=e696]: Hippocratic AI
+                          - generic [ref=e697]: Palo Alto, CA
+                        - list [ref=e699]:
+                          - listitem [ref=e700]:
+                            - generic [ref=e703]: Full-time
+                      - button "Save job Toggle" [ref=e705] [cursor=pointer]:
+                        - img [ref=e706]
+                    - generic [ref=e708]:
+                      - list [ref=e710]:
+                        - listitem [ref=e711]: This is a deeply hands-on and cross-functional role, partnering closely with AI researchers, product managers, and clinical experts to bring advanced language…
+                      - list [ref=e715]:
+                        - listitem [ref=e716]:
+                          - generic [ref=e717]:
+                            - text: View all
+                            - link "Hippocratic AI jobs in Palo Alto, CA" [ref=e718] [cursor=pointer]:
+                              - /url: /q-hippocratic-ai-l-palo-alto,-ca-jobs.html
+                            - text: "-"
+                            - link "Palo Alto jobs" [ref=e719] [cursor=pointer]:
+                              - /url: /l-palo-alto,-ca-jobs.html
+                            - text: "-"
+                            - link "AI Developer jobs in Palo Alto, CA" [ref=e720] [cursor=pointer]:
+                              - /url: /q-ai-developer-l-palo-alto,-ca-jobs.html
+                        - listitem [ref=e721]:
+                          - generic [ref=e722]:
+                            - text: "Salary Search:"
+                            - link "AI Engineer salaries in Palo Alto, CA" [ref=e723] [cursor=pointer]:
+                              - /url: /career/ai-developer/salaries/Palo-Alto--CA?campaignid=serp-more&fromjk=039068bd11d77430&from=serp-more
+              - listitem [ref=e725]:
+                - generic [ref=e727]:
+                  - generic:
+                    - generic [ref=e730]:
+                      - generic [ref=e731]:
+                        - heading "full details of Lead Platform AI Engineer" [level=2] [ref=e732]:
+                          - button "full details of Lead Platform AI Engineer" [ref=e733] [cursor=pointer]: Lead Platform AI Engineer
+                        - generic [ref=e738]: Easily apply
+                      - generic [ref=e739]:
+                        - generic [ref=e741]:
+                          - generic [ref=e743]: Tribe AI
+                          - generic [ref=e744]: Remote in United States
+                        - list [ref=e746]:
+                          - listitem [ref=e747]:
+                            - generic [ref=e750]: Full-time
+                      - button "Save job Toggle" [ref=e752] [cursor=pointer]:
+                        - img [ref=e753]
+                    - generic [ref=e755]:
+                      - list [ref=e757]:
+                        - listitem [ref=e758]: Maintain, enhance, and expand our foundational codebase ("Foundry") that serves as reusable building blocks for project teams.
+                      - list [ref=e762]:
+                        - listitem [ref=e763]:
+                          - generic [ref=e764]:
+                            - text: View all
+                            - link "Tribe AI jobs in United States" [ref=e765] [cursor=pointer]:
+                              - /url: /q-tribe-ai-l-united-states-jobs.html
+                            - text: "-"
+                            - link "United States jobs" [ref=e766] [cursor=pointer]:
+                              - /url: /l-united-states-jobs.html
+                            - text: "-"
+                            - link "Platform Engineer jobs in United States" [ref=e767] [cursor=pointer]:
+                              - /url: /q-platform-engineer-l-united-states-jobs.html
+                        - listitem [ref=e768]:
+                          - generic [ref=e769]:
+                            - text: "Salary Search:"
+                            - link "Lead Platform AI Engineer salaries in United States" [ref=e770] [cursor=pointer]:
+                              - /url: /career/platform-engineer/salaries?campaignid=serp-more&fromjk=1d41e19d8bb832d4&from=serp-more
+              - listitem
+              - listitem [ref=e772]:
+                - generic [ref=e774]:
+                  - generic:
+                    - generic [ref=e777]:
+                      - generic [ref=e778]:
+                        - heading "full details of Lead Machine Learning Engineer & Research Scientist" [level=2] [ref=e779]:
+                          - button "full details of Lead Machine Learning Engineer & Research Scientist" [ref=e780] [cursor=pointer]: Lead Machine Learning Engineer & Research Scientist
+                        - generic [ref=e785]: Easily apply
+                      - generic [ref=e786]:
+                        - generic [ref=e788]:
+                          - generic [ref=e790]: Geometric AI
+                          - generic [ref=e792]: Remote
+                        - list [ref=e794]:
+                          - listitem [ref=e795]:
+                            - generic [ref=e798]: $100 - $125 an hour
+                          - listitem [ref=e799]:
+                            - generic [ref=e802]: Part-time
+                      - button "Save job Toggle" [ref=e804] [cursor=pointer]:
+                        - img [ref=e805]
+                    - generic [ref=e807]:
+                      - list [ref=e809]:
+                        - listitem [ref=e810]: "[Note: This position is contingent upon contract award.]."
+                        - listitem [ref=e811]: Geometric AI is seeking a senior Lead Machine Learning Engineer & Research Scientist* to spearhead a…
+                      - list [ref=e815]:
+                        - listitem [ref=e816]:
+                          - generic [ref=e817]:
+                            - text: View all
+                            - link "Geometric AI jobs in Remote" [ref=e818] [cursor=pointer]:
+                              - /url: /q-geometric-ai-l-remote-jobs.html
+                            - text: "-"
+                            - link "Remote jobs" [ref=e819] [cursor=pointer]:
+                              - /url: /l-remote-jobs.html
+                            - text: "-"
+                            - link "Lead Machine Learning Engineer jobs in Remote" [ref=e820] [cursor=pointer]:
+                              - /url: /q-lead-machine-learning-engineer-l-remote-jobs.html
+                        - listitem [ref=e821]:
+                          - generic [ref=e822]:
+                            - text: "Salary Search:"
+                            - link "Lead Machine Learning Engineer & Research Scientist salaries in Remote" [ref=e823] [cursor=pointer]:
+                              - /url: /career/lead-machine-learning-engineer/salaries?campaignid=serp-more&fromjk=a5efd14bd5abd2db&from=serp-more
+              - listitem [ref=e825]:
+                - generic [ref=e827]:
+                  - generic:
+                    - generic [ref=e830]:
+                      - heading "full details of AI Engineer" [level=2] [ref=e832]:
+                        - button "full details of AI Engineer" [ref=e833] [cursor=pointer]: AI Engineer
+                      - generic [ref=e834]:
+                        - generic [ref=e836]:
+                          - generic [ref=e838]: fastino.ai
+                          - generic [ref=e839]: Remote in United States
+                        - list [ref=e841]:
+                          - listitem [ref=e842]:
+                            - generic [ref=e845]: Full-time
+                      - button "Save job Toggle" [ref=e847] [cursor=pointer]:
+                        - img [ref=e848]
+                    - generic [ref=e850]:
+                      - list [ref=e852]:
+                        - listitem [ref=e853]: Innovate at the edge of efficiency by designing and deploying high-performance agentic systems that leverage Fastino’s optimized model architectures to…
+                      - list [ref=e857]:
+                        - listitem [ref=e858]:
+                          - generic [ref=e859]:
+                            - text: View all
+                            - link "fastino.ai jobs in United States" [ref=e860] [cursor=pointer]:
+                              - /url: /q-fastino-ai-l-united-states-jobs.html
+                            - text: "-"
+                            - link "United States jobs" [ref=e861] [cursor=pointer]:
+                              - /url: /l-united-states-jobs.html
+                            - text: "-"
+                            - link "AI Developer jobs in United States" [ref=e862] [cursor=pointer]:
+                              - /url: /q-ai-developer-l-united-states-jobs.html
+                        - listitem [ref=e863]:
+                          - generic [ref=e864]:
+                            - text: "Salary Search:"
+                            - link "AI Engineer salaries in United States" [ref=e865] [cursor=pointer]:
+                              - /url: /career/ai-developer/salaries?campaignid=serp-more&fromjk=7abcdeab0fc68655&from=serp-more
+              - listitem [ref=e867]:
+                - generic [ref=e869]:
+                  - generic:
+                    - generic [ref=e872]:
+                      - heading "full details of Junior AI/ML Engineer" [level=2] [ref=e874]:
+                        - button "full details of Junior AI/ML Engineer" [ref=e875] [cursor=pointer]: Junior AI/ML Engineer
+                      - generic [ref=e878]:
+                        - generic [ref=e880]: Torch.AI
+                        - generic [ref=e881]: Hybrid work in Leawood, KS
+                      - button "Save job Toggle" [ref=e883] [cursor=pointer]:
+                        - img [ref=e884]
+                    - generic [ref=e886]:
+                      - list [ref=e888]:
+                        - listitem [ref=e889]: This role blends program management, systems engineering awareness, and deployment coordination for mission-critical AI and data platforms across classified and…
+                      - list [ref=e893]:
+                        - listitem [ref=e894]:
+                          - generic [ref=e895]:
+                            - text: View all
+                            - link "Torch.AI jobs in Leawood, KS" [ref=e896] [cursor=pointer]:
+                              - /url: /q-torch-ai-l-leawood,-ks-jobs.html
+                            - text: "-"
+                            - link "Leawood jobs" [ref=e897] [cursor=pointer]:
+                              - /url: /l-leawood,-ks-jobs.html
+                            - text: "-"
+                            - link "AI/ML Engineer jobs in Leawood, KS" [ref=e898] [cursor=pointer]:
+                              - /url: /q-ai-ml-engineer-l-leawood,-ks-jobs.html
+                        - listitem [ref=e899]:
+                          - generic [ref=e900]:
+                            - text: "Salary Search:"
+                            - link "Junior AI/ML Engineer salaries in Leawood, KS" [ref=e901] [cursor=pointer]:
+                              - /url: /career/ai%2Fml-engineer/salaries/Leawood--KS?campaignid=serp-more&fromjk=2aad3ea1c2f7a4cf&from=serp-more
+                        - listitem [ref=e902]:
+                          - generic [ref=e903]:
+                            - text: See popular
+                            - link "questions & answers about Torch.AI" [ref=e904] [cursor=pointer]:
+                              - /url: /cmp/Torch.ai-1/faq
+              - listitem
+            - navigation "pagination" [ref=e906]:
+              - list [ref=e907]:
+                - listitem [ref=e908]:
+                  - link "1" [ref=e909] [cursor=pointer]:
+                    - /url: "#"
+                - listitem [ref=e910]:
+                  - link "2" [ref=e911] [cursor=pointer]:
+                    - /url: /jobs?q=AI%2FML&l=United+States&radius=25&filter=0&start=10
+                - listitem [ref=e912]:
+                  - link "3" [ref=e913] [cursor=pointer]:
+                    - /url: /jobs?q=AI%2FML&l=United+States&radius=25&filter=0&start=20
+                - listitem [ref=e914]:
+                  - link "4" [ref=e915] [cursor=pointer]:
+                    - /url: /jobs?q=AI%2FML&l=United+States&radius=25&filter=0&start=30
+                - listitem [ref=e916]:
+                  - link "5" [ref=e917] [cursor=pointer]:
+                    - /url: /jobs?q=AI%2FML&l=United+States&radius=25&filter=0&start=40
+                - listitem [ref=e918]:
+                  - link "Next Page" [ref=e919] [cursor=pointer]:
+                    - /url: /jobs?q=AI%2FML&l=United+States&radius=25&filter=0&start=10
+                    - img [ref=e920]
+            - generic [ref=e926]:
+              - generic [ref=e927]:
+                - generic [ref=e929]:
+                  - text: Get email updates for the latest
+                  - strong [ref=e930]: AI/ML
+                  - text: jobs in
+                  - strong [ref=e931]: United States
+                - generic [ref=e932] [cursor=pointer]:
+                  - switch [ref=e933]
+                  - img [ref=e936]
+              - paragraph [ref=e939]:
+                - text: By creating a job alert, you agree to our
+                - link "Terms (opens in a new tab)" [ref=e940] [cursor=pointer]:
+                  - /url: /legal?hl=en
+                  - text: Terms
+                  - img [ref=e941]
+                - text: . You can change your consent settings at any time by unsubscribing or as detailed in our terms.
+            - generic [ref=e944]:
+              - heading "People also searched:" [level=3] [ref=e945]
+              - list [ref=e946]:
+                - listitem [ref=e947]:
+                  - link "machine learning" [ref=e948] [cursor=pointer]:
+                    - /url: /q-machine-learning-jobs.html
+                    - generic [ref=e950]: machine learning
+                - listitem [ref=e951]:
+                  - link "ai" [ref=e952] [cursor=pointer]:
+                    - /url: /q-ai-jobs.html
+                    - generic [ref=e954]: ai
+                - listitem [ref=e955]:
+                  - link "ml" [ref=e956] [cursor=pointer]:
+                    - /url: /q-ml-jobs.html
+                    - generic [ref=e958]: ml
+                - listitem [ref=e959]:
+                  - link "nlp" [ref=e960] [cursor=pointer]:
+                    - /url: /q-nlp-jobs.html
+                    - generic [ref=e962]: nlp
+                - listitem [ref=e963]:
+                  - link "machine learning engineer" [ref=e964] [cursor=pointer]:
+                    - /url: /q-machine-learning-engineer-jobs.html
+                    - generic [ref=e966]: machine learning engineer
+                - listitem [ref=e967]:
+                  - link "ai/ml engineer" [ref=e968] [cursor=pointer]:
+                    - /url: /q-ai-ml-engineer-jobs.html
+                    - generic [ref=e970]: ai/ml engineer
+                - listitem [ref=e971]:
+                  - link "python ai" [ref=e972] [cursor=pointer]:
+                    - /url: /q-python-ai-jobs.html
+                    - generic [ref=e974]: python ai
+                - listitem [ref=e975]:
+                  - link "artificial intelligence engineer" [ref=e976] [cursor=pointer]:
+                    - /url: /q-artificial-intelligence-engineer-jobs.html
+                    - generic [ref=e978]: artificial intelligence engineer
+                - listitem [ref=e979]:
+                  - link "entry level ai ml" [ref=e980] [cursor=pointer]:
+                    - /url: /q-entry-level-ai-ml-jobs.html
+                    - generic [ref=e982]: entry level ai ml
+                - listitem [ref=e983]:
+                  - link "mlops" [ref=e984] [cursor=pointer]:
+                    - /url: /q-mlops-jobs.html
+                    - generic [ref=e986]: mlops
+            - generic [ref=e987]:
+              - heading "Resume Resources:" [level=2] [ref=e988]
+              - list [ref=e989]:
+                - listitem [ref=e990]:
+                  - link "Resume Samples" [ref=e991] [cursor=pointer]:
+                    - /url: https://www.indeed.com/career-advice/resume-samples?from=jobsearch_footer
+                - text: "-"
+                - listitem [ref=e992]:
+                  - link "Resume Templates" [ref=e993] [cursor=pointer]:
+                    - /url: https://www.indeed.com/profile/resume-templates?from=jobsearch_footer
+            - generic [ref=e994]:
+              - heading "Career Resources:" [level=2] [ref=e995]
+              - list [ref=e996]:
+                - listitem [ref=e997]:
+                  - link "Career Explorer" [ref=e998] [cursor=pointer]:
+                    - /url: /career/salaries?from=jobsearch_footer
+                - text: "-"
+                - listitem [ref=e999]:
+                  - link "Explore High Paying Jobs" [ref=e1000] [cursor=pointer]:
+                    - /url: /explorer/
+            - generic [ref=e1001]:
+              - heading "Employer Resources:" [level=2] [ref=e1002]
+              - list [ref=e1003]:
+                - listitem [ref=e1004]:
+                  - link "How to Write a Job Description" [ref=e1005] [cursor=pointer]:
+                    - /url: /hire/how-to-write-a-job-description?from=jobsearch_footer
+                - text: "-"
+                - listitem [ref=e1006]:
+                  - link "How to Hire Employees" [ref=e1007] [cursor=pointer]:
+                    - /url: /hire/how-to-hire?from=jobsearch_footer
+          - generic "Job Post Details" [ref=e1009]:
+            - button "Return to Search Result" [ref=e1010]
+            - heading "Job Post Details" [level=2] [ref=e1011]
+            - generic [ref=e1015]:
+              - generic [ref=e1017]:
+                - generic [ref=e1018]:
+                  - heading "AI / ML Engineer - job post" [level=2] [ref=e1020]:
+                    - generic [ref=e1021]:
+                      - text: AI / ML Engineer
+                      - generic [ref=e1022]: "- job post"
+                  - generic [ref=e1026]:
+                    - link "Magentic Ai (opens in a new tab)" [ref=e1030] [cursor=pointer]:
+                      - /url: https://www.indeed.com/cmp/Magentic-Ai?campaignid=mobvjcmp&from=mobviewjob&tk=1jn5vcfs5ggpf800&fromjk=d11eadaa93cdacc0
+                      - text: Magentic Ai
+                      - img [ref=e1031]
+                    - generic [ref=e1034]: Remote
+                - generic [ref=e1037]:
+                  - generic [ref=e1038]: From $9,638.15 a year
+                  - generic [ref=e1039]: "- Full-time"
+                - generic [ref=e1041]:
+                  - button "Apply with Indeed opens in a new tab" [ref=e1049] [cursor=pointer]:
+                    - generic [ref=e1051]: Apply with Indeed
+                  - button "Save job" [ref=e1055] [cursor=pointer]:
+                    - img "save-icon" [ref=e1056]
+                  - button "Share Job" [ref=e1058] [cursor=pointer]
+              - generic [ref=e1061]:
+                - generic [ref=e1062]:
+                  - generic [ref=e1068]:
+                    - generic [ref=e1069]:
+                      - generic [ref=e1070]:
+                        - heading "Profile insights" [level=2] [ref=e1071]
+                        - text: Find out how your skills align with the job description
+                      - group "Skills" [ref=e1073]:
+                        - img [ref=e1074]
+                        - generic [ref=e1076]:
+                          - heading "Skills" [level=3] [ref=e1077]
+                          - group "Do you have experience in Software deployment?" [ref=e1078]:
+                            - generic [ref=e1080]:
+                              - text: Do you have experience in
+                              - strong [ref=e1081]: Software deployment
+                              - text: "?"
+                            - generic [ref=e1082]:
+                              - button "Yes" [ref=e1083] [cursor=pointer]:
+                                - generic [ref=e1084]: "Yes"
+                              - button "No" [ref=e1085] [cursor=pointer]:
+                                - generic [ref=e1086]: "No"
+                    - separator [ref=e1087]:
+                      - generic [ref=e1088]: "&nbsp;"
+                  - generic [ref=e1094]:
+                    - generic [ref=e1095]:
+                      - heading "Job details" [level=2] [ref=e1097]
+                      - generic [ref=e1098]:
+                        - group "Pay" [ref=e1099]:
+                          - img [ref=e1100]
+                          - generic [ref=e1102]:
+                            - heading "Pay" [level=3] [ref=e1103]
+                            - list [ref=e1105]:
+                              - listitem [ref=e1106]:
+                                - generic [ref=e1111]: From $9,638.15 a year
+                        - group "Job type" [ref=e1112]:
+                          - img [ref=e1113]
+                          - generic [ref=e1116]:
+                            - heading "Job type" [level=3] [ref=e1117]
+                            - list [ref=e1119]:
+                              - listitem [ref=e1120]:
+                                - generic [ref=e1125]: Full-time
+                        - group "Work setting" [ref=e1126]:
+                          - img [ref=e1127]
+                          - generic [ref=e1129]:
+                            - heading "Work setting" [level=3] [ref=e1130]
+                            - list [ref=e1132]:
+                              - listitem [ref=e1133]:
+                                - generic [ref=e1138]: Remote
+                    - separator [ref=e1139]:
+                      - generic [ref=e1140]: "&nbsp;"
+                  - heading "Full job description" [level=2] [ref=e1142]
+                  - generic [ref=e1143]:
+                    - paragraph [ref=e1144]: Key Responsibilities
+                    - list [ref=e1145]:
+                      - listitem [ref=e1146]: Design and build machine learning models that solve real business problems, from
+                      - listitem [ref=e1147]: experimentation to full production deployment
+                      - listitem [ref=e1148]: Work on the complete ML lifecycle including data preparation, feature engineering,
+                      - listitem [ref=e1149]: model training, evaluation, and continuous improvement
+                      - listitem [ref=e1150]: Deploy models into production systems and ensure they are scalable, reliable, and
+                      - listitem [ref=e1151]: efficient in real-world environments
+                      - listitem [ref=e1152]: Continuously monitor model performance, detect issues such as model drift, and
+                      - listitem [ref=e1153]: improve models using new data and feedback loops
+                      - listitem [ref=e1154]: Collaborate with product, data, and engineering teams to translate business needs into
+                      - listitem [ref=e1155]: practical AI solutions
+                      - listitem [ref=e1156]: Maintain clean, well-documented code and follow best practices for reproducibility,
+                      - listitem [ref=e1157]: versioning, and experimentation
+                    - paragraph [ref=e1158]: Qualifications
+                    - list [ref=e1159]:
+                      - listitem [ref=e1160]: Strong programming skills in Python with experience in ML frameworks such as PyTorch
+                      - listitem [ref=e1161]: or TensorFlow
+                      - listitem [ref=e1162]: Solid understanding of machine learning concepts, including supervised/unsupervised
+                      - listitem [ref=e1163]: learning, evaluation metrics, and optimization
+                      - listitem [ref=e1164]: Hands-on experience building and deploying ML models in production environments
+                      - listitem [ref=e1165]: Familiarity with data pipelines, feature engineering, and handling large-scale datasets
+                      - listitem [ref=e1166]: Understanding of modern AI systems such as LLMs or retrieval-based architectures (RAG
+                      - listitem [ref=e1167]: is a plus)
+                      - listitem [ref=e1168]: Ability to work independently, solve complex problems, and communicate clearly in a
+                      - listitem [ref=e1169]: remote team
+                    - paragraph [ref=e1170]: Why Join Us
+                    - list [ref=e1171]:
+                      - listitem [ref=e1172]: You will work on real-world AI systems that go beyond experimentation and are used in
+                      - listitem [ref=e1173]: production at scale
+                      - listitem [ref=e1174]: You will have end-to-end ownership of ML systems, giving you strong learning and
+                      - listitem [ref=e1175]: growth opportunities
+                      - listitem [ref=e1176]: You will collaborate with a fast-moving team working on modern AI technologies in a flexible remote environment
+                    - paragraph [ref=e1177]: "Pay: From $9,638.15 per year"
+                    - paragraph [ref=e1178]: "Work Location: Remote"
+                  - separator [ref=e1179]:
+                    - generic [ref=e1180]: "&nbsp;"
+                - button "Report job" [ref=e1187] [cursor=pointer]: Report job
+            - button "Return to Search Result" [ref=e1189]
+      - contentinfo [ref=e1194]:
+        - generic [ref=e1195]:
+          - list [ref=e1196]:
+            - listitem [ref=e1197]:
+              - link "Hiring Lab" [ref=e1199] [cursor=pointer]:
+                - /url: https://www.hiringlab.org
+            - listitem [ref=e1200]:
+              - link "Career advice" [ref=e1202] [cursor=pointer]:
+                - /url: https://www.indeed.com/career-advice
+            - listitem [ref=e1203]:
+              - link "Browse jobs" [ref=e1205] [cursor=pointer]:
+                - /url: https://www.indeed.com/browsejobs
+            - listitem [ref=e1206]:
+              - link "Browse companies" [ref=e1208] [cursor=pointer]:
+                - /url: https://www.indeed.com/companies/browse-companies
+            - listitem [ref=e1209]:
+              - link "Salaries" [ref=e1211] [cursor=pointer]:
+                - /url: https://www.indeed.com/career/salaries
+            - listitem [ref=e1212]:
+              - link "Indeed Events" [ref=e1214] [cursor=pointer]:
+                - /url: https://www.indeedevents.com/
+            - listitem [ref=e1215]:
+              - link "Work at Indeed" [ref=e1217] [cursor=pointer]:
+                - /url: https://www.indeed.com/cmp/Indeed/about
+            - listitem [ref=e1218]:
+              - link "Countries" [ref=e1220] [cursor=pointer]:
+                - /url: https://www.indeed.com/worldwide
+            - listitem [ref=e1221]:
+              - link "About" [ref=e1223] [cursor=pointer]:
+                - /url: https://www.indeed.com/about
+            - listitem [ref=e1224]:
+              - link "Help" [ref=e1226] [cursor=pointer]:
+                - /url: https://www.indeed.com/help
+            - listitem [ref=e1227]:
+              - link "ESG at Indeed" [ref=e1229] [cursor=pointer]:
+                - /url: https://www.indeed.com/esg?from=gnav-jobsearch--indeedmobile
+          - list [ref=e1230]:
+            - listitem [ref=e1231]: © 2026 Indeed
+            - listitem [ref=e1232]:
+              - link "Your Privacy Choices" [ref=e1234] [cursor=pointer]:
+                - /url: https://www.indeed.com/legal/ccpa-dns?hl=en
+                - text: Your Privacy Choices
+                - img [ref=e1236]
+            - listitem [ref=e1241]:
+              - link "Accessibility at Indeed" [ref=e1243] [cursor=pointer]:
+                - /url: https://www.indeed.com/esg/accessibility?hl=en
+            - listitem [ref=e1244]:
+              - link "Privacy Center and Ad Choices" [ref=e1246] [cursor=pointer]:
+                - /url: https://hrtechprivacy.com/brands/indeed#privacypolicy
+            - listitem [ref=e1247]:
+              - link "Terms" [ref=e1249] [cursor=pointer]:
+                - /url: https://www.indeed.com/legal?hl=en
+          - list:
+            - listitem
