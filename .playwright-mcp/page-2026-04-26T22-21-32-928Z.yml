@@ -1,0 +1,1107 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#gnav-header-end"
+  - main [ref=e3]:
+    - generic [ref=e5]:
+      - navigation "Primary" [ref=e7]:
+        - generic [ref=e9]:
+          - generic [ref=e10]:
+            - generic [ref=e11]:
+              - button "Skip to main content" [ref=e12] [cursor=pointer]:
+                - generic [ref=e13]: Skip to main content
+              - link "Indeed Home" [ref=e14] [cursor=pointer]:
+                - /url: /?from=gnav-jobsearch--indeedmobile
+                - img [ref=e16]
+              - list [ref=e18]:
+                - listitem [ref=e19]:
+                  - link "Home" [ref=e21] [cursor=pointer]:
+                    - /url: https://www.indeed.com/
+                - listitem [ref=e22]:
+                  - link "Company reviews" [ref=e24] [cursor=pointer]:
+                    - /url: https://www.indeed.com/companies
+                - listitem [ref=e25]:
+                  - link "Find salaries" [ref=e27] [cursor=pointer]:
+                    - /url: https://www.indeed.com/career/salaries
+            - generic [ref=e28]:
+              - list [ref=e29]:
+                - listitem [ref=e30]:
+                  - link "Sign in" [ref=e33] [cursor=pointer]:
+                    - /url: https://secure.indeed.com/auth?hl=en_US&co=US&continue=https%3A%2F%2Fwww.indeed.com%2Fjobs%3Fq%3DAI%26l%3DEast%2BCoast%26salary%3D%2524180%252C000&tmpl=desktop&from=gnav-util-jobsearch--indeedmobile&jsContinue=https%3A%2F%2Fonboarding.indeed.com%2Fonboarding%3Fhl%3Den_US%26co%3DUS%26from%3Dgnav-jobsearch--indeedmobile&empContinue=https%3A%2F%2Faccount.indeed.com%2Fmyaccess
+              - link "Employers / Post Job" [ref=e38] [cursor=pointer]:
+                - /url: https://www.indeed.com/hire?co=US&hl=en
+          - generic [ref=e39]: Start of main content
+      - generic [ref=e41]:
+        - search [ref=e46]:
+          - generic [ref=e49]:
+            - generic [ref=e51]:
+              - generic [ref=e52]:
+                - generic [ref=e53]: "Keyword : all jobs"
+                - generic [ref=e56]:
+                  - img [ref=e58]
+                  - 'combobox "search: Job title, keywords, or company" [ref=e60]': AI
+                  - button "Clear what input" [ref=e62] [cursor=pointer]:
+                    - img [ref=e63]
+              - separator [ref=e65]:
+                - generic [ref=e66]: "&nbsp;"
+              - generic [ref=e67]:
+                - generic [ref=e68]: Edit location input box label
+                - generic [ref=e71]:
+                  - img [ref=e73]
+                  - combobox "Edit location" [ref=e75]: East Coast
+                  - button "Clear location input" [ref=e77] [cursor=pointer]:
+                    - img [ref=e78]
+            - button "Search" [ref=e81] [cursor=pointer]
+          - list [ref=e84]:
+            - button "Pay filter" [ref=e86] [cursor=pointer]:
+              - text: Pay
+              - generic [ref=e87]: "1"
+            - button "Remote filter" [ref=e89] [cursor=pointer]: Remote
+            - button "Job Type filter" [ref=e91] [cursor=pointer]: Job Type
+            - button "Experience level filter" [ref=e93] [cursor=pointer]: Experience level
+            - button "Education filter" [ref=e95] [cursor=pointer]: Education
+            - button "Encouraged to apply filter" [ref=e97] [cursor=pointer]: Encouraged to apply
+            - button "Date posted filter" [ref=e99] [cursor=pointer]: Date posted
+        - generic [ref=e105]:
+          - generic [ref=e106]:
+            - generic [ref=e107]:
+              - link "Upload your resume" [ref=e108] [cursor=pointer]:
+                - /url: /promo/resume?from=serptop3&subfrom=resprmrtop&trk.origin=jobsearch&trk.variant=resprmrtop&trk.tk=1jn5u46s221ke08p
+              - text: "- Let employers find you"
+              - separator [ref=e109]:
+                - generic [ref=e110]: "&nbsp;"
+            - generic [ref=e111]:
+              - generic [ref=e112]:
+                - heading "AI jobs" [level=1] [ref=e113]
+                - button "help icon" [ref=e116] [cursor=pointer]:
+                  - img "help icon" [ref=e117]
+              - generic [ref=e121]:
+                - generic [ref=e122]: "Sort by:"
+                - generic [ref=e123]:
+                  - text: relevance -
+                  - 'link "Sort by: date" [ref=e124] [cursor=pointer]':
+                    - /url: /jobs?q=AI&l=East%20Coast&salary=%24180%2C000&sort=date
+                    - text: date
+            - list [ref=e128]:
+              - listitem
+              - listitem [ref=e129]:
+                - generic [ref=e131]:
+                  - generic:
+                    - generic [ref=e134]:
+                      - generic [ref=e135]:
+                        - heading "full details of Full Stack Engineering Manager" [level=2] [ref=e136]:
+                          - button "full details of Full Stack Engineering Manager" [ref=e137] [cursor=pointer]: Full Stack Engineering Manager
+                        - generic [ref=e139]:
+                          - generic [ref=e142]: Easily apply
+                          - generic [ref=e145]: New
+                      - generic [ref=e146]:
+                        - generic [ref=e148]:
+                          - generic [ref=e150]: SignalQuest, LLC
+                          - generic [ref=e151]: Lebanon, NH 03766
+                        - list [ref=e153]:
+                          - listitem [ref=e154]:
+                            - generic [ref=e157]: $150,000 - $215,000 a year
+                          - listitem [ref=e158]:
+                            - generic [ref=e161]: Full-time
+                          - listitem [ref=e162]:
+                            - generic [ref=e165]: Professional development assistance
+                          - listitem [ref=e166]:
+                            - generic [ref=e169]: Tuition reimbursement
+                          - listitem [ref=e170]:
+                            - generic [ref=e173]: Parental leave
+                          - listitem [ref=e174]:
+                            - generic [ref=e177]: 401(k)
+                          - listitem [ref=e178]:
+                            - generic [ref=e181]: Health insurance
+                          - listitem [ref=e182]:
+                            - generic [ref=e185]: 401(k) matching
+                      - button "Save job Toggle" [ref=e187] [cursor=pointer]:
+                        - img [ref=e188]
+                    - list [ref=e192]:
+                      - listitem [ref=e193]: The company is launching a new brand and product line (kinsmanpro.com/beta) to sell GPS jobsite measurement systems to small business earthwork contractors.
+              - listitem [ref=e195]:
+                - generic [ref=e197]:
+                  - generic:
+                    - generic [ref=e200]:
+                      - generic [ref=e201]:
+                        - heading "full details of GEN AI Developer" [level=2] [ref=e202]:
+                          - button "full details of GEN AI Developer" [ref=e203] [cursor=pointer]: GEN AI Developer
+                        - generic [ref=e208]: Easily apply
+                      - generic [ref=e209]:
+                        - generic [ref=e211]:
+                          - generic [ref=e213]: Experis
+                          - generic [ref=e214]:
+                            - text: Jersey City, NJ 07302
+                            - generic [ref=e215]: (Downtown area)
+                        - list [ref=e217]:
+                          - listitem [ref=e218]:
+                            - generic [ref=e221]: $85 - $115 an hour
+                          - listitem [ref=e222]:
+                            - generic [ref=e225]: Contract
+                          - listitem [ref=e226]:
+                            - generic [ref=e229]: Health insurance
+                          - listitem [ref=e230]:
+                            - generic [ref=e233]: 401(k) matching
+                          - listitem [ref=e234]:
+                            - generic [ref=e237]: Vision insurance
+                          - listitem [ref=e238]:
+                            - generic [ref=e241]: Health savings account
+                          - listitem [ref=e242]:
+                            - generic [ref=e245]: Dental insurance
+                          - listitem [ref=e246]:
+                            - generic [ref=e249]: Flexible spending account
+                      - button "Save job Toggle" [ref=e251] [cursor=pointer]:
+                        - img [ref=e252]
+                    - list [ref=e256]:
+                      - listitem [ref=e257]: As a GenAI Developer, you will be part of the Data & Analytics department supporting cross-functional teams.
+                      - listitem [ref=e258]: The ideal candidate will demonstrate strong problem…
+              - listitem [ref=e260]:
+                - generic [ref=e264]:
+                  - generic:
+                    - generic [ref=e267]:
+                      - generic [ref=e268]:
+                        - heading "full details of Site AI Engineer" [level=2] [ref=e269]:
+                          - button "full details of Site AI Engineer" [ref=e270] [cursor=pointer]: Site AI Engineer
+                        - generic [ref=e275]: New
+                      - generic [ref=e276]:
+                        - generic [ref=e278]:
+                          - generic [ref=e280]: Suffolk Construction Company, Inc.
+                          - generic [ref=e281]: California
+                        - list [ref=e283]:
+                          - listitem [ref=e284]:
+                            - generic [ref=e287]: $170,000 - $235,000 a year
+                          - listitem [ref=e288]:
+                            - generic [ref=e291]: Full-time
+                          - listitem [ref=e292]:
+                            - generic [ref=e295]: Fuel card
+                          - listitem [ref=e296]:
+                            - generic [ref=e299]: 401(k) matching
+                          - listitem [ref=e300]:
+                            - generic [ref=e303]: Paid time off
+                          - listitem [ref=e304]:
+                            - generic [ref=e307]: Vision insurance
+                          - listitem [ref=e308]:
+                            - generic [ref=e311]: Dental insurance
+                          - listitem [ref=e312]:
+                            - generic [ref=e315]: Life insurance
+                      - link "View similar jobs with this employer" [ref=e317] [cursor=pointer]:
+                        - /url: /addlLoc/redirect?tk=1jn5u46s221ke08p&jk=3b0fafb7e7c54617&dest=%2Fjobs%3Fq%3DAI%26nl%3D%26l%3DEast%2BCoast%26radius%3D25%26grpKey%3DoAEB8gcFdG5mZWy4D5H0RKoQGgoJbm9ybXRpdGxlGg1zaXRlIGVuZ2luZWVy
+                        - text: View similar jobs with this employer
+                        - img [ref=e318]
+                      - button "Save job Toggle" [ref=e321] [cursor=pointer]:
+                        - img [ref=e322]
+                    - list [ref=e326]:
+                      - listitem [ref=e327]: We provide value across the entire project lifecycle through our core construction management services and complementary business lines in real estate…
+              - listitem [ref=e329]:
+                - generic [ref=e331]:
+                  - generic:
+                    - generic [ref=e334]:
+                      - heading "full details of Director, Commercial Data Science - Hampton, NJ" [level=2] [ref=e336]:
+                        - button "full details of Director, Commercial Data Science - Hampton, NJ" [ref=e337] [cursor=pointer]: Director, Commercial Data Science - Hampton, NJ
+                      - generic [ref=e338]:
+                        - generic [ref=e340]:
+                          - generic [ref=e342]: Celldex Therapeutics, Inc.
+                          - generic [ref=e343]: Hampton, NJ 08827
+                        - list [ref=e345]:
+                          - listitem [ref=e346]:
+                            - generic [ref=e349]: $176,659 - $229,427 a year
+                          - listitem [ref=e350]:
+                            - generic [ref=e353]: Full-time
+                          - listitem [ref=e354]:
+                            - generic [ref=e357]: 401(k)
+                          - listitem [ref=e358]:
+                            - generic [ref=e361]: Health insurance
+                          - listitem [ref=e362]:
+                            - generic [ref=e365]: 401(k) matching
+                          - listitem [ref=e366]:
+                            - generic [ref=e369]: Paid time off
+                          - listitem [ref=e370]:
+                            - generic [ref=e373]: Vision insurance
+                          - listitem [ref=e374]:
+                            - generic [ref=e377]: Health savings account
+                      - button "Save job Toggle" [ref=e379] [cursor=pointer]:
+                        - img [ref=e380]
+                    - list [ref=e384]:
+                      - listitem [ref=e385]: This position will be the in-house expert on the commercial data warehouse, AI and machine learning, predictive modeling, and advanced analytics.
+              - listitem [ref=e387]:
+                - generic [ref=e389]:
+                  - generic:
+                    - generic [ref=e392]:
+                      - generic [ref=e393]:
+                        - heading "full details of Director of Engineering, AI" [level=2] [ref=e394]:
+                          - button "full details of Director of Engineering, AI" [ref=e395] [cursor=pointer]: Director of Engineering, AI
+                        - generic [ref=e400]: New
+                      - generic [ref=e401]:
+                        - generic [ref=e403]:
+                          - generic [ref=e405]: Klaviyo
+                          - generic [ref=e406]:
+                            - text: Boston, MA 02111
+                            - generic [ref=e407]: (Downtown area)
+                          - generic [ref=e408]:
+                            - img [ref=e409]
+                            - generic [ref=e411]: Otis St & Summer St
+                        - list [ref=e413]:
+                          - listitem [ref=e414]:
+                            - generic [ref=e417]: $244,000 - $366,000 a year
+                      - button "Save job Toggle" [ref=e419] [cursor=pointer]:
+                        - img [ref=e420]
+                    - list [ref=e424]:
+                      - listitem [ref=e425]: You'll own the technical vision and execution strategy for AI-powered capabilities across Klaviyo's product surface, partnering deeply with Product, Design, ML,…
+              - listitem
+              - listitem [ref=e427]:
+                - generic [ref=e429]:
+                  - generic [ref=e430]:
+                    - heading "Machine learning engineering positions" [level=2] [ref=e434]
+                    - generic [ref=e438]:
+                      - button "Previous" [disabled]:
+                        - img
+                      - button "Next" [ref=e439] [cursor=pointer]:
+                        - img [ref=e440]
+                  - generic [ref=e444]:
+                    - button "Skip past carousel":
+                      - generic: Skip past carousel
+                    - list "Job cards carousel" [ref=e445]:
+                      - listitem [ref=e446]:
+                        - generic [ref=e449]:
+                          - generic [ref=e450]:
+                            - heading "full details of Electronics Engineer - AI Trainer" [level=2] [ref=e453]:
+                              - button "full details of Electronics Engineer - AI Trainer" [ref=e454] [cursor=pointer]: Electronics Engineer - AI Trainer
+                            - generic [ref=e456]:
+                              - generic [ref=e459]: Handshake
+                              - generic [ref=e461]: Remote
+                            - list [ref=e463]:
+                              - listitem [ref=e464]:
+                                - generic [ref=e467]: Up to $125 an hour
+                              - listitem [ref=e468]:
+                                - generic [ref=e471]: Contract
+                              - listitem [ref=e472]:
+                                - generic [ref=e475]: 5 to 20 hours per week
+                          - button "Save job Toggle" [ref=e477] [cursor=pointer]:
+                            - img [ref=e478]
+                      - listitem [ref=e481]:
+                        - generic [ref=e484]:
+                          - generic [ref=e485]:
+                            - generic [ref=e487]:
+                              - heading "full details of Mechanical Engineer - AI Trainer" [level=2] [ref=e488]:
+                                - button "full details of Mechanical Engineer - AI Trainer" [ref=e489] [cursor=pointer]: Mechanical Engineer - AI Trainer
+                              - generic [ref=e494]: Urgently hiring
+                            - generic [ref=e495]:
+                              - img "Company logo" [ref=e497]
+                              - generic [ref=e498]:
+                                - generic [ref=e501]: Handshake
+                                - generic [ref=e503]: Remote
+                            - list [ref=e505]:
+                              - listitem [ref=e506]:
+                                - generic [ref=e509]: Up to $125 an hour
+                              - listitem [ref=e510]:
+                                - generic [ref=e513]: Contract
+                              - listitem [ref=e514]:
+                                - generic [ref=e517]: 5 to 20 hours per week
+                          - button "Save job Toggle" [ref=e519] [cursor=pointer]:
+                            - img [ref=e520]
+                    - button "Go to beginning of carousel":
+                      - generic: Go to beginning of carousel
+              - listitem [ref=e523]:
+                - generic [ref=e525]:
+                  - generic:
+                    - generic [ref=e528]:
+                      - generic [ref=e529]:
+                        - heading "full details of Senior Data Engineer" [level=2] [ref=e530]:
+                          - button "full details of Senior Data Engineer" [ref=e531] [cursor=pointer]: Senior Data Engineer
+                        - generic [ref=e533]:
+                          - generic [ref=e536]: Easily apply
+                          - generic [ref=e539]: New
+                      - generic [ref=e540]:
+                        - generic [ref=e542]:
+                          - generic [ref=e544]: CyberCoders
+                          - generic [ref=e545]: Hybrid work in Los Angeles, CA 90024
+                        - list [ref=e547]:
+                          - listitem [ref=e548]:
+                            - generic [ref=e551]: $160,000 - $230,000 a year
+                          - listitem [ref=e552]:
+                            - generic [ref=e555]: Full-time
+                          - listitem [ref=e556]:
+                            - generic [ref=e559]: Health insurance
+                          - listitem [ref=e560]:
+                            - generic [ref=e563]: 401(k) matching
+                          - listitem [ref=e564]:
+                            - generic [ref=e567]: Paid time off
+                          - listitem [ref=e568]:
+                            - generic [ref=e571]: Vision insurance
+                          - listitem [ref=e572]:
+                            - generic [ref=e575]: Dental insurance
+                      - button "Save job Toggle" [ref=e577] [cursor=pointer]:
+                        - img [ref=e578]
+                    - list [ref=e582]:
+                      - listitem [ref=e583]: You will design and operate robust data pipelines that ingest, transform, and distribute sensitive healthcare data originating from Electronic Health Record (…
+              - listitem [ref=e585]:
+                - generic [ref=e589]:
+                  - generic:
+                    - generic [ref=e592]:
+                      - heading "full details of Site AI Engineer" [level=2] [ref=e594]:
+                        - button "full details of Site AI Engineer" [ref=e595] [cursor=pointer]: Site AI Engineer
+                      - generic [ref=e596]:
+                        - generic [ref=e598]:
+                          - generic [ref=e600]: Suffolk Construction Company, Inc.
+                          - generic [ref=e601]:
+                            - text: New Haven, CT 06510
+                            - generic [ref=e602]: (East Rock area)
+                        - list [ref=e604]:
+                          - listitem [ref=e605]:
+                            - generic [ref=e608]: $152,000 - $222,600 a year
+                          - listitem [ref=e609]:
+                            - generic [ref=e612]: Full-time
+                          - listitem [ref=e613]:
+                            - generic [ref=e616]: Fuel card
+                          - listitem [ref=e617]:
+                            - generic [ref=e620]: 401(k) matching
+                          - listitem [ref=e621]:
+                            - generic [ref=e624]: Paid time off
+                          - listitem [ref=e625]:
+                            - generic [ref=e628]: Vision insurance
+                          - listitem [ref=e629]:
+                            - generic [ref=e632]: Dental insurance
+                          - listitem [ref=e633]:
+                            - generic [ref=e636]: Life insurance
+                      - link "View similar jobs with this employer" [ref=e638] [cursor=pointer]:
+                        - /url: /addlLoc/redirect?tk=1jn5u46s221ke08p&jk=66f2fa0edeb32c6d&dest=%2Fjobs%3Fq%3DAI%26nl%3D%26l%3DEast%2BCoast%26radius%3D25%26grpKey%3DoAEB8gcFdG5mZWy4D5H0RKoQGgoJbm9ybXRpdGxlGg1zaXRlIGVuZ2luZWVy
+                        - text: View similar jobs with this employer
+                        - img [ref=e639]
+                      - button "Save job Toggle" [ref=e642] [cursor=pointer]:
+                        - img [ref=e643]
+                    - list [ref=e647]:
+                      - listitem [ref=e648]: We provide value across the entire project lifecycle through our core construction management services and complementary business lines in real estate…
+              - listitem [ref=e650]:
+                - generic [ref=e652]:
+                  - generic [ref=e653]:
+                    - heading "Opportunities in robotics engineering" [level=2] [ref=e657]
+                    - generic [ref=e661]:
+                      - button "Previous" [disabled]:
+                        - img
+                      - button "Next" [ref=e662] [cursor=pointer]:
+                        - img [ref=e663]
+                  - generic [ref=e667]:
+                    - button "Skip past carousel":
+                      - generic: Skip past carousel
+                    - list "Job cards carousel" [ref=e668]:
+                      - listitem [ref=e669]:
+                        - generic [ref=e672]:
+                          - generic [ref=e673]:
+                            - heading "full details of Senior AI Data Engineer- Vice President" [level=2] [ref=e676]:
+                              - button "full details of Senior AI Data Engineer- Vice President" [ref=e677] [cursor=pointer]: Senior AI Data Engineer- Vice President
+                            - generic [ref=e679]:
+                              - generic [ref=e682]: Citi
+                              - generic [ref=e684]: New York, NY 10012
+                            - list [ref=e686]:
+                              - listitem [ref=e687]:
+                                - generic [ref=e690]: $142 an hour
+                              - listitem [ref=e691]:
+                                - generic [ref=e694]: Full-time
+                              - listitem [ref=e695]:
+                                - generic [ref=e698]: 401(k)
+                              - listitem [ref=e699]:
+                                - generic [ref=e702]: Health insurance
+                              - listitem [ref=e703]:
+                                - generic [ref=e706]: Paid time off
+                              - listitem [ref=e707]:
+                                - generic [ref=e710]: Vision insurance
+                              - listitem [ref=e711]:
+                                - generic [ref=e714]: Dental insurance
+                              - listitem [ref=e715]:
+                                - generic [ref=e718]: Disability insurance
+                          - button "Save job Toggle" [ref=e720] [cursor=pointer]:
+                            - img [ref=e721]
+                      - listitem [ref=e724]:
+                        - generic [ref=e727]:
+                          - generic [ref=e728]:
+                            - generic [ref=e730]:
+                              - heading "full details of Aircraft Electronic Systems Engineer (EAR Engine Controls)_(Onsite-#GS)" [level=2] [ref=e731]:
+                                - button "full details of Aircraft Electronic Systems Engineer (EAR Engine Controls)_(Onsite-#GS)" [ref=e732] [cursor=pointer]: Aircraft Electronic Systems Engineer (EAR Engine Controls)_(Onsite-#GS)
+                              - generic [ref=e734]:
+                                - generic [ref=e737]: Easily apply
+                                - generic [ref=e740]: New
+                            - generic [ref=e742]:
+                              - generic [ref=e745]: Bee Talent Solutions
+                              - generic [ref=e747]: Savannah, GA 31408
+                            - list [ref=e749]:
+                              - listitem [ref=e750]:
+                                - generic [ref=e753]: $160.00 - $161.11 an hour
+                              - listitem [ref=e754]:
+                                - generic [ref=e757]: Contract
+                          - button "Save job Toggle" [ref=e759] [cursor=pointer]:
+                            - img [ref=e760]
+                      - listitem [ref=e763]:
+                        - generic [ref=e766]:
+                          - generic [ref=e767]:
+                            - generic [ref=e769]:
+                              - heading "full details of Principal Flight Software Engineer" [level=2] [ref=e770]:
+                                - button "full details of Principal Flight Software Engineer" [ref=e771] [cursor=pointer]: Principal Flight Software Engineer
+                              - generic [ref=e773]:
+                                - generic [ref=e776]: Easily apply
+                                - generic [ref=e779]: New
+                            - generic [ref=e781]:
+                              - generic [ref=e784]: Leoforce
+                              - generic [ref=e786]: El Segundo, CA 90245
+                            - list [ref=e788]:
+                              - listitem [ref=e789]:
+                                - generic [ref=e792]: $175,000 - $200,000 a year
+                              - listitem [ref=e793]:
+                                - generic [ref=e796]: Health insurance
+                              - listitem [ref=e797]:
+                                - generic [ref=e800]: Retirement plan
+                              - listitem [ref=e801]:
+                                - generic [ref=e804]: Paid time off
+                          - button "Save job Toggle" [ref=e806] [cursor=pointer]:
+                            - img [ref=e807]
+                    - button "Go to beginning of carousel":
+                      - generic: Go to beginning of carousel
+              - listitem [ref=e810]:
+                - generic [ref=e812]:
+                  - generic:
+                    - generic [ref=e815]:
+                      - heading "full details of AI Solutions Architect- Remote" [level=2] [ref=e817]:
+                        - button "full details of AI Solutions Architect- Remote" [ref=e818] [cursor=pointer]: AI Solutions Architect- Remote
+                      - generic [ref=e819]:
+                        - generic [ref=e821]:
+                          - generic [ref=e823]: Calance US
+                          - generic [ref=e825]: Remote
+                        - list [ref=e827]:
+                          - listitem [ref=e828]:
+                            - generic [ref=e831]: $90 - $130 an hour
+                          - listitem [ref=e832]:
+                            - generic [ref=e835]: Contract
+                      - button "Save job Toggle" [ref=e837] [cursor=pointer]:
+                        - img [ref=e838]
+                    - list [ref=e842]:
+                      - listitem [ref=e843]: The AI Solutions Architect will play a key role in scoping, designing, and supporting the delivery of cutting-edge AI solutions for our clients.
+              - listitem
+              - listitem [ref=e845]:
+                - generic [ref=e847]:
+                  - generic:
+                    - generic [ref=e850]:
+                      - heading "full details of Senior Software Engineer (SDLC, GenAI)" [level=2] [ref=e852]:
+                        - button "full details of Senior Software Engineer (SDLC, GenAI)" [ref=e853] [cursor=pointer]: Senior Software Engineer (SDLC, GenAI)
+                      - generic [ref=e854]:
+                        - generic [ref=e856]:
+                          - generic [ref=e858]: The Travelers Companies, Inc.
+                          - generic [ref=e859]: Hybrid work in Hartford, CT 06101
+                        - list [ref=e861]:
+                          - listitem [ref=e862]:
+                            - generic [ref=e865]: $139,400 - $230,000 a year
+                          - listitem [ref=e866]:
+                            - generic [ref=e869]: 401(k) matching
+                          - listitem [ref=e870]:
+                            - generic [ref=e873]: Paid time off
+                          - listitem [ref=e874]:
+                            - generic [ref=e877]: Pension plan
+                          - listitem [ref=e878]:
+                            - generic [ref=e881]: Paid holidays
+                          - listitem [ref=e882]:
+                            - generic [ref=e885]: Wellness program
+                      - button "Save job Toggle" [ref=e887] [cursor=pointer]:
+                        - img [ref=e888]
+                    - list [ref=e892]:
+                      - listitem [ref=e893]: The annual base salary range provided for this position is a nationwide market range and represents a broad range of salaries for this role across the country.
+              - listitem [ref=e895]:
+                - generic [ref=e897]:
+                  - generic [ref=e898]:
+                    - heading "Data analysis and statistics roles" [level=2] [ref=e902]
+                    - generic [ref=e906]:
+                      - button "Previous" [disabled]:
+                        - img
+                      - button "Next" [ref=e907] [cursor=pointer]:
+                        - img [ref=e908]
+                  - generic [ref=e912]:
+                    - button "Skip past carousel":
+                      - generic: Skip past carousel
+                    - list "Job cards carousel" [ref=e913]:
+                      - listitem [ref=e914]:
+                        - generic [ref=e917]:
+                          - generic [ref=e918]:
+                            - generic [ref=e920]:
+                              - heading "full details of Cybersecurity Engineer" [level=2] [ref=e921]:
+                                - button "full details of Cybersecurity Engineer" [ref=e922] [cursor=pointer]: Cybersecurity Engineer
+                              - generic [ref=e927]: Easily apply
+                            - generic [ref=e929]:
+                              - generic [ref=e932]: Atlas
+                              - generic [ref=e934]: Hybrid work in Rahway, NJ 07065
+                            - list [ref=e936]:
+                              - listitem [ref=e937]:
+                                - generic [ref=e940]: $90 - $100 an hour
+                              - listitem [ref=e941]:
+                                - generic [ref=e944]: Full-time
+                          - button "Save job Toggle" [ref=e946] [cursor=pointer]:
+                            - img [ref=e947]
+                      - listitem [ref=e950]:
+                        - generic [ref=e953]:
+                          - generic [ref=e954]:
+                            - heading "full details of Senior Data Engineer, Personal Insurance" [level=2] [ref=e957]:
+                              - button "full details of Senior Data Engineer, Personal Insurance" [ref=e958] [cursor=pointer]: Senior Data Engineer, Personal Insurance
+                            - generic [ref=e960]:
+                              - generic [ref=e963]: The Travelers Companies, Inc.
+                              - generic [ref=e965]: Hybrid work in Hartford, CT 06101
+                            - list [ref=e967]:
+                              - listitem [ref=e968]:
+                                - generic [ref=e971]: $139,400 - $230,000 a year
+                              - listitem [ref=e972]:
+                                - generic [ref=e975]: 401(k) matching
+                              - listitem [ref=e976]:
+                                - generic [ref=e979]: Paid time off
+                              - listitem [ref=e980]:
+                                - generic [ref=e983]: Pension plan
+                              - listitem [ref=e984]:
+                                - generic [ref=e987]: Paid holidays
+                              - listitem [ref=e988]:
+                                - generic [ref=e991]: Wellness program
+                          - button "Save job Toggle" [ref=e993] [cursor=pointer]:
+                            - img [ref=e994]
+                    - button "Go to beginning of carousel":
+                      - generic: Go to beginning of carousel
+              - listitem [ref=e997]:
+                - generic [ref=e999]:
+                  - generic:
+                    - generic [ref=e1002]:
+                      - generic [ref=e1003]:
+                        - heading "full details of AI Software Engineering Supervisor" [level=2] [ref=e1004]:
+                          - button "full details of AI Software Engineering Supervisor" [ref=e1005] [cursor=pointer]: AI Software Engineering Supervisor
+                        - generic [ref=e1010]: New
+                      - generic [ref=e1011]:
+                        - generic [ref=e1013]:
+                          - generic [ref=e1015]: Calance US
+                          - generic [ref=e1016]: Los Angeles, CA 90013
+                        - list [ref=e1018]:
+                          - listitem [ref=e1019]:
+                            - generic [ref=e1022]: $185,000 - $195,000 a year
+                          - listitem [ref=e1023]:
+                            - generic [ref=e1026]: Full-time
+                          - listitem [ref=e1027]:
+                            - generic [ref=e1030]: Flexible schedule
+                      - button "Save job Toggle" [ref=e1032] [cursor=pointer]:
+                        - img [ref=e1033]
+                    - list [ref=e1037]:
+                      - listitem [ref=e1038]: The Supervisor of AI Software Engineering is an integral part of our Information Services team.
+                      - listitem [ref=e1039]: This role will be responsible for leading a team of engineers…
+              - listitem
+              - listitem [ref=e1041]:
+                - generic [ref=e1043]:
+                  - generic:
+                    - generic [ref=e1046]:
+                      - generic [ref=e1047]:
+                        - heading "full details of Senior Software Engineer" [level=2] [ref=e1048]:
+                          - button "full details of Senior Software Engineer" [ref=e1049] [cursor=pointer]: Senior Software Engineer
+                        - generic [ref=e1051]:
+                          - generic [ref=e1054]: Easily apply
+                          - generic [ref=e1057]: Urgently hiring
+                      - generic [ref=e1058]:
+                        - generic [ref=e1060]:
+                          - generic [ref=e1062]: Amentum
+                          - generic [ref=e1063]: Springfield, VA 22152
+                        - list [ref=e1065]:
+                          - listitem [ref=e1066]:
+                            - generic [ref=e1069]: $190,000 - $210,000 a year
+                          - listitem [ref=e1070]:
+                            - generic [ref=e1073]: Full-time
+                          - listitem [ref=e1074]:
+                            - generic [ref=e1077]: Prescription drug insurance
+                          - listitem [ref=e1078]:
+                            - generic [ref=e1081]: Parental leave
+                          - listitem [ref=e1082]:
+                            - generic [ref=e1085]: Health insurance
+                          - listitem [ref=e1086]:
+                            - generic [ref=e1089]: 401(k) matching
+                          - listitem [ref=e1090]:
+                            - generic [ref=e1093]: Paid time off
+                          - listitem [ref=e1094]:
+                            - generic [ref=e1097]: Vision insurance
+                      - button "Save job Toggle" [ref=e1099] [cursor=pointer]:
+                        - img [ref=e1100]
+                    - list [ref=e1104]:
+                      - listitem [ref=e1105]: Amentum is seeking a Software Engineer to join our team of passionate individuals supporting our federal customer in *Springfield, VA.
+              - listitem [ref=e1107]:
+                - generic [ref=e1109]:
+                  - generic:
+                    - generic [ref=e1112]:
+                      - heading "full details of Research Scientist" [level=2] [ref=e1114]:
+                        - button "full details of Research Scientist" [ref=e1115] [cursor=pointer]: Research Scientist
+                      - generic [ref=e1116]:
+                        - generic [ref=e1118]:
+                          - generic [ref=e1120]: Zoom
+                          - generic [ref=e1121]: Hybrid work in Bellevue, WA 98004
+                        - list [ref=e1123]:
+                          - listitem [ref=e1124]:
+                            - generic [ref=e1127]: $137,700 - $275,400 a year
+                          - listitem [ref=e1128]:
+                            - generic [ref=e1131]: Full-time
+                          - listitem [ref=e1132]:
+                            - generic [ref=e1135]: Parental leave
+                          - listitem [ref=e1136]:
+                            - generic [ref=e1139]: 401(k)
+                          - listitem [ref=e1140]:
+                            - generic [ref=e1143]: Health insurance
+                          - listitem [ref=e1144]:
+                            - generic [ref=e1147]: Paid time off
+                          - listitem [ref=e1148]:
+                            - generic [ref=e1151]: Vision insurance
+                          - listitem [ref=e1152]:
+                            - generic [ref=e1155]: Dental insurance
+                      - button "Save job Toggle" [ref=e1157] [cursor=pointer]:
+                        - img [ref=e1158]
+                    - list [ref=e1162]:
+                      - listitem [ref=e1163]: The GenAI Science Team collaborates closely with Zoom’s AI Incubation team to deliver applied research that powers AI-driven meeting intelligence and…
+              - listitem
+              - listitem [ref=e1165]:
+                - generic [ref=e1167]:
+                  - generic:
+                    - generic [ref=e1170]:
+                      - heading "full details of AI Engineer" [level=2] [ref=e1172]:
+                        - button "full details of AI Engineer" [ref=e1173] [cursor=pointer]: AI Engineer
+                      - generic [ref=e1174]:
+                        - generic [ref=e1176]:
+                          - generic [ref=e1178]: Suffolk Construction Company, Inc.
+                          - generic [ref=e1179]:
+                            - text: Boston, MA 02119
+                            - generic [ref=e1180]: (Roxbury area)
+                          - generic [ref=e1181]:
+                            - img [ref=e1182]
+                            - generic [ref=e1184]: Newmarket
+                        - list [ref=e1186]:
+                          - listitem [ref=e1187]:
+                            - generic [ref=e1190]: $152,000 - $222,600 a year
+                          - listitem [ref=e1191]:
+                            - generic [ref=e1194]: Full-time
+                          - listitem [ref=e1195]:
+                            - generic [ref=e1198]: Fuel card
+                          - listitem [ref=e1199]:
+                            - generic [ref=e1202]: 401(k) matching
+                          - listitem [ref=e1203]:
+                            - generic [ref=e1206]: Paid time off
+                          - listitem [ref=e1207]:
+                            - generic [ref=e1210]: Vision insurance
+                          - listitem [ref=e1211]:
+                            - generic [ref=e1214]: Dental insurance
+                          - listitem [ref=e1215]:
+                            - generic [ref=e1218]: Life insurance
+                      - button "Save job Toggle" [ref=e1220] [cursor=pointer]:
+                        - img [ref=e1221]
+                    - list [ref=e1225]:
+                      - listitem [ref=e1226]: We provide value across the entire project lifecycle through our core construction management services and complementary business lines in real estate…
+              - listitem [ref=e1228]:
+                - generic [ref=e1230]:
+                  - generic:
+                    - generic [ref=e1233]:
+                      - heading "full details of Trust & Safety Machine Learning Engineer" [level=2] [ref=e1235]:
+                        - button "full details of Trust & Safety Machine Learning Engineer" [ref=e1236] [cursor=pointer]: Trust & Safety Machine Learning Engineer
+                      - generic [ref=e1237]:
+                        - generic [ref=e1239]:
+                          - generic [ref=e1241]: Zoom
+                          - generic [ref=e1242]: Hybrid work in San Jose, CA 95113
+                          - generic [ref=e1243]:
+                            - img [ref=e1244]
+                            - generic [ref=e1246]: San Fernando Station
+                        - list [ref=e1248]:
+                          - listitem [ref=e1249]:
+                            - generic [ref=e1252]: $137,700 - $275,400 a year
+                          - listitem [ref=e1253]:
+                            - generic [ref=e1256]: Full-time
+                          - listitem [ref=e1257]:
+                            - generic [ref=e1260]: Professional development assistance
+                          - listitem [ref=e1261]:
+                            - generic [ref=e1264]: Parental leave
+                          - listitem [ref=e1265]:
+                            - generic [ref=e1268]: 401(k)
+                          - listitem [ref=e1269]:
+                            - generic [ref=e1272]: Health insurance
+                          - listitem [ref=e1273]:
+                            - generic [ref=e1276]: Paid time off
+                          - listitem [ref=e1277]:
+                            - generic [ref=e1280]: Employee discount
+                      - button "Save job Toggle" [ref=e1282] [cursor=pointer]:
+                        - img [ref=e1283]
+                    - list [ref=e1287]:
+                      - listitem [ref=e1288]: Designing, implementing, and optimizing AI/ML algorithms, techniques and solutions to address complex business challenges.
+              - listitem [ref=e1290]:
+                - generic [ref=e1292]:
+                  - generic:
+                    - generic [ref=e1295]:
+                      - generic [ref=e1296]:
+                        - heading "full details of Staff Software Engineer" [level=2] [ref=e1297]:
+                          - button "full details of Staff Software Engineer" [ref=e1298] [cursor=pointer]: Staff Software Engineer
+                        - generic [ref=e1300]:
+                          - generic [ref=e1303]: Easily apply
+                          - generic [ref=e1306]: New
+                      - generic [ref=e1307]:
+                        - generic [ref=e1309]:
+                          - generic [ref=e1311]: CyberCoders
+                          - generic [ref=e1312]: Los Angeles, CA 90024
+                        - list [ref=e1314]:
+                          - listitem [ref=e1315]:
+                            - generic [ref=e1318]: $200,000 - $300,000 a year
+                          - listitem [ref=e1319]:
+                            - generic [ref=e1322]: Full-time
+                          - listitem [ref=e1323]:
+                            - generic [ref=e1326]: Health insurance
+                          - listitem [ref=e1327]:
+                            - generic [ref=e1330]: 401(k) matching
+                          - listitem [ref=e1331]:
+                            - generic [ref=e1334]: Paid time off
+                          - listitem [ref=e1335]:
+                            - generic [ref=e1338]: Vision insurance
+                          - listitem [ref=e1339]:
+                            - generic [ref=e1342]: Dental insurance
+                      - button "Save job Toggle" [ref=e1344] [cursor=pointer]:
+                        - img [ref=e1345]
+                    - list [ref=e1349]:
+                      - listitem [ref=e1350]: We need a Senior Staff Engineer who architects and hardens the backbone of our platform owning backend systems, integration frameworks, and infrastructure…
+            - navigation "pagination" [ref=e1352]:
+              - list [ref=e1353]:
+                - listitem [ref=e1354]:
+                  - link "1" [ref=e1355] [cursor=pointer]:
+                    - /url: "#"
+                - listitem [ref=e1356]:
+                  - link "2" [ref=e1357] [cursor=pointer]:
+                    - /url: /jobs?q=AI&l=East+Coast&radius=25&start=10
+                - listitem [ref=e1358]:
+                  - link "3" [ref=e1359] [cursor=pointer]:
+                    - /url: /jobs?q=AI&l=East+Coast&radius=25&start=20
+                - listitem [ref=e1360]:
+                  - link "4" [ref=e1361] [cursor=pointer]:
+                    - /url: /jobs?q=AI&l=East+Coast&radius=25&start=30
+                - listitem [ref=e1362]:
+                  - link "5" [ref=e1363] [cursor=pointer]:
+                    - /url: /jobs?q=AI&l=East+Coast&radius=25&start=40
+                - listitem [ref=e1364]:
+                  - link "Next Page" [ref=e1365] [cursor=pointer]:
+                    - /url: /jobs?q=AI&l=East+Coast&radius=25&start=10
+                    - img [ref=e1366]
+            - generic [ref=e1372]:
+              - generic [ref=e1373]:
+                - generic [ref=e1375]:
+                  - text: Get email updates for the latest
+                  - strong [ref=e1376]: AI
+                  - text: jobs in
+                  - strong [ref=e1377]: East Coast
+                - generic [ref=e1378] [cursor=pointer]:
+                  - switch [ref=e1379]
+                  - img [ref=e1382]
+              - paragraph [ref=e1385]:
+                - text: By creating a job alert, you agree to our
+                - link "Terms (opens in a new tab)" [ref=e1386] [cursor=pointer]:
+                  - /url: /legal?hl=en
+                  - text: Terms
+                  - img [ref=e1387]
+                - text: . You can change your consent settings at any time by unsubscribing or as detailed in our terms.
+            - generic [ref=e1390]:
+              - heading "People also searched:" [level=3] [ref=e1391]
+              - list [ref=e1392]:
+                - listitem [ref=e1393]:
+                  - link "machine learning" [ref=e1394] [cursor=pointer]:
+                    - /url: /q-machine-learning-jobs.html
+                    - generic [ref=e1396]: machine learning
+                - listitem [ref=e1397]:
+                  - link "python" [ref=e1398] [cursor=pointer]:
+                    - /url: /q-python-jobs.html
+                    - generic [ref=e1400]: python
+                - listitem [ref=e1401]:
+                  - link "openai" [ref=e1402] [cursor=pointer]:
+                    - /url: /q-openai-jobs.html
+                    - generic [ref=e1404]: openai
+                - listitem [ref=e1405]:
+                  - link "tensorflow" [ref=e1406] [cursor=pointer]:
+                    - /url: /q-tensorflow-jobs.html
+                    - generic [ref=e1408]: tensorflow
+                - listitem [ref=e1409]:
+                  - link "pytorch" [ref=e1410] [cursor=pointer]:
+                    - /url: /q-pytorch-jobs.html
+                    - generic [ref=e1412]: pytorch
+                - listitem [ref=e1413]:
+                  - link "data science" [ref=e1414] [cursor=pointer]:
+                    - /url: /q-data-science-jobs.html
+                    - generic [ref=e1416]: data science
+                - listitem [ref=e1417]:
+                  - link "data scientist" [ref=e1418] [cursor=pointer]:
+                    - /url: /q-data-scientist-jobs.html
+                    - generic [ref=e1420]: data scientist
+                - listitem [ref=e1421]:
+                  - link "machine learning engineer" [ref=e1422] [cursor=pointer]:
+                    - /url: /q-machine-learning-engineer-jobs.html
+                    - generic [ref=e1424]: machine learning engineer
+                - listitem [ref=e1425]:
+                  - link "data" [ref=e1426] [cursor=pointer]:
+                    - /url: /q-data-jobs.html
+                    - generic [ref=e1428]: data
+                - listitem [ref=e1429]:
+                  - link "cyber security" [ref=e1430] [cursor=pointer]:
+                    - /url: /q-cyber-security-jobs.html
+                    - generic [ref=e1432]: cyber security
+            - generic [ref=e1433]:
+              - heading "Resume Resources:" [level=2] [ref=e1434]
+              - list [ref=e1435]:
+                - listitem [ref=e1436]:
+                  - link "Resume Samples" [ref=e1437] [cursor=pointer]:
+                    - /url: https://www.indeed.com/career-advice/resume-samples?from=jobsearch_footer
+                - text: "-"
+                - listitem [ref=e1438]:
+                  - link "Resume Templates" [ref=e1439] [cursor=pointer]:
+                    - /url: https://www.indeed.com/profile/resume-templates?from=jobsearch_footer
+            - generic [ref=e1440]:
+              - heading "Career Resources:" [level=2] [ref=e1441]
+              - list [ref=e1442]:
+                - listitem [ref=e1443]:
+                  - link "Career Explorer" [ref=e1444] [cursor=pointer]:
+                    - /url: /career/salaries?from=jobsearch_footer
+                - text: "-"
+                - listitem [ref=e1445]:
+                  - link "Explore High Paying Jobs" [ref=e1446] [cursor=pointer]:
+                    - /url: /explorer/
+            - generic [ref=e1447]:
+              - heading "Employer Resources:" [level=2] [ref=e1448]
+              - list [ref=e1449]:
+                - listitem [ref=e1450]:
+                  - link "How to Write a Job Description" [ref=e1451] [cursor=pointer]:
+                    - /url: /hire/how-to-write-a-job-description?from=jobsearch_footer
+                - text: "-"
+                - listitem [ref=e1452]:
+                  - link "How to Hire Employees" [ref=e1453] [cursor=pointer]:
+                    - /url: /hire/how-to-hire?from=jobsearch_footer
+          - generic "Job Post Details" [ref=e1455]:
+            - button "Return to Search Result" [ref=e1456]
+            - heading "Job Post Details" [level=2] [ref=e1457]
+            - generic [ref=e1461]:
+              - generic [ref=e1463]:
+                - generic [ref=e1464]:
+                  - heading "Full Stack Engineering Manager - job post" [level=2] [ref=e1466]:
+                    - generic [ref=e1467]:
+                      - text: Full Stack Engineering Manager
+                      - generic [ref=e1468]: "- job post"
+                  - generic [ref=e1472]:
+                    - link "SignalQuest, LLC (opens in a new tab)" [ref=e1476] [cursor=pointer]:
+                      - /url: https://www.indeed.com/cmp/Signalquest,-LLC?campaignid=mobvjcmp&from=mobviewjob&tk=1jn5u47as21ke008&fromjk=7208749819d86443
+                      - text: SignalQuest, LLC
+                      - img [ref=e1477]
+                    - generic [ref=e1480]: Lebanon, NH 03766
+                - generic [ref=e1483]:
+                  - generic [ref=e1484]: $150,000 - $215,000 a year
+                  - generic [ref=e1485]: "- Full-time"
+                - generic [ref=e1487]:
+                  - button "Apply with Indeed opens in a new tab" [ref=e1495] [cursor=pointer]:
+                    - generic [ref=e1497]: Apply with Indeed
+                  - button "Save job" [ref=e1501] [cursor=pointer]:
+                    - img "save-icon" [ref=e1502]
+                  - button "Share Job" [ref=e1504] [cursor=pointer]
+              - generic [ref=e1507]:
+                - generic [ref=e1508]:
+                  - generic [ref=e1514]:
+                    - generic [ref=e1515]:
+                      - generic [ref=e1516]:
+                        - heading "Profile insights" [level=2] [ref=e1517]
+                        - text: Find out how your skills align with the job description
+                      - generic [ref=e1518]:
+                        - group "Skills" [ref=e1519]:
+                          - img [ref=e1520]
+                          - generic [ref=e1522]:
+                            - heading "Skills" [level=3] [ref=e1523]
+                            - group "Do you have experience in System design?" [ref=e1524]:
+                              - generic [ref=e1526]:
+                                - text: Do you have experience in
+                                - strong [ref=e1527]: System design
+                                - text: "?"
+                              - generic [ref=e1528]:
+                                - button "Yes" [ref=e1529] [cursor=pointer]:
+                                  - generic [ref=e1530]: "Yes"
+                                - button "No" [ref=e1531] [cursor=pointer]:
+                                  - generic [ref=e1532]: "No"
+                        - group "Education" [ref=e1533]:
+                          - img [ref=e1534]
+                          - generic [ref=e1536]:
+                            - heading "Education" [level=3] [ref=e1537]
+                            - group "Do you have a Bachelor's degree?" [ref=e1538]:
+                              - generic [ref=e1540]:
+                                - text: Do you have a
+                                - strong [ref=e1541]: Bachelor's degree
+                                - text: "?"
+                              - generic [ref=e1542]:
+                                - button "Yes" [ref=e1543] [cursor=pointer]:
+                                  - generic [ref=e1544]: "Yes"
+                                - button "No" [ref=e1545] [cursor=pointer]:
+                                  - generic [ref=e1546]: "No"
+                    - separator [ref=e1547]:
+                      - generic [ref=e1548]: "&nbsp;"
+                  - generic [ref=e1554]:
+                    - generic [ref=e1555]:
+                      - heading "Job details" [level=2] [ref=e1557]
+                      - generic [ref=e1558]:
+                        - group "Pay" [ref=e1559]:
+                          - img [ref=e1560]
+                          - generic [ref=e1562]:
+                            - heading "Pay" [level=3] [ref=e1563]
+                            - list [ref=e1565]:
+                              - listitem [ref=e1566]:
+                                - generic [ref=e1571]: $150,000 - $215,000 a year
+                        - group "Job type" [ref=e1572]:
+                          - img [ref=e1573]
+                          - generic [ref=e1576]:
+                            - heading "Job type" [level=3] [ref=e1577]
+                            - list [ref=e1579]:
+                              - listitem [ref=e1580]:
+                                - generic [ref=e1585]: Full-time
+                    - separator [ref=e1586]:
+                      - generic [ref=e1587]: "&nbsp;"
+                  - generic [ref=e1588]:
+                    - heading "Benefits Pulled from the full job description" [level=2] [ref=e1589]:
+                      - text: Benefits
+                      - generic [ref=e1590]: Pulled from the full job description
+                    - list [ref=e1594]:
+                      - listitem [ref=e1595]: Professional development assistance
+                      - listitem [ref=e1596]: Tuition reimbursement
+                      - listitem [ref=e1597]: Parental leave
+                      - listitem [ref=e1598]: 401(k)
+                      - listitem [ref=e1599]: Health insurance
+                      - listitem [ref=e1600]: 401(k) matching
+                      - listitem [ref=e1601]: Paid time off
+                    - button "Show more" [ref=e1603] [cursor=pointer]:
+                      - generic [ref=e1604]: Show more
+                      - img [ref=e1605]
+                    - separator [ref=e1607]:
+                      - generic [ref=e1608]: "&nbsp;"
+                  - heading "Full job description" [level=2] [ref=e1610]
+                  - generic [ref=e1611]:
+                    - paragraph [ref=e1612]: About SignalQuest
+                    - paragraph [ref=e1613]: SignalQuest is a successful, privately held technology company based in Lebanon, New Hampshire. For more than two decades, SignalQuest has designed and manufactured rugged sensors used in demanding environments across industries including heavy equipment, industrial systems, and machine control. Our sensors are trusted by major OEMs and leading machine control companies worldwide. All engineering and manufacturing are performed onsite in Lebanon.
+                    - paragraph [ref=e1614]: The company is launching a new brand and product line (kinsmanpro.com/beta) to sell GPS jobsite measurement systems to small business earthwork contractors. This is a major market opportunity, and SignalQuest is building the team to make it happen.
+                    - paragraph [ref=e1615]: Position Overview
+                    - paragraph [ref=e1616]: We are looking for a Full-Stack Engineering Manager to lead our engineering and product team as we build and scale the SitePoint platform. This is a key management role of a high functioning team and product at a key moment of growth.
+                    - paragraph [ref=e1617]: This role spans engineering and product team management, as well as some individual contributor functions. It reports directly to the president of the Kinsman division. You will lead an existing team of three and oversee the continued implementation of our mobile application development (Flutter) and the cloud services and infrastructure that support it. You will help design and implement a seamless, end-to-end product that empowers earthworks contractors with state-of-the-art GNSS RTK and INS measurement solutions.
+                    - paragraph [ref=e1618]: This dynamic role is reflective of the evolving team and process changes that have come from AI. It requires a collaborative and multidisciplinary leader who has deep technical expertise as well as great people and product skills. This role is ideal for someone who takes ownership and thrives in early-stage settings.
+                    - paragraph [ref=e1619]: Candidates should have a positive, collaborative attitude and be passionate about building great, customer-centric products.
+                    - paragraph [ref=e1620]: Key Responsibilities
+                    - paragraph [ref=e1621]: Product and Process
+                    - list [ref=e1622]:
+                      - listitem [ref=e1623]: Work with the Kinsman division president to build and maintain a focused product road map
+                      - listitem [ref=e1624]: Manage and grow a small team of developers and product experts
+                      - listitem [ref=e1625]: Ensure the team stays focused and organized on a daily/weekly basis
+                      - listitem [ref=e1626]: Work with existing development and product team members to further build out team processes that balance speed and quality of feature development effectively
+                      - listitem [ref=e1627]: Translate user needs into effective technical solutions
+                      - listitem [ref=e1628]: Upgrade and formalize existing software engineering processes (CI/CD, Scrum/Kanban)
+                      - listitem [ref=e1629]: Rapidly prototype, test, and iterate based on real-world user feedback
+                      - listitem [ref=e1630]: Leverage modern tools—including AI-assisted development workflows—to improve speed and code quality
+                    - paragraph [ref=e1631]: Mobile Application Development (Flutter)
+                    - list [ref=e1632]:
+                      - listitem [ref=e1633]: Design, develop, and maintain core features of the SitePoint mobile application using Flutter
+                      - listitem [ref=e1634]: Build intuitive, high-performance user experiences for real-world, field-based workflows
+                      - listitem [ref=e1635]: Develop and optimize map-based functionality (e.g., positioning, geospatial visualization, GPS integration)
+                    - paragraph [ref=e1636]: Backend & Cloud Systems
+                    - list [ref=e1637]:
+                      - listitem [ref=e1638]: Design, build, and maintain cloud-based services and infrastructure supporting the mobile application
+                      - listitem [ref=e1639]: Develop APIs and backend services for real-time data, device communication, and system integration
+                      - listitem [ref=e1640]: Implement and manage user provisioning, authentication, and account management systems
+                    - paragraph [ref=e1641]: System Architecture & Integration
+                    - list [ref=e1642]:
+                      - listitem [ref=e1643]: Lead architectural decisions across mobile and cloud environments
+                      - listitem [ref=e1644]: Collaborate closely with hardware and software engineering teams to deliver tightly integrated solutions
+                      - listitem [ref=e1645]: Ensure reliability, scalability, and performance across the full system
+                    - paragraph [ref=e1646]: Qualifications
+                    - list [ref=e1647]:
+                      - listitem [ref=e1648]: BS or MS in computer science, engineering or equivalent
+                      - listitem [ref=e1649]: 10+ years of experience in software engineering, with strong experience in mobile development
+                      - listitem [ref=e1650]: Experience building applications with Flutter (or strong willingness to adopt quickly)
+                      - listitem [ref=e1651]: Experience designing and building backend systems and APIs
+                      - listitem [ref=e1652]: Experience with cloud platforms (e.g., AWS, Azure, or GCP) and modern infrastructure practices
+                      - listitem [ref=e1653]: Experience implementing authentication and user provisioning systems (e.g., OAuth, identity management, role-based access)
+                      - listitem [ref=e1654]: Strong design implementation skills to deliver modern consumer-facing software
+                      - listitem [ref=e1655]: Strong understanding of system architecture across client and server
+                      - listitem [ref=e1656]: Strong collaboration skills and ability to work effectively across disciplines
+                      - listitem [ref=e1657]: Experience building full-stack systems in small teams
+                      - listitem [ref=e1658]: Comfortable working in a high-growth, early-stage environment with evolving requirements
+                      - listitem [ref=e1659]: Experience working with real-time or sensor-driven data
+                      - listitem [ref=e1660]: Familiarity with modern AI tools (e.g., code assistants, AI-powered workflows) and willingness to incorporate them into development processes
+                      - listitem [ref=e1661]: Strong problem-solving ability and attention to detail
+                    - paragraph [ref=e1662]: Preferred Experience
+                    - list [ref=e1663]:
+                      - listitem [ref=e1664]: Experience with map-based or geospatial applications (e.g., GPS, mapping SDKs, location tracking)
+                      - listitem [ref=e1665]: Background in construction technology, machine control, IoT, or related domains
+                      - listitem [ref=e1666]: Experience working with hardware-integrated applications or Bluetooth-connected devices
+                      - listitem [ref=e1667]: Familiarity with precision positioning (e.g., RTK GPS) or spatial computing
+                    - paragraph [ref=e1668]: Why Join SignalQuest?
+                    - list [ref=e1669]:
+                      - listitem [ref=e1670]: Build a product that directly impacts how real-world work gets done
+                      - listitem [ref=e1671]: Own meaningful parts of the system across mobile, cloud, and hardware integration
+                      - listitem [ref=e1672]: Join a small, high-impact team within a profitable and established parent company
+                      - listitem [ref=e1673]: Help shape both the product and engineering culture from an early stage
+                    - paragraph [ref=e1674]: Benefits
+                    - paragraph [ref=e1675]: Highly competitive, full benefits package.
+                    - list [ref=e1676]:
+                      - listitem [ref=e1677]: 401(k)
+                      - listitem [ref=e1678]: 401(k) matching
+                      - listitem [ref=e1679]: Dental insurance
+                      - listitem [ref=e1680]: Employee assistance program
+                      - listitem [ref=e1681]: Employee discount
+                      - listitem [ref=e1682]: Flexible schedule
+                      - listitem [ref=e1683]: Flexible spending account
+                      - listitem [ref=e1684]: Health insurance
+                      - listitem [ref=e1685]: Health savings account
+                      - listitem [ref=e1686]: Life insurance
+                      - listitem [ref=e1687]: Paid time off
+                      - listitem [ref=e1688]: Parental leave
+                      - listitem [ref=e1689]: Professional development assistance
+                      - listitem [ref=e1690]: Tuition reimbursement
+                      - listitem [ref=e1691]: Vision insurance
+                    - paragraph [ref=e1692]: "Job Type: Full-time"
+                    - paragraph [ref=e1693]: "Pay: $150,000.00 - $215,000.00 per year"
+                    - paragraph [ref=e1694]: "Work Location: In person"
+                  - separator [ref=e1695]:
+                    - generic [ref=e1696]: "&nbsp;"
+                - button "Report job" [ref=e1703] [cursor=pointer]: Report job
+            - button "Return to Search Result" [ref=e1705]
+      - contentinfo [ref=e1710]:
+        - generic [ref=e1711]:
+          - list [ref=e1712]:
+            - listitem [ref=e1713]:
+              - link "Hiring Lab" [ref=e1715] [cursor=pointer]:
+                - /url: https://www.hiringlab.org
+            - listitem [ref=e1716]:
+              - link "Career advice" [ref=e1718] [cursor=pointer]:
+                - /url: https://www.indeed.com/career-advice
+            - listitem [ref=e1719]:
+              - link "Browse jobs" [ref=e1721] [cursor=pointer]:
+                - /url: https://www.indeed.com/browsejobs
+            - listitem [ref=e1722]:
+              - link "Browse companies" [ref=e1724] [cursor=pointer]:
+                - /url: https://www.indeed.com/companies/browse-companies
+            - listitem [ref=e1725]:
+              - link "Salaries" [ref=e1727] [cursor=pointer]:
+                - /url: https://www.indeed.com/career/salaries
+            - listitem [ref=e1728]:
+              - link "Indeed Events" [ref=e1730] [cursor=pointer]:
+                - /url: https://www.indeedevents.com/
+            - listitem [ref=e1731]:
+              - link "Work at Indeed" [ref=e1733] [cursor=pointer]:
+                - /url: https://www.indeed.com/cmp/Indeed/about
+            - listitem [ref=e1734]:
+              - link "Countries" [ref=e1736] [cursor=pointer]:
+                - /url: https://www.indeed.com/worldwide
+            - listitem [ref=e1737]:
+              - link "About" [ref=e1739] [cursor=pointer]:
+                - /url: https://www.indeed.com/about
+            - listitem [ref=e1740]:
+              - link "Help" [ref=e1742] [cursor=pointer]:
+                - /url: https://www.indeed.com/help
+            - listitem [ref=e1743]:
+              - link "ESG at Indeed" [ref=e1745] [cursor=pointer]:
+                - /url: https://www.indeed.com/esg?from=gnav-jobsearch--indeedmobile
+          - list [ref=e1746]:
+            - listitem [ref=e1747]: © 2026 Indeed
+            - listitem [ref=e1748]:
+              - link "Your Privacy Choices" [ref=e1750] [cursor=pointer]:
+                - /url: https://www.indeed.com/legal/ccpa-dns?hl=en
+                - text: Your Privacy Choices
+                - img [ref=e1752]
+            - listitem [ref=e1757]:
+              - link "Accessibility at Indeed" [ref=e1759] [cursor=pointer]:
+                - /url: https://www.indeed.com/esg/accessibility?hl=en
+            - listitem [ref=e1760]:
+              - link "Privacy Center and Ad Choices" [ref=e1762] [cursor=pointer]:
+                - /url: https://hrtechprivacy.com/brands/indeed#privacypolicy
+            - listitem [ref=e1763]:
+              - link "Terms" [ref=e1765] [cursor=pointer]:
+                - /url: https://www.indeed.com/legal?hl=en
+          - list:
+            - listitem

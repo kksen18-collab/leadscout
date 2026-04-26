@@ -1,0 +1,1049 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - link [ref=e3] [cursor=pointer]:
+      - /url: "#main-content"
+      - text: Skip to main content
+    - banner [ref=e4]:
+      - navigation [ref=e5]:
+        - link [ref=e6] [cursor=pointer]:
+          - /url: /?trk=public_jobs_nav-header-logo
+          - generic [ref=e7]: LinkedIn
+          - img [ref=e9]
+        - generic [ref=e20]:
+          - button [ref=e22] [cursor=pointer]:
+            - generic:
+              - img
+          - tabpanel [ref=e23]:
+            - search [ref=e24]:
+              - generic [ref=e25]:
+                - combobox [ref=e26]: AI Engineer
+                - button [ref=e27]:
+                  - generic [ref=e28]: Clear text
+                  - img [ref=e30]
+              - generic [ref=e34]:
+                - combobox [ref=e35]: Detroit
+                - button [ref=e36]:
+                  - generic [ref=e37]: Clear text
+                  - img [ref=e39]
+              - button [ref=e43] [cursor=pointer]:
+                - img [ref=e45]
+          - status [ref=e47]
+        - generic [ref=e48]:
+          - link [ref=e49] [cursor=pointer]:
+            - /url: https://www.linkedin.com/login?emailAddress=&fromSignIn=&fromSignIn=true&session_redirect=https%3A%2F%2Fwww.linkedin.com%2Fjobs%2Fsearch%2F%3Fkeywords%3DAI%2520Engineer%26location%3DDetroit%252C%2520Michigan%252C%2520United%2520States&trk=public_jobs_nav-header-signin
+            - text: Sign in
+          - link [ref=e50] [cursor=pointer]:
+            - /url: https://www.linkedin.com/signup/cold-join?source=jobs_registration&session_redirect=https%3A%2F%2Fwww.linkedin.com%2Fjobs%2Fsearch%2F%3Fkeywords%3DAI%2520Engineer%26location%3DDetroit%252C%2520Michigan%252C%2520United%2520States&trk=public_jobs_nav-header-join
+            - text: Join now
+    - list [ref=e56]:
+      - listitem [ref=e57]:
+        - button [ref=e60] [cursor=pointer]:
+          - text: 25 miles (40 km)
+          - img [ref=e62]
+      - listitem [ref=e64]:
+        - button [ref=e67] [cursor=pointer]:
+          - text: Any time
+          - img [ref=e69]
+      - listitem [ref=e71]:
+        - button [ref=e74] [cursor=pointer]:
+          - text: Company
+          - img [ref=e76]
+      - listitem [ref=e78]:
+        - button [ref=e81] [cursor=pointer]:
+          - text: Job type
+          - img [ref=e83]
+      - listitem [ref=e85]:
+        - button [ref=e88] [cursor=pointer]:
+          - text: Experience level
+          - img [ref=e90]
+      - listitem [ref=e92]:
+        - button [ref=e95] [cursor=pointer]:
+          - text: Location
+          - img [ref=e97]
+      - listitem [ref=e99]:
+        - button [ref=e102] [cursor=pointer]:
+          - text: Salary
+          - img [ref=e104]
+      - listitem [ref=e106]:
+        - button [ref=e109] [cursor=pointer]:
+          - text: Remote
+          - img [ref=e111]
+    - main [ref=e114]:
+      - generic [ref=e116]:
+        - img [ref=e118]
+        - generic [ref=e121]:
+          - paragraph [ref=e122]:
+            - text: Get notified about new AI Engineer jobs in
+            - strong [ref=e123]: Detroit
+            - text: .
+          - link [ref=e124] [cursor=pointer]:
+            - /url: https://www.linkedin.com/login?emailAddress=&fromSignIn=&session_redirect=https%3A%2F%2Fwww.linkedin.com%2Fjobs%2Fsearch%2F%3Fkeywords%3DAI%2520Engineer%26location%3DDetroit%252C%2520Michigan%252C%2520United%2520States&trk=public_jobs_job-alert-guest-redirect-cta
+            - text: Sign in to create job alert
+      - heading [level=1] [ref=e126]: 161 AI Engineer Jobs in Detroit
+      - list [ref=e128]:
+        - listitem [ref=e129]:
+          - generic [ref=e130]:
+            - link [ref=e131] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/ml-engineer-at-nox-metals-4407142562?position=1&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=dcHDUU5RDYcx9sOgnJ%2FqXA%3D%3D
+              - generic [ref=e132]: ML Engineer
+            - img [ref=e134]
+            - generic [ref=e135]:
+              - heading [level=3] [ref=e136]: ML Engineer
+              - heading [level=4] [ref=e137]:
+                - link [ref=e138] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/noxmetals?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: NOX METALS
+              - generic [ref=e139]:
+                - generic [ref=e140]: Detroit, MI
+                - generic [ref=e141]:
+                  - img [ref=e143]
+                  - generic [ref=e145]: Be an early applicant
+                - time [ref=e146]: 2 hours ago
+        - listitem [ref=e147]:
+          - generic [ref=e148]:
+            - link [ref=e149] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/artificial-intelligence-engineer-at-latcha-4398562665?position=2&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=WYIYKzBtzrf9VlK1kBpyDw%3D%3D
+              - generic [ref=e150]: Artificial Intelligence Engineer
+            - img [ref=e152]
+            - generic [ref=e153]:
+              - heading [level=3] [ref=e154]: Artificial Intelligence Engineer
+              - heading [level=4] [ref=e155]:
+                - link [ref=e156] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/latcha?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Latcha
+              - generic [ref=e157]:
+                - generic [ref=e158]: Farmington Hills, MI
+                - generic [ref=e159]:
+                  - img [ref=e161]
+                  - generic [ref=e163]: Actively Hiring +7 benefits
+                - time [ref=e164]: 2 weeks ago
+        - listitem [ref=e165]:
+          - generic [ref=e166]:
+            - link [ref=e167] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/machine-learning-engineer-at-razorfish-4274340488?position=3&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=TUHsMnlYPLQq7%2F0eP6bYOQ%3D%3D
+              - generic [ref=e168]: Machine Learning Engineer
+            - generic [ref=e170]:
+              - heading [level=3] [ref=e171]: Machine Learning Engineer
+              - heading [level=4] [ref=e172]:
+                - link [ref=e173] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/razorfish?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Razorfish
+              - generic [ref=e174]:
+                - generic [ref=e175]: Birmingham, MI
+                - generic [ref=e178]: Actively Hiring
+                - time [ref=e179]: 1 week ago
+        - listitem [ref=e180]:
+          - generic [ref=e181]:
+            - link [ref=e182] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/artificial-intelligence-engineer-at-chatgpt-jobs-4400123556?position=4&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=H4GxADYq6sOORRLBpN1v1g%3D%3D
+              - generic [ref=e183]: Artificial Intelligence Engineer
+            - generic [ref=e185]:
+              - heading [level=3] [ref=e186]: Artificial Intelligence Engineer
+              - heading [level=4] [ref=e187]:
+                - link [ref=e188] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/chatgpt-jobs-all?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: ChatGPT Jobs
+              - generic [ref=e189]:
+                - generic [ref=e190]: Melvindale, MI
+                - generic [ref=e193]: Be an early applicant
+                - time [ref=e194]: 1 week ago
+        - listitem [ref=e195]:
+          - generic [ref=e196]:
+            - link [ref=e197] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/data-scientist-12004-at-task-impetus-inc-4314795409?position=5&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=E%2F3ifJ%2FeBFmxbopL4kA98A%3D%3D
+              - generic [ref=e198]: Data Scientist (12004)
+            - generic [ref=e200]:
+              - heading [level=3] [ref=e201]: Data Scientist (12004)
+              - heading [level=4] [ref=e202]:
+                - link [ref=e203] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/taskimpetus?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Task Impetus Inc.
+              - generic [ref=e204]:
+                - generic [ref=e205]: Detroit, MI
+                - time [ref=e206]: 6 months ago
+        - listitem [ref=e207]:
+          - generic [ref=e208]:
+            - link [ref=e209] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/ai-ml-engineer-aws-at-valorem-reply-4405430183?position=6&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=%2BxNgyTT3QkvWeD7uvLHSKw%3D%3D
+              - generic [ref=e210]: AI/ML Engineer (AWS)
+            - generic [ref=e212]:
+              - heading [level=3] [ref=e213]: AI/ML Engineer (AWS)
+              - heading [level=4] [ref=e214]:
+                - link [ref=e215] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/valoremreply?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Valorem Reply
+              - generic [ref=e216]:
+                - generic [ref=e217]: Detroit Metropolitan Area
+                - generic [ref=e220]: Be an early applicant
+                - time [ref=e221]: 4 days ago
+        - listitem [ref=e222]:
+          - generic [ref=e223]:
+            - link [ref=e224] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/ai-ml-engineer-aws-at-valorem-reply-4405429128?position=7&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=Y2Ve3kbiEtInXtnj6Jk6VQ%3D%3D
+              - generic [ref=e225]: AI/ML Engineer (AWS)
+            - generic [ref=e227]:
+              - heading [level=3] [ref=e228]: AI/ML Engineer (AWS)
+              - heading [level=4] [ref=e229]:
+                - link [ref=e230] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/valoremreply?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Valorem Reply
+              - generic [ref=e231]:
+                - generic [ref=e232]: Detroit Metropolitan Area
+                - generic [ref=e235]: Be an early applicant
+                - time [ref=e236]: 4 days ago
+        - listitem [ref=e237]:
+          - generic [ref=e238]:
+            - link [ref=e239] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/artificial-intelligence-engineer-ii-at-blue-cross-blue-shield-of-michigan-4381035948?position=8&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=FBpTGDD%2BGpy0grrLGlS%2F%2Fw%3D%3D
+              - generic [ref=e240]: Artificial Intelligence Engineer II
+            - generic [ref=e242]:
+              - heading [level=3] [ref=e243]: Artificial Intelligence Engineer II
+              - heading [level=4] [ref=e244]:
+                - link [ref=e245] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/blue-cross-blue-shield-of-michigan?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Blue Cross Blue Shield of Michigan
+              - generic [ref=e246]:
+                - generic [ref=e247]: Detroit, MI
+                - time [ref=e248]: 1 week ago
+        - listitem [ref=e249]:
+          - generic [ref=e250]:
+            - link [ref=e251] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/machine-learning-engineer-at-htc-global-services-4402738744?position=9&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=TMxEK9VNdxMJZHArn3OgTw%3D%3D
+              - generic [ref=e252]: Machine Learning Engineer
+            - generic [ref=e254]:
+              - heading [level=3] [ref=e255]: Machine Learning Engineer
+              - heading [level=4] [ref=e256]:
+                - link [ref=e257] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/htc-global-services?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: HTC Global Services
+              - generic [ref=e258]:
+                - generic [ref=e259]: Dearborn, MI
+                - generic [ref=e262]: Actively Hiring
+                - time [ref=e263]: 1 week ago
+        - listitem [ref=e264]:
+          - generic [ref=e265]:
+            - link [ref=e266] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/data-scientist-at-stellantis-4406135749?position=10&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=8g5m7VumNc390XMExw469g%3D%3D
+              - generic [ref=e267]: Data Scientist
+            - generic [ref=e269]:
+              - heading [level=3] [ref=e270]: Data Scientist
+              - heading [level=4] [ref=e271]:
+                - link [ref=e272] [cursor=pointer]:
+                  - /url: https://nl.linkedin.com/company/stellantis?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Stellantis
+              - generic [ref=e273]:
+                - generic [ref=e274]: Auburn Hills, MI
+                - generic [ref=e277]: Actively Hiring
+                - time [ref=e278]: 2 days ago
+        - listitem [ref=e279]:
+          - generic [ref=e280]:
+            - link [ref=e281] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/data-scientist-at-soothsayer-analytics-4382643447?position=11&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=6x0UU%2BVfQhVKvO%2FgmiVHUQ%3D%3D
+              - generic [ref=e282]: Data Scientist
+            - generic [ref=e284]:
+              - heading [level=3] [ref=e285]: Data Scientist
+              - heading [level=4] [ref=e286]:
+                - link [ref=e287] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/soothsayer-analytics?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Soothsayer Analytics
+              - generic [ref=e288]:
+                - generic [ref=e289]: Livonia, MI
+                - time [ref=e290]: 1 month ago
+        - listitem [ref=e291]:
+          - generic [ref=e292]:
+            - link [ref=e293] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/ai-data-engineer-at-plante-moran-4389809354?position=12&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=6lPX8OLnzK6uiN6MXv6D4Q%3D%3D
+              - generic [ref=e294]: AI Data Engineer
+            - generic [ref=e296]:
+              - heading [level=3] [ref=e297]: AI Data Engineer
+              - heading [level=4] [ref=e298]:
+                - link [ref=e299] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/plante-moran?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Plante Moran
+              - generic [ref=e300]:
+                - generic [ref=e301]: Southfield, MI
+                - generic [ref=e304]: Actively Hiring
+                - time [ref=e305]: 1 week ago
+        - listitem [ref=e306]:
+          - generic [ref=e307]:
+            - link [ref=e308] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/senior-ai-ml-engineer-at-general-motors-4401314366?position=13&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=lPdICpXqNmu9fgaFOWgHXQ%3D%3D
+              - generic [ref=e309]: Senior AI/ML Engineer
+            - generic [ref=e311]:
+              - heading [level=3] [ref=e312]: Senior AI/ML Engineer
+              - heading [level=4] [ref=e313]:
+                - link [ref=e314] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/general-motors?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: General Motors
+              - generic [ref=e315]:
+                - generic [ref=e316]: Warren, MI
+                - generic [ref=e319]: Actively Hiring
+                - time [ref=e320]: 1 week ago
+        - listitem [ref=e321]:
+          - generic [ref=e322]:
+            - link [ref=e323] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/data-engineer-iii-senior-ai-and-gen-ai-at-expeditors-4400861629?position=14&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=2%2Fll0jANHBrobkImnf%2B%2BoQ%3D%3D
+              - generic [ref=e324]: Data Engineer III/Senior (AI and Gen AI)
+            - generic [ref=e326]:
+              - heading [level=3] [ref=e327]: Data Engineer III/Senior (AI and Gen AI)
+              - heading [level=4] [ref=e328]:
+                - link [ref=e329] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/expeditors?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Expeditors
+              - generic [ref=e330]:
+                - generic [ref=e331]: Romulus, MI
+                - generic [ref=e334]: Be an early applicant
+                - time [ref=e335]: 1 week ago
+        - listitem [ref=e336]:
+          - generic [ref=e337]:
+            - link [ref=e338] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/data-scientist-at-insight-global-4402747621?position=15&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=PYvmNMQnXig%2FXOLnS6ixPQ%3D%3D
+              - generic [ref=e339]: Data Scientist
+            - generic [ref=e341]:
+              - heading [level=3] [ref=e342]: Data Scientist
+              - heading [level=4] [ref=e343]:
+                - link [ref=e344] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/insight-global?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Insight Global
+              - generic [ref=e345]:
+                - generic [ref=e346]: Detroit Metropolitan Area
+                - generic [ref=e349]: Actively Hiring +4 benefits
+                - time [ref=e350]: 1 week ago
+        - listitem [ref=e351]:
+          - generic [ref=e352]:
+            - link [ref=e353] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/data-scientist-2-at-denso-4393156075?position=16&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=1bfWXAWAmu10viF%2BKtlINA%3D%3D
+              - generic [ref=e354]: Data Scientist 2
+            - generic [ref=e356]:
+              - heading [level=3] [ref=e357]: Data Scientist 2
+              - heading [level=4] [ref=e358]:
+                - link [ref=e359] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/denso?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: DENSO
+              - generic [ref=e360]:
+                - generic [ref=e361]: Southfield, MI
+                - generic [ref=e364]: Be an early applicant
+                - time [ref=e365]: 4 weeks ago
+        - listitem [ref=e366]:
+          - generic [ref=e367]:
+            - link [ref=e368] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/senior-ml-ai-engineer-developer-experience-at-general-motors-4344662344?position=17&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=ZEGY4nbvaFAW7ZthUIM08w%3D%3D
+              - generic [ref=e369]: Senior ML/AI Engineer - Developer Experience
+            - generic [ref=e371]:
+              - heading [level=3] [ref=e372]: Senior ML/AI Engineer - Developer Experience
+              - heading [level=4] [ref=e373]:
+                - link [ref=e374] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/general-motors?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: General Motors
+              - generic [ref=e375]:
+                - generic [ref=e376]: Warren, MI
+                - generic [ref=e379]: Actively Hiring
+                - time [ref=e380]: 2 days ago
+        - listitem [ref=e381]:
+          - generic [ref=e382]:
+            - link [ref=e383] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/software-engineer-at-ford-motor-company-4405856102?position=18&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=s1DXPtiDy6n%2F5HcBVsz%2BAQ%3D%3D
+              - generic [ref=e384]: Software Engineer
+            - generic [ref=e386]:
+              - heading [level=3] [ref=e387]: Software Engineer
+              - heading [level=4] [ref=e388]:
+                - link [ref=e389] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/ford-motor-company?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Ford Motor Company
+              - generic [ref=e390]:
+                - generic [ref=e391]: Redford, MI
+                - generic [ref=e394]: Actively Hiring
+                - time [ref=e395]: 3 days ago
+        - listitem [ref=e396]:
+          - generic [ref=e397]:
+            - link [ref=e398] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/staff-ml-engineer-ml-compute-platform-at-general-motors-4284575456?position=19&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=XxApc%2FtaC%2B%2FOAuXsTqLSAA%3D%3D
+              - generic [ref=e399]: Staff ML Engineer, ML Compute Platform
+            - generic [ref=e401]:
+              - heading [level=3] [ref=e402]: Staff ML Engineer, ML Compute Platform
+              - heading [level=4] [ref=e403]:
+                - link [ref=e404] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/general-motors?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: General Motors
+              - generic [ref=e405]:
+                - generic [ref=e406]: Warren, MI
+                - generic [ref=e409]: Actively Hiring
+                - time [ref=e410]: 2 weeks ago
+        - listitem [ref=e411]:
+          - generic [ref=e412]:
+            - link [ref=e413] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/senior-machine-learning-engineer-model-optimization-deployment-adas-autonomous-driving-%C2%A0-at-lucid-motors-4326432230?position=20&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=3LOgxfKvv2Q0pTPw45cIcQ%3D%3D
+              - generic [ref=e414]: Senior Machine Learning Engineer - Model Optimization & Deployment (ADAS/Autonomous Driving)
+            - generic [ref=e416]:
+              - heading [level=3] [ref=e417]: Senior Machine Learning Engineer - Model Optimization & Deployment (ADAS/Autonomous Driving)
+              - heading [level=4] [ref=e418]:
+                - link [ref=e419] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/lucidmotors?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Lucid Motors
+              - generic [ref=e420]:
+                - generic [ref=e421]: Southfield, MI
+                - generic [ref=e424]: Actively Hiring
+                - time [ref=e425]: 1 week ago
+        - listitem [ref=e426]:
+          - generic [ref=e427]:
+            - link [ref=e428] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/python-and-kubernetes-software-engineer-data-ai-ml-analytics-at-canonical-4148909823?position=21&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=QeoSVMM87ZlJxU8QJHipmg%3D%3D
+              - generic [ref=e429]: Python and Kubernetes Software Engineer - Data, AI/ML & Analytics
+            - generic [ref=e431]:
+              - heading [level=3] [ref=e432]: Python and Kubernetes Software Engineer - Data, AI/ML & Analytics
+              - heading [level=4] [ref=e433]:
+                - link [ref=e434] [cursor=pointer]:
+                  - /url: https://uk.linkedin.com/company/canonical?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Canonical
+              - generic [ref=e435]:
+                - generic [ref=e436]: Detroit, MI
+                - time [ref=e437]: 1 year ago
+        - listitem [ref=e438]:
+          - generic [ref=e439]:
+            - link [ref=e440] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/ai-agent-engineer-at-general-motors-4399788874?position=22&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=yXmFT8yCTNFjuJoFapDhKg%3D%3D
+              - generic [ref=e441]: AI Agent Engineer
+            - generic [ref=e443]:
+              - heading [level=3] [ref=e444]: AI Agent Engineer
+              - heading [level=4] [ref=e445]:
+                - link [ref=e446] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/general-motors?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: General Motors
+              - generic [ref=e447]:
+                - generic [ref=e448]: Warren, MI
+                - generic [ref=e451]: Actively Hiring
+                - time [ref=e452]: 1 week ago
+        - listitem [ref=e453]:
+          - generic [ref=e454]:
+            - link [ref=e455] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/data-scientist-at-epitec-4404808142?position=23&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=SHILfcNwyCa1BVPgL4fg9g%3D%3D
+              - generic [ref=e456]: Data Scientist
+            - generic [ref=e458]:
+              - heading [level=3] [ref=e459]: Data Scientist
+              - heading [level=4] [ref=e460]:
+                - link [ref=e461] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/epitec?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: EPITEC
+              - generic [ref=e462]:
+                - generic [ref=e463]: Dearborn, MI
+                - generic [ref=e466]: Be an early applicant
+                - time [ref=e467]: 5 days ago
+        - listitem [ref=e468]:
+          - generic [ref=e469]:
+            - link [ref=e470] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/data-ai-scientist-at-stellantis-4345274567?position=24&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=iumckIlM6FORF8%2F1Fg%2FAWw%3D%3D
+              - generic [ref=e471]: Data & AI SCIENTIST
+            - generic [ref=e473]:
+              - heading [level=3] [ref=e474]: Data & AI SCIENTIST
+              - heading [level=4] [ref=e475]:
+                - link [ref=e476] [cursor=pointer]:
+                  - /url: https://nl.linkedin.com/company/stellantis?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Stellantis
+              - generic [ref=e477]:
+                - generic [ref=e478]: Auburn Hills, MI
+                - generic [ref=e481]: Actively Hiring
+                - time [ref=e482]: 1 month ago
+        - listitem [ref=e483]:
+          - generic [ref=e484]:
+            - link [ref=e485] [cursor=pointer]:
+              - /url: https://ca.linkedin.com/jobs/view/machine-learning-engineer-ii-fraud-at-affirm-4402775787?position=25&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=mO4p6k%2BstV5sLctQkttDfA%3D%3D
+              - generic [ref=e486]: Machine Learning Engineer II (Fraud)
+            - generic [ref=e488]:
+              - heading [level=3] [ref=e489]: Machine Learning Engineer II (Fraud)
+              - heading [level=4] [ref=e490]:
+                - link [ref=e491] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/affirm?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Affirm
+              - generic [ref=e492]:
+                - generic [ref=e493]: Windsor, Ontario, Canada
+                - generic [ref=e496]: Be an early applicant
+                - time [ref=e497]: 1 week ago
+        - listitem [ref=e498]:
+          - generic [ref=e499]:
+            - link [ref=e500] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/data-scientist-at-blue-cross-blue-shield-of-michigan-4388521833?position=26&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=JMAYIW5JMxmPgtfMg2wYog%3D%3D
+              - generic [ref=e501]: Data Scientist
+            - generic [ref=e503]:
+              - heading [level=3] [ref=e504]: Data Scientist
+              - heading [level=4] [ref=e505]:
+                - link [ref=e506] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/blue-cross-blue-shield-of-michigan?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Blue Cross Blue Shield of Michigan
+              - generic [ref=e507]:
+                - generic [ref=e508]: Detroit, MI
+                - time [ref=e509]: 2 weeks ago
+        - listitem [ref=e510]:
+          - generic [ref=e511]:
+            - link [ref=e512] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/ai-developer-full-time-only-at-programmers-io-4402720570?position=27&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=tLqJOl7dszkMVCf88cIviw%3D%3D
+              - generic [ref=e513]: AI Developer - Full Time Only
+            - generic [ref=e515]:
+              - heading [level=3] [ref=e516]: AI Developer - Full Time Only
+              - heading [level=4] [ref=e517]:
+                - link [ref=e518] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/programmers-io?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Programmers.io
+              - generic [ref=e519]:
+                - generic [ref=e520]: Dearborn, MI
+                - generic [ref=e523]: Actively Hiring
+                - time [ref=e524]: 1 week ago
+        - listitem [ref=e525]:
+          - generic [ref=e526]:
+            - link [ref=e527] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/robotics-engineer-with-ai-exp-%E2%80%9D-at-centraprise-4404214073?position=28&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=mtaO%2F%2FIxBCLi7nfvGHQqGQ%3D%3D
+              - generic [ref=e528]: Robotics Engineer with AI exp.”
+            - generic [ref=e530]:
+              - heading [level=3] [ref=e531]: Robotics Engineer with AI exp.”
+              - heading [level=4] [ref=e532]:
+                - link [ref=e533] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/centraprise?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Centraprise
+              - generic [ref=e534]:
+                - generic [ref=e535]: Troy, MI
+                - generic [ref=e538]: Actively Hiring
+                - time [ref=e539]: 5 days ago
+        - listitem [ref=e540]:
+          - generic [ref=e541]:
+            - link [ref=e542] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/robotics-engineer-at-pentangle-tech-services-p5-group-4399284868?position=29&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=5TS9SC7oa3z6U6ZSJWPQSg%3D%3D
+              - generic [ref=e543]: Robotics Engineer
+            - generic [ref=e545]:
+              - heading [level=3] [ref=e546]: Robotics Engineer
+              - heading [level=4] [ref=e547]:
+                - link [ref=e548] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/pentangle-tech?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Pentangle Tech Services | P5 Group
+              - generic [ref=e549]:
+                - generic [ref=e550]: Warren, MI
+                - generic [ref=e553]: Actively Hiring
+                - time [ref=e554]: 2 weeks ago
+        - listitem [ref=e555]:
+          - generic [ref=e556]:
+            - link [ref=e557] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/ai-agent-developer-intern-year-round-at-phinia-4401104137?position=30&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=CMguJeDJW1aWm%2BCioJ9eMQ%3D%3D
+              - generic [ref=e558]: AI Agent Developer Intern - Year Round
+            - generic [ref=e560]:
+              - heading [level=3] [ref=e561]: AI Agent Developer Intern - Year Round
+              - heading [level=4] [ref=e562]:
+                - link [ref=e563] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/phiniainc?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: PHINIA
+              - generic [ref=e564]:
+                - generic [ref=e565]: Auburn Hills, MI
+                - generic [ref=e568]: Actively Hiring
+                - time [ref=e569]: 1 week ago
+        - listitem [ref=e570]:
+          - generic [ref=e571]:
+            - link [ref=e572] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/staff-ai-ml-engineer-developer-productivity-at-general-motors-4402599758?position=31&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=5WBmYQuE7pQmUUQrYDsjIw%3D%3D
+              - generic [ref=e573]: Staff AI/ML Engineer, Developer Productivity
+            - generic [ref=e575]:
+              - heading [level=3] [ref=e576]: Staff AI/ML Engineer, Developer Productivity
+              - heading [level=4] [ref=e577]:
+                - link [ref=e578] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/general-motors?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: General Motors
+              - generic [ref=e579]:
+                - generic [ref=e580]: Warren, MI
+                - generic [ref=e583]: Be an early applicant
+                - time [ref=e584]: 1 week ago
+        - listitem [ref=e585]:
+          - generic [ref=e586]:
+            - link [ref=e587] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/sr-robotics-data-engineer-at-pentangle-tech-services-p5-group-4399401130?position=32&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=gMlx9L3SiBwNmt8weUaEnQ%3D%3D
+              - generic [ref=e588]: Sr. Robotics Data Engineer
+            - generic [ref=e590]:
+              - heading [level=3] [ref=e591]: Sr. Robotics Data Engineer
+              - heading [level=4] [ref=e592]:
+                - link [ref=e593] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/pentangle-tech?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Pentangle Tech Services | P5 Group
+              - generic [ref=e594]:
+                - generic [ref=e595]: Warren, MI
+                - generic [ref=e598]: Actively Hiring
+                - time [ref=e599]: 2 weeks ago
+        - listitem [ref=e600]:
+          - generic [ref=e601]:
+            - link [ref=e602] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/data-scientist-at-faurecia-4375852243?position=33&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=FT%2FwziNX7iRpkz91Z3igPQ%3D%3D
+              - generic [ref=e603]: Data Scientist
+            - generic [ref=e605]:
+              - heading [level=3] [ref=e606]: Data Scientist
+              - heading [level=4] [ref=e607]:
+                - link [ref=e608] [cursor=pointer]:
+                  - /url: https://fr.linkedin.com/company/faurecia?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Faurecia
+              - generic [ref=e609]:
+                - generic [ref=e610]: Auburn Hills, MI
+                - generic [ref=e613]: Actively Hiring
+                - time [ref=e614]: 2 months ago
+        - listitem [ref=e615]:
+          - generic [ref=e616]:
+            - link [ref=e617] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/data-scientist-supply-chain-at-stellantis-4403195106?position=34&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=D20rvj9VAAQvYgEpauUJpg%3D%3D
+              - generic [ref=e618]: Data Scientist - Supply Chain
+            - generic [ref=e620]:
+              - heading [level=3] [ref=e621]: Data Scientist - Supply Chain
+              - heading [level=4] [ref=e622]:
+                - link [ref=e623] [cursor=pointer]:
+                  - /url: https://nl.linkedin.com/company/stellantis?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Stellantis
+              - generic [ref=e624]:
+                - generic [ref=e625]: Auburn Hills, MI
+                - generic [ref=e628]: Actively Hiring
+                - time [ref=e629]: 1 week ago
+        - listitem [ref=e630]:
+          - generic [ref=e631]:
+            - link [ref=e632] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/ai-engineer-data-scientist-ai-senior-associate-at-pwc-4404463076?position=35&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=GNs6iVkfHD60h9U%2B4GA1gQ%3D%3D
+              - generic [ref=e633]: AI Engineer / Data Scientist, AI Senior Associate
+            - generic [ref=e635]:
+              - heading [level=3] [ref=e636]: AI Engineer / Data Scientist, AI Senior Associate
+              - heading [level=4] [ref=e637]:
+                - link [ref=e638] [cursor=pointer]:
+                  - /url: https://uk.linkedin.com/company/pwc?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: PwC
+              - generic [ref=e639]:
+                - generic [ref=e640]: Detroit, MI
+                - generic [ref=e643]: Be an early applicant
+                - time [ref=e644]: 4 days ago
+        - listitem [ref=e645]:
+          - generic [ref=e646]:
+            - link [ref=e647] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/staff-robotics-software-engineer-ai-ml-at-general-motors-4385126457?position=36&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=gpsx4YCvGYW2OKZVwyH63g%3D%3D
+              - generic [ref=e648]: Staff Robotics Software Engineer, AI/ML
+            - generic [ref=e650]:
+              - heading [level=3] [ref=e651]: Staff Robotics Software Engineer, AI/ML
+              - heading [level=4] [ref=e652]:
+                - link [ref=e653] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/general-motors?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: General Motors
+              - generic [ref=e654]:
+                - generic [ref=e655]: Warren, MI
+                - generic [ref=e658]: Actively Hiring
+                - time [ref=e659]: 1 day ago
+        - listitem [ref=e660]:
+          - generic [ref=e661]:
+            - link [ref=e662] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/staff-machine-learning-engineer-compute-at-general-motors-4354673422?position=37&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=llwg79D7Pl7fkREJ%2BG9ebw%3D%3D
+              - generic [ref=e663]: Staff Machine Learning Engineer, Compute
+            - generic [ref=e665]:
+              - heading [level=3] [ref=e666]: Staff Machine Learning Engineer, Compute
+              - heading [level=4] [ref=e667]:
+                - link [ref=e668] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/general-motors?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: General Motors
+              - generic [ref=e669]:
+                - generic [ref=e670]: Warren, MI
+                - generic [ref=e673]: Actively Hiring
+                - time [ref=e674]: 3 days ago
+        - listitem [ref=e675]:
+          - generic [ref=e676]:
+            - link [ref=e677] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/senior-ai-software-engineer-at-livium-4400552230?position=38&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=WsTMV0%2FPFsidvO6WiitZWA%3D%3D
+              - generic [ref=e678]: Senior AI Software Engineer
+            - generic [ref=e680]:
+              - heading [level=3] [ref=e681]: Senior AI Software Engineer
+              - heading [level=4] [ref=e682]:
+                - link [ref=e683] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/livium.tech?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Livium
+              - generic [ref=e684]:
+                - generic [ref=e685]: Dearborn, MI
+                - generic [ref=e688]: Medical insurance +4 benefits
+                - time [ref=e689]: 5 days ago
+        - listitem [ref=e690]:
+          - generic [ref=e691]:
+            - link [ref=e692] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/fintech-ai-finance-front-end-software-developer-senior-at-ey-4395147854?position=39&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=7t3xk0nu8UVH7RdtVmFa8g%3D%3D
+              - generic [ref=e693]: FinTech - AI Finance - Front-end Software Developer - Senior
+            - generic [ref=e695]:
+              - heading [level=3] [ref=e696]: FinTech - AI Finance - Front-end Software Developer - Senior
+              - heading [level=4] [ref=e697]:
+                - link [ref=e698] [cursor=pointer]:
+                  - /url: https://uk.linkedin.com/company/ernstandyoung?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: EY
+              - generic [ref=e699]:
+                - generic [ref=e700]: Detroit, MI
+                - generic [ref=e703]: Be an early applicant
+                - time [ref=e704]: 1 day ago
+        - listitem [ref=e705]:
+          - generic [ref=e706]:
+            - link [ref=e707] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/lead-ai-developer-python-at-stellantis-4380585735?position=40&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=bCs1SgZicQQ%2BqTGnbImuIg%3D%3D
+              - generic [ref=e708]: Lead AI Developer (Python)
+            - generic [ref=e710]:
+              - heading [level=3] [ref=e711]: Lead AI Developer (Python)
+              - heading [level=4] [ref=e712]:
+                - link [ref=e713] [cursor=pointer]:
+                  - /url: https://nl.linkedin.com/company/stellantis?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Stellantis
+              - generic [ref=e714]:
+                - generic [ref=e715]: Auburn Hills, MI
+                - generic [ref=e718]: Actively Hiring
+                - time [ref=e719]: 1 month ago
+        - listitem [ref=e720]:
+          - generic [ref=e721]:
+            - link [ref=e722] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/data-scientist-sales-planning-and-forecasting-at-lucid-motors-4401100802?position=41&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=Q7ILS3g8NobjUCYr64TfDA%3D%3D
+              - generic [ref=e723]: Data Scientist, Sales Planning and Forecasting
+            - generic [ref=e725]:
+              - heading [level=3] [ref=e726]: Data Scientist, Sales Planning and Forecasting
+              - heading [level=4] [ref=e727]:
+                - link [ref=e728] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/lucidmotors?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Lucid Motors
+              - generic [ref=e729]:
+                - generic [ref=e730]: Southfield, MI
+                - generic [ref=e733]: Actively Hiring
+                - time [ref=e734]: 1 week ago
+        - listitem [ref=e735]:
+          - generic [ref=e736]:
+            - link [ref=e737] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/python-full-stack-developer-and-ai-experience-only-w2-position-%E2%80%93-no-c2c-accepted-at-systems-technology-group-inc-stg-4405008026?position=42&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=15IlEG1B%2BTOUyjaH8Xiycw%3D%3D
+              - generic [ref=e738]: Python Full Stack Developer and AI Experience (only W2 Position – No C2C Accepted)
+            - generic [ref=e740]:
+              - heading [level=3] [ref=e741]: Python Full Stack Developer and AI Experience (only W2 Position – No C2C Accepted)
+              - heading [level=4] [ref=e742]:
+                - link [ref=e743] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/systems-technology-group?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Systems Technology Group, Inc. (STG)
+              - generic [ref=e744]:
+                - generic [ref=e745]: Dearborn, MI
+                - generic [ref=e748]: Actively Hiring +5 benefits
+                - time [ref=e749]: 2 days ago
+        - listitem [ref=e750]:
+          - generic [ref=e751]:
+            - link [ref=e752] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/staff-machine-learning-engineer-india-based-relocation-provided-at-agoda-4302593640?position=43&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=uQJwpAeqvWwoZqCrhb%2B4%2BA%3D%3D
+              - generic [ref=e753]: Staff Machine Learning Engineer (India based, relocation provided)
+            - generic [ref=e755]:
+              - heading [level=3] [ref=e756]: Staff Machine Learning Engineer (India based, relocation provided)
+              - heading [level=4] [ref=e757]:
+                - link [ref=e758] [cursor=pointer]:
+                  - /url: https://sg.linkedin.com/company/agoda?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Agoda
+              - generic [ref=e759]:
+                - generic [ref=e760]: Detroit, MI
+                - generic [ref=e763]: Be an early applicant
+                - time [ref=e764]: 2 weeks ago
+        - listitem [ref=e765]:
+          - generic [ref=e766]:
+            - link [ref=e767] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/ai-engineer-consultant-at-deloitte-4406859094?position=44&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=o7WCJE43cYeAK9JFVpNjUw%3D%3D
+              - generic [ref=e768]: AI Engineer Consultant
+            - generic [ref=e770]:
+              - heading [level=3] [ref=e771]: AI Engineer Consultant
+              - heading [level=4] [ref=e772]:
+                - link [ref=e773] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/deloitte?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Deloitte
+              - generic [ref=e774]:
+                - generic [ref=e775]: Detroit, MI
+                - generic [ref=e778]: Be an early applicant
+                - time [ref=e779]: 1 day ago
+        - listitem [ref=e780]:
+          - generic [ref=e781]:
+            - link [ref=e782] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/software-engineer-at-stellantis-4402237279?position=45&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=SA%2FixhtKRjfXMoyK0gbyYQ%3D%3D
+              - generic [ref=e783]: Software Engineer
+            - generic [ref=e785]:
+              - heading [level=3] [ref=e786]: Software Engineer
+              - heading [level=4] [ref=e787]:
+                - link [ref=e788] [cursor=pointer]:
+                  - /url: https://nl.linkedin.com/company/stellantis?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Stellantis
+              - generic [ref=e789]:
+                - generic [ref=e790]: Auburn Hills, MI
+                - generic [ref=e793]: Actively Hiring
+                - time [ref=e794]: 1 week ago
+        - listitem [ref=e795]:
+          - generic [ref=e796]:
+            - link [ref=e797] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/robotics-perception-ai-engineer-at-tata-consultancy-services-4404743902?position=46&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=QO0UMnJoelCHroRnM9%2FRFw%3D%3D
+              - generic [ref=e798]: Robotics Perception AI Engineer
+            - generic [ref=e800]:
+              - heading [level=3] [ref=e801]: Robotics Perception AI Engineer
+              - heading [level=4] [ref=e802]:
+                - link [ref=e803] [cursor=pointer]:
+                  - /url: https://in.linkedin.com/company/tata-consultancy-services?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Tata Consultancy Services
+              - generic [ref=e804]:
+                - generic [ref=e805]: Warren, MI
+                - generic [ref=e808]: Actively Hiring
+                - time [ref=e809]: 3 days ago
+        - listitem [ref=e810]:
+          - generic [ref=e811]:
+            - link [ref=e812] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/staff-machine-learning-engineer-mapping-at-general-motors-4382162726?position=47&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=4uCWx8uVEIYRhu1yLc8MAg%3D%3D
+              - generic [ref=e813]: Staff Machine Learning Engineer - Mapping
+            - generic [ref=e815]:
+              - heading [level=3] [ref=e816]: Staff Machine Learning Engineer - Mapping
+              - heading [level=4] [ref=e817]:
+                - link [ref=e818] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/general-motors?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: General Motors
+              - generic [ref=e819]:
+                - generic [ref=e820]: Warren, MI
+                - generic [ref=e823]: Be an early applicant
+                - time [ref=e824]: 1 week ago
+        - listitem [ref=e825]:
+          - generic [ref=e826]:
+            - link [ref=e827] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/ai-machine-learning-engineering-consultant-life-sciences-sector-senior-consulting-at-ey-4400161920?position=48&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=hghsLTeaGbtNNmMOm%2B6sbQ%3D%3D
+              - generic [ref=e828]: AI & Machine Learning Engineering Consultant - Life Sciences Sector - Senior - Consulting
+            - generic [ref=e830]:
+              - heading [level=3] [ref=e831]: AI & Machine Learning Engineering Consultant - Life Sciences Sector - Senior - Consulting
+              - heading [level=4] [ref=e832]:
+                - link [ref=e833] [cursor=pointer]:
+                  - /url: https://uk.linkedin.com/company/ernstandyoung?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: EY
+              - generic [ref=e834]:
+                - generic [ref=e835]: Detroit, MI
+                - generic [ref=e838]: Be an early applicant
+                - time [ref=e839]: 1 week ago
+        - listitem [ref=e840]:
+          - generic [ref=e841]:
+            - link [ref=e842] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/senior-machine-learning-engineer-at-aaa-life-insurance-company-4387731823?position=49&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=0tfom62xLZhAsSYtACIw6w%3D%3D
+              - generic [ref=e843]: Senior Machine Learning Engineer
+            - generic [ref=e845]:
+              - heading [level=3] [ref=e846]: Senior Machine Learning Engineer
+              - heading [level=4] [ref=e847]:
+                - link [ref=e848] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/aaa-life-insurance-company?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: AAA Life Insurance Company
+              - generic [ref=e849]:
+                - generic [ref=e850]: Livonia, MI
+                - generic [ref=e853]: Actively Hiring
+                - time [ref=e854]: 2 weeks ago
+        - listitem [ref=e855]:
+          - generic [ref=e856]:
+            - link [ref=e857] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/software-engineer-at-faurecia-4375856159?position=50&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=8XDtJWVyqCTA942YyLvlOA%3D%3D
+              - generic [ref=e858]: Software Engineer
+            - generic [ref=e860]:
+              - heading [level=3] [ref=e861]: Software Engineer
+              - heading [level=4] [ref=e862]:
+                - link [ref=e863] [cursor=pointer]:
+                  - /url: https://fr.linkedin.com/company/faurecia?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Faurecia
+              - generic [ref=e864]:
+                - generic [ref=e865]: Auburn Hills, MI
+                - generic [ref=e868]: Actively Hiring
+                - time [ref=e869]: 2 months ago
+        - listitem [ref=e870]:
+          - generic [ref=e871]:
+            - link [ref=e872] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/senior-software-engineer-ai-and-dl-kernel-libraries-at-nvidia-ai-4403786433?position=51&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=bkE0eMPWlqoZ1Femkfk4wA%3D%3D
+              - generic [ref=e873]: Senior Software Engineer, AI and DL Kernel Libraries
+            - generic [ref=e875]:
+              - heading [level=3] [ref=e876]: Senior Software Engineer, AI and DL Kernel Libraries
+              - heading [level=4] [ref=e877]:
+                - link [ref=e878] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/showcase/nvidia-ai/?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: NVIDIA AI
+              - generic [ref=e879]:
+                - generic [ref=e880]: Wayne County, MI
+                - generic [ref=e883]: Be an early applicant
+                - time [ref=e884]: 2 days ago
+        - listitem [ref=e885]:
+          - generic [ref=e886]:
+            - link [ref=e887] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/manager-ai-architect-engineer-at-adient-4401742914?position=52&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=K%2FRzlNjwO4EoLEIyKIz4bA%3D%3D
+              - generic [ref=e888]: Manager AI Architect / Engineer
+            - generic [ref=e890]:
+              - heading [level=3] [ref=e891]: Manager AI Architect / Engineer
+              - heading [level=4] [ref=e892]:
+                - link [ref=e893] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/adient?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Adient
+              - generic [ref=e894]:
+                - generic [ref=e895]: Plymouth, MI
+                - generic [ref=e898]: Actively Hiring +4 benefits
+                - time [ref=e899]: 1 week ago
+        - listitem [ref=e900]:
+          - generic [ref=e901]:
+            - link [ref=e902] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/ai-automation-solution-architect-full-time-at-henry-ford-health-4400635872?position=53&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=Hdr%2Bdc5aoCMre1A00SdD8w%3D%3D
+              - generic [ref=e903]: AI & Automation Solution Architect | Full Time
+            - generic [ref=e905]:
+              - heading [level=3] [ref=e906]: AI & Automation Solution Architect | Full Time
+              - heading [level=4] [ref=e907]:
+                - link [ref=e908] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/henry-ford-health?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Henry Ford Health
+              - generic [ref=e909]:
+                - generic [ref=e910]: Detroit, MI
+                - generic [ref=e913]: Actively Hiring
+                - time [ref=e914]: 2 weeks ago
+        - listitem [ref=e915]:
+          - generic [ref=e916]:
+            - link [ref=e917] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/ai-engineer-senior-associate-at-pwc-4394213459?position=54&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=tkRRA4fD6u3hrYo%2BLcJouA%3D%3D
+              - generic [ref=e918]: AI Engineer - Senior Associate
+            - generic [ref=e920]:
+              - heading [level=3] [ref=e921]: AI Engineer - Senior Associate
+              - heading [level=4] [ref=e922]:
+                - link [ref=e923] [cursor=pointer]:
+                  - /url: https://uk.linkedin.com/company/pwc?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: PwC
+              - generic [ref=e924]:
+                - generic [ref=e925]: Detroit, MI
+                - generic [ref=e928]: Be an early applicant
+                - time [ref=e929]: 1 day ago
+        - listitem [ref=e930]:
+          - generic [ref=e931]:
+            - link [ref=e932] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/genai-solution-engineer-databricks-ai-snowflake-ai-at-deloitte-4402527498?position=55&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=mFV4cBRy8uKOj5m3uxssTg%3D%3D
+              - generic [ref=e933]: GenAI Solution Engineer (Databricks AI/Snowflake AI)
+            - generic [ref=e935]:
+              - heading [level=3] [ref=e936]: GenAI Solution Engineer (Databricks AI/Snowflake AI)
+              - heading [level=4] [ref=e937]:
+                - link [ref=e938] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/deloitte?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Deloitte
+              - generic [ref=e939]:
+                - generic [ref=e940]: Detroit, MI
+                - generic [ref=e943]: Be an early applicant
+                - time [ref=e944]: 1 week ago
+        - listitem [ref=e945]:
+          - generic [ref=e946]:
+            - link [ref=e947] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/senior-robotics-ai-perception-engineer-at-nlb-services-4405007251?position=56&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=UOUOJETcplUo8Y1fmkDdOA%3D%3D
+              - generic [ref=e948]: Senior Robotics AI-Perception Engineer
+            - generic [ref=e950]:
+              - heading [level=3] [ref=e951]: Senior Robotics AI-Perception Engineer
+              - heading [level=4] [ref=e952]:
+                - link [ref=e953] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/nlb-services?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: NLB Services
+              - generic [ref=e954]:
+                - generic [ref=e955]: Warren, MI
+                - generic [ref=e958]: Actively Hiring
+                - time [ref=e959]: 3 days ago
+        - listitem [ref=e960]:
+          - generic [ref=e961]:
+            - link [ref=e962] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/ai-full-stack-developer-python-react-senior-at-htc-global-services-4404463697?position=57&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=yXk3l3%2B%2BHqu9B3%2FAJkGsWg%3D%3D
+              - generic [ref=e963]: AI Full Stack Developer (Python, React) - Senior
+            - generic [ref=e965]:
+              - heading [level=3] [ref=e966]: AI Full Stack Developer (Python, React) - Senior
+              - heading [level=4] [ref=e967]:
+                - link [ref=e968] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/htc-global-services?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: HTC Global Services
+              - generic [ref=e969]:
+                - generic [ref=e970]: Dearborn, MI
+                - generic [ref=e973]: Actively Hiring
+                - time [ref=e974]: 4 days ago
+        - listitem [ref=e975]:
+          - generic [ref=e976]:
+            - link [ref=e977] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/ai-machine-learning-engineering-consultant-senior-consulting-location-open-at-ey-4385401085?position=58&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=Fj8tEYcIopyvpGTp91f8sw%3D%3D
+              - generic [ref=e978]: AI & Machine Learning Engineering Consultant - Senior - Consulting - Location OPEN
+            - generic [ref=e980]:
+              - heading [level=3] [ref=e981]: AI & Machine Learning Engineering Consultant - Senior - Consulting - Location OPEN
+              - heading [level=4] [ref=e982]:
+                - link [ref=e983] [cursor=pointer]:
+                  - /url: https://uk.linkedin.com/company/ernstandyoung?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: EY
+              - generic [ref=e984]:
+                - generic [ref=e985]: Detroit, MI
+                - generic [ref=e988]: Be an early applicant
+                - time [ref=e989]: 2 weeks ago
+        - listitem [ref=e990]:
+          - generic [ref=e991]:
+            - link [ref=e992] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/view/senior-data-engineer-robotics-at-motion-recruitment-4405435233?position=59&pageNum=0&refId=CGo4ISR6x51bjqAvk2ogtA%3D%3D&trackingId=DgMKniNZbt8TqC0oaHY2%2FA%3D%3D
+              - generic [ref=e993]: Senior Data Engineer / Robotics
+            - generic [ref=e995]:
+              - heading [level=3] [ref=e996]: Senior Data Engineer / Robotics
+              - heading [level=4] [ref=e997]:
+                - link [ref=e998] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/motion-recruitment-partners?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Motion Recruitment
+              - generic [ref=e999]:
+                - generic [ref=e1000]: Warren, MI
+                - generic [ref=e1003]: Actively Hiring
+                - time [ref=e1004]: 4 days ago
+    - contentinfo [ref=e1005]:
+      - list [ref=e1006]:
+        - listitem [ref=e1007]:
+          - generic [ref=e1008]: LinkedIn
+          - generic [ref=e1010]: © 2026
+        - listitem [ref=e1011]:
+          - link [ref=e1012] [cursor=pointer]:
+            - /url: https://about.linkedin.com?trk=public_jobs_footer-about
+            - text: About
+        - listitem [ref=e1013]:
+          - link [ref=e1014] [cursor=pointer]:
+            - /url: https://www.linkedin.com/accessibility?trk=public_jobs_footer-accessibility
+            - text: Accessibility
+        - listitem [ref=e1015]:
+          - link [ref=e1016] [cursor=pointer]:
+            - /url: https://www.linkedin.com/legal/user-agreement?trk=public_jobs_footer-user-agreement
+            - text: User Agreement
+        - listitem [ref=e1017]:
+          - link [ref=e1018] [cursor=pointer]:
+            - /url: https://www.linkedin.com/legal/privacy-policy?trk=public_jobs_footer-privacy-policy
+            - text: Privacy Policy
+        - listitem [ref=e1019]:
+          - link [ref=e1020] [cursor=pointer]:
+            - /url: https://www.linkedin.com/legal/california-privacy-disclosure?trk=public_jobs_footer-california-privacy-rights-act
+            - text: Your California Privacy Choices
+        - listitem [ref=e1021]:
+          - link [ref=e1022] [cursor=pointer]:
+            - /url: https://www.linkedin.com/legal/cookie-policy?trk=public_jobs_footer-cookie-policy
+            - text: Cookie Policy
+        - listitem [ref=e1023]:
+          - link [ref=e1024] [cursor=pointer]:
+            - /url: https://www.linkedin.com/legal/copyright-policy?trk=public_jobs_footer-copyright-policy
+            - text: Copyright Policy
+        - listitem [ref=e1025]:
+          - link [ref=e1026] [cursor=pointer]:
+            - /url: https://brand.linkedin.com/policies?trk=public_jobs_footer-brand-policy
+            - text: Brand Policy
+        - listitem [ref=e1027]:
+          - link [ref=e1028] [cursor=pointer]:
+            - /url: https://www.linkedin.com/psettings/guest-controls?trk=public_jobs_footer-guest-controls
+            - text: Guest Controls
+        - listitem [ref=e1029]:
+          - link [ref=e1030] [cursor=pointer]:
+            - /url: https://www.linkedin.com/legal/professional-community-policies?trk=public_jobs_footer-community-guide
+            - text: Community Guidelines
+        - listitem [ref=e1031]:
+          - button [ref=e1033]: Language
+  - dialog "Sign in to view more jobs" [active] [ref=e1036]:
+    - button "Dismiss" [ref=e1037] [cursor=pointer]:
+      - img [ref=e1039]
+    - generic [ref=e1042]:
+      - generic [ref=e1043]:
+        - img [ref=e1044]
+        - heading "Sign in to view more jobs" [level=2] [ref=e1045]
+      - generic [ref=e1046]:
+        - generic:
+          - generic:
+            - button "Continue with google"
+        - button "Sign in with Email" [ref=e1047] [cursor=pointer]:
+          - img [ref=e1049]
+          - generic [ref=e1051]: Sign in with Email
+        - paragraph [ref=e1053]: or
+        - generic:
+          - generic:
+            - button "Continue with google"
+        - paragraph [ref=e1054]:
+          - text: New to LinkedIn?
+          - link "Join now" [ref=e1055] [cursor=pointer]:
+            - /url: https://www.linkedin.com/signup/cold-join?source=jobs_registration&trk=public_jobs_contextual-sign-in-modal_join-link
+        - paragraph [ref=e1056]:
+          - text: By clicking Continue to join or sign in, you agree to LinkedIn’s
+          - link "User Agreement" [ref=e1057] [cursor=pointer]:
+            - /url: /legal/user-agreement?trk=linkedin-tc_auth-button_user-agreement
+          - text: ","
+          - link "Privacy Policy" [ref=e1058] [cursor=pointer]:
+            - /url: /legal/privacy-policy?trk=linkedin-tc_auth-button_privacy-policy
+          - text: ", and"
+          - link "Cookie Policy" [ref=e1059] [cursor=pointer]:
+            - /url: /legal/cookie-policy?trk=linkedin-tc_auth-button_cookie-policy
+          - text: .

@@ -1,0 +1,155 @@
+- generic [active] [ref=e1]:
+  - generic:
+    - generic:
+      - link "Skip to main content" [ref=e2] [cursor=pointer]
+      - link "Accessibility help" [ref=e3] [cursor=pointer]:
+        - /url: https://support.google.com/websearch/answer/181196?hl=en
+      - link "Accessibility feedback" [ref=e4] [cursor=pointer]
+  - generic [ref=e9]:
+    - search [ref=e10]:
+      - generic [ref=e12]:
+        - link "Go to Google Home" [ref=e14] [cursor=pointer]:
+          - /url: https://www.google.com/webhp?hl=en&sa=X&ved=0ahUKEwiV7bO_xYyUAxVXkokEHbphFbkQPAgJ
+          - img [ref=e15]
+        - generic [ref=e22]:
+          - generic [ref=e23]:
+            - combobox "Search" [ref=e26]: site:boards.greenhouse.io Detroit "data engineer" site:boards.greenhouse.io Detroit "data engineer"
+            - generic [ref=e27]:
+              - button "Clear" [ref=e29] [cursor=pointer]:
+                - img [ref=e31]
+              - generic [ref=e34]:
+                - button "Search by voice" [ref=e35] [cursor=pointer]:
+                  - img [ref=e36]
+                - button "Search by image" [ref=e38] [cursor=pointer]:
+                  - img [ref=e39]
+          - button "Search" [ref=e41] [cursor=pointer]:
+            - img [ref=e44]
+    - generic [ref=e46]:
+      - button "Settings" [ref=e48] [cursor=pointer]:
+        - img [ref=e51]
+      - generic [ref=e54]:
+        - button "Google apps" [ref=e56] [cursor=pointer]:
+          - img [ref=e57]
+        - link "Sign in" [ref=e61] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/search%3Fq%3Dsite%253Aboards.greenhouse.io%2BDetroit%2B%2522data%2Bengineer%2522&ec=futura_srp_og_si_72236_p
+  - generic [ref=e63]:
+    - navigation [ref=e69]:
+      - generic [ref=e75]:
+        - list [ref=e76]:
+          - listitem [ref=e77]:
+            - link "AI Mode" [ref=e80] [cursor=pointer]:
+              - /url: /search?q=site:boards.greenhouse.io+Detroit+%22data+engineer%22&sca_esv=f626b95a298d7988&udm=50&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpaEWjvZ2Py1XXV8d8KvlI3ppPEReeCOS7s1VbbZz2TLutTM8bcskdZ5Z5EWAFJPjTghF9mS0qmGrv36U8kfuC6op4K1f-9omm4nqI6dtF1NWNqrLgE2q7WKnT8tmiJ1_2q07yaH-5rr-zaU0ZbgyLc7KYK29-3ZznnsryPf4JXOsgrXDY3JfkHzHn0Jfi1wYSRRx2NA&aep=1&ntc=1&sa=X&ved=2ahUKEwiV7bO_xYyUAxVXkokEHbphFbkQ2J8OegQIDhAI
+              - generic [ref=e83]: AI Mode
+          - listitem [ref=e84]:
+            - link "All" [disabled] [ref=e85]:
+              - generic [ref=e87]: All
+          - listitem [ref=e88]:
+            - link "Images" [ref=e89] [cursor=pointer]:
+              - /url: /search?sca_esv=f626b95a298d7988&udm=2&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpaEWjvZ2Py1XXV8d8KvlI3ppPEReeCOS7s1VbbZz2TLutTM8bcskdZ5Z5EWAFJPjTghF9mS0qmGrv36U8kfuC6op4K1f-9omm4nqI6dtF1NWNqrLgE2q7WKnT8tmiJ1_2q07yaH-5rr-zaU0ZbgyLc7KYK29-3ZznnsryPf4JXOsgrXDY3JfkHzHn0Jfi1wYSRRx2NA&q=site:boards.greenhouse.io+Detroit+%22data+engineer%22&sa=X&ved=2ahUKEwiV7bO_xYyUAxVXkokEHbphFbkQtKgLegQIEhAB
+              - generic [ref=e91]: Images
+          - listitem [ref=e92]:
+            - link "News" [ref=e93] [cursor=pointer]:
+              - /url: /search?sca_esv=f626b95a298d7988&q=site:boards.greenhouse.io+Detroit+%22data+engineer%22&tbm=nws&source=lnms&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpaEWjvZ2Py1XXV8d8KvlI3ppPEReeCOS7s1VbbZz2TLutTM8bcskdZ5Z5EWAFJPjTghF9mS0qmGrv36U8kfuC6op4K1f-9omm4nqI6dtF1NWNqrLgE2q7WKnT8tmiJ1_2q07yaH-5rr-zaU0ZbgyLc7KYK29-3ZznnsryPf4JXOsgrXDY3JfkHzHn0Jfi1wYSRRx2NA&sa=X&ved=2ahUKEwiV7bO_xYyUAxVXkokEHbphFbkQ0pQJegQIFBAB
+              - generic [ref=e95]: News
+          - listitem [ref=e96]:
+            - link "Videos" [ref=e97] [cursor=pointer]:
+              - /url: /search?sca_esv=f626b95a298d7988&udm=7&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpaEWjvZ2Py1XXV8d8KvlI3ppPEReeCOS7s1VbbZz2TLutTM8bcskdZ5Z5EWAFJPjTghF9mS0qmGrv36U8kfuC6op4K1f-9omm4nqI6dtF1NWNqrLgE2q7WKnT8tmiJ1_2q07yaH-5rr-zaU0ZbgyLc7KYK29-3ZznnsryPf4JXOsgrXDY3JfkHzHn0Jfi1wYSRRx2NA&q=site:boards.greenhouse.io+Detroit+%22data+engineer%22&sa=X&ved=2ahUKEwiV7bO_xYyUAxVXkokEHbphFbkQtKgLegQIExAB
+              - generic [ref=e99]: Videos
+          - listitem [ref=e100]:
+            - link "Forums" [ref=e101] [cursor=pointer]:
+              - /url: /search?sca_esv=f626b95a298d7988&udm=18&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpaEWjvZ2Py1XXV8d8KvlI3ppPEReeCOS7s1VbbZz2TLutTM8bcskdZ5Z5EWAFJPjTghF9mS0qmGrv36U8kfuC6op4K1f-9omm4nqI6dtF1NWNqrLgE2q7WKnT8tmiJ1_2q07yaH-5rr-zaU0ZbgyLc7KYK29-3ZznnsryPf4JXOsgrXDY3JfkHzHn0Jfi1wYSRRx2NA&q=site:boards.greenhouse.io+Detroit+%22data+engineer%22&sa=X&ved=2ahUKEwiV7bO_xYyUAxVXkokEHbphFbkQs6gLegQIEBAB
+              - generic [ref=e103]: Forums
+          - listitem [ref=e104]:
+            - link "Shopping" [ref=e105] [cursor=pointer]:
+              - /url: /search?sca_esv=f626b95a298d7988&udm=28&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpaEWjvZ2Py1XXV8d8KvlI3ppPEReeCOS7s1VbbZz2TLutTM8bcskdZ5Z5EWAFJPjTghF9mS0qmGrv36U8kfuC6op4K1f-9omm4nqI6dtF1NWNqrLgE2q7WKnT8tmiJ1_2q07yaH-5rr-zaU0ZbgyLc7KYK29-3ZznnsryPf4JXOsgrXDY3JfkHzHn0Jfi1wYSRRx2NA&q=site:boards.greenhouse.io+Detroit+%22data+engineer%22&ved=1t:220175&ictx=111
+              - generic [ref=e107]: Shopping
+          - listitem [ref=e108]:
+            - button "More filters" [ref=e109] [cursor=pointer]:
+              - generic "More filters" [ref=e110]:
+                - generic [ref=e111]:
+                  - generic [ref=e112]: More
+                  - img [ref=e114]
+        - button "Tools" [ref=e117] [cursor=pointer]:
+          - generic [ref=e119]:
+            - generic [ref=e120]: Tools
+            - img [ref=e122]
+    - heading "Search Results" [level=1] [ref=e124]
+    - main [ref=e130]:
+      - generic [ref=e134]:
+        - generic [ref=e137]:
+          - heading "Web results" [level=2] [ref=e138]
+          - generic [ref=e139]:
+            - generic [ref=e142]:
+              - link "Job Application for Senior Data Engineer at StockX Greenhouse https://boards.greenhouse.io › stockx › jobs" [ref=e144] [cursor=pointer]:
+                - /url: https://boards.greenhouse.io/stockx/jobs/8485240002
+                - heading "Job Application for Senior Data Engineer at StockX" [level=3] [ref=e145]
+                - generic [ref=e150]:
+                  - generic [ref=e152]: Greenhouse
+                  - generic [ref=e154]: https://boards.greenhouse.io › stockx › jobs
+              - button "About this result" [ref=e155] [cursor=pointer]:
+                - img [ref=e158]
+            - generic [ref=e162]:
+              - text: Senior
+              - emphasis [ref=e163]: Data Engineer
+              - text: · 3 to 5 years' experience in data warehouse / data lake house technical architecture · 3+ years of experience in using programming languages ...
+        - generic [ref=e167]:
+          - generic [ref=e170]:
+            - link "Jobs at Verve For Advertisers Greenhouse https://boards.greenhouse.io › jungroup" [ref=e172] [cursor=pointer]:
+              - /url: https://boards.greenhouse.io/jungroup?t=7b4d0dfd2us
+              - heading "Jobs at Verve For Advertisers" [level=3] [ref=e173]
+              - generic [ref=e178]:
+                - generic [ref=e180]: Greenhouse
+                - generic [ref=e182]: https://boards.greenhouse.io › jungroup
+            - button "About this result" [ref=e183] [cursor=pointer]:
+              - img [ref=e186]
+          - generic [ref=e190]:
+            - text: Associate Director, Media Sales (
+            - emphasis [ref=e191]: Detroit
+            - text: ", MI)."
+            - emphasis [ref=e192]: Detroit
+            - text: ", Michigan ... Technology & IT. Job."
+            - emphasis [ref=e193]: Data Engineer
+            - text: . New York, NY ·
+            - emphasis [ref=e194]: Data Engineer
+            - text: (Remote / Contract).
+        - generic [ref=e198]:
+          - generic [ref=e201]:
+            - link "Current Openings at Charlie Health greenhouse.io https://boards.greenhouse.io › Careers" [ref=e203] [cursor=pointer]:
+              - /url: https://boards.greenhouse.io/charliehealth/jobs/4026887004
+              - heading "Current Openings at Charlie Health" [level=3] [ref=e204]
+              - generic [ref=e209]:
+                - generic [ref=e211]: greenhouse.io
+                - generic [ref=e213]: https://boards.greenhouse.io › Careers
+            - button "About this result" [ref=e214] [cursor=pointer]:
+              - img [ref=e217]
+          - generic [ref=e220]:
+            - generic [ref=e221]:
+              - text: Engineering Manager, Data · Senior Software Engineer, Full Stack (Therapist Success) · Lead Software Engineer, Full Stack (Therapist Success) · Lead
+              - emphasis [ref=e222]: Data Engineer
+              - text: ", ..."
+            - link "Read more" [ref=e223] [cursor=pointer]:
+              - /url: https://boards.greenhouse.io/charliehealth/jobs/4026887004#:~:text=Engineering%20Manager%2C%20Data&text=Senior%20Software%20Engineer%2C%20Full%20Stack,(Therapist%20Success)&text=Lead%20Software%20Engineer%2C%20Full%20Stack,(Therapist%20Success)&text=Lead%20Data%20Engineer%2C%20Revenue%20Engine
+      - generic:
+        - generic:
+          - navigation
+      - navigation
+    - contentinfo [ref=e224]:
+      - heading "Footer Links" [level=1] [ref=e225]
+      - generic [ref=e229]:
+        - generic [ref=e233]:
+          - button "Rochester, Michigan - From your IP address" [ref=e235] [cursor=pointer]:
+            - generic [ref=e236]: Rochester, Michigan
+            - generic [ref=e238]:
+              - text: "-"
+              - generic [ref=e239]: From your IP address
+          - text: "-"
+          - button "Update location" [ref=e241] [cursor=pointer]: Update location
+        - generic [ref=e244]:
+          - link "Help" [ref=e245] [cursor=pointer]:
+            - /url: https://support.google.com/websearch/?p=ws_results_help&hl=en&fg=1
+          - link "Send feedback" [ref=e246] [cursor=pointer]:
+            - /url: "#"
+          - link "Privacy" [ref=e247] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy?hl=en&fg=1
+          - link "Terms" [ref=e248] [cursor=pointer]:
+            - /url: https://policies.google.com/terms?hl=en&fg=1

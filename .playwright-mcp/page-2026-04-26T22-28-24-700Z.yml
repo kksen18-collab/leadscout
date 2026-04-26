@@ -1,0 +1,235 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#main_content"
+  - banner "header" [ref=e3]:
+    - region "Official government website" [ref=e4]:
+      - generic [ref=e7]:
+        - img "U.S. flag" [ref=e8]
+        - button "An official website of the United States government" [ref=e10] [cursor=pointer]
+    - navigation "primary navigation" [ref=e11]:
+      - generic [ref=e12]:
+        - link "USAJOBS Logo" [ref=e13] [cursor=pointer]:
+          - /url: https://www.usajobs.gov/
+          - img "USAJOBS Logo" [ref=e14]
+        - list [ref=e16]:
+          - listitem [ref=e17]:
+            - link "Sign in" [ref=e18] [cursor=pointer]:
+              - /url: /applicant/profile/dashboard/
+              - generic [ref=e20]: Sign in
+          - listitem [ref=e21]:
+            - link "Events" [ref=e22] [cursor=pointer]:
+              - /url: https://www.usajobs.gov/Event
+              - generic [ref=e24]: Events
+          - listitem [ref=e25]:
+            - link "Help Center (opens in a new window)" [ref=e26] [cursor=pointer]:
+              - /url: https://help.usajobs.gov/how-to
+              - generic [ref=e28]: Help Center
+          - listitem [ref=e29]:
+            - link "Search" [ref=e30] [cursor=pointer]:
+              - /url: https://www.usajobs.gov/Search/Results
+              - generic [ref=e32]: Search
+  - group "Find your federal government job Search tips" [ref=e35]:
+    - generic [ref=e36]:
+      - generic [ref=e37]: Find your federal government job
+      - link "Search tips" [ref=e40] [cursor=pointer]:
+        - /url: https://help.usajobs.gov/how-to/search
+    - generic [ref=e41]:
+      - generic [ref=e43]:
+        - generic [ref=e44] [cursor=pointer]: Enter a job or keyword to start searching
+        - combobox "Enter a job or keyword to start searching" [ref=e46]: business analyst
+      - generic [ref=e48]:
+        - generic [ref=e49] [cursor=pointer]: Where do you want to work?
+        - combobox "Where do you want to work?" [ref=e51]
+      - button "Search" [ref=e52] [cursor=pointer]
+  - generic [ref=e53]:
+    - banner:
+      - heading "Search results" [level=1] [ref=e54]
+    - generic [ref=e55]:
+      - main [ref=e56]:
+        - generic [ref=e57]:
+          - generic [ref=e58]:
+            - paragraph
+            - button "Sort by" [ref=e60] [cursor=pointer]: Sort by
+          - button "Turn on or edit a job alert for this search" [ref=e64] [cursor=pointer]:
+            - generic [ref=e66]: Turn on job alert
+        - generic [ref=e69]:
+          - heading "No jobs found for business analyst" [level=2] [ref=e70]
+          - heading "Other search suggestions:" [level=3] [ref=e71]
+          - list [ref=e72]:
+            - listitem [ref=e73]: Check your spelling.
+            - listitem [ref=e74]:
+              - text: Use more generic
+              - link "keywords Opens in a new window" [ref=e75] [cursor=pointer]:
+                - /url: https://help.usajobs.gov/how-to/search
+                - text: keywords
+                - generic [ref=e76]: Opens in a new window
+              - text: or fewer keywords.
+            - listitem [ref=e77]:
+              - text: Use the filters to broaden or narrow your search. Expand the Show options with 0 jobs to see more options.
+              - link "Opens in a new window Learn more about filters" [ref=e78] [cursor=pointer]:
+                - /url: https://help.usajobs.gov/how-to/search/filters
+                - generic [ref=e79]: Opens in a new window
+                - text: Learn more about filters
+              - text: .
+            - listitem [ref=e80]:
+              - text: Review the
+              - link "Opens in a new window federal occupation titles" [ref=e81] [cursor=pointer]:
+                - /url: https://help.usajobs.gov/how-to/search/filters/series
+                - generic [ref=e82]: Opens in a new window
+                - text: federal occupation titles
+              - text: . We may use a different job title or description than what you are searching for.
+        - generic [ref=e83]:
+          - heading "Discover federal jobs with the Career Explorer" [level=2] [ref=e84]
+          - paragraph [ref=e85]: Tell us what you're interested in and we'll match you with federal jobs.
+          - link "Take quiz" [ref=e87] [cursor=pointer]:
+            - /url: /careerexplorer/
+            - generic [ref=e88]: Take quiz
+      - complementary [ref=e90]:
+        - generic [ref=e92]:
+          - button "Sign in to use your profile." [ref=e97] [cursor=pointer]:
+            - strong [ref=e98]: Sign in
+            - text: to use your profile.
+          - generic [ref=e100]:
+            - heading "Filters" [level=2] [ref=e101]: Filters
+            - button "Expand all" [ref=e104] [cursor=pointer]
+            - generic [ref=e106]:
+              - article [ref=e107]:
+                - heading "Remote jobs" [level=3] [ref=e110]:
+                  - button "Remote jobs" [expanded] [ref=e111] [cursor=pointer]:
+                    - generic [ref=e112]: Remote jobs
+                - generic [ref=e113]:
+                  - link "Help" [ref=e116] [cursor=pointer]:
+                    - /url: https://help.usajobs.gov/how-to/search/filters/remote
+                  - generic [ref=e117]:
+                    - list [ref=e118]:
+                      - listitem [ref=e119]:
+                        - radio "Only show remote jobs (0)" [ref=e120] [cursor=pointer]
+                        - generic "Remove your location selection to search for only remote jobs." [ref=e121] [cursor=pointer]: Only show remote jobs (0)
+                      - listitem [ref=e122]:
+                        - radio "Exclude remote jobs (0)" [ref=e123] [cursor=pointer]
+                        - generic [ref=e124] [cursor=pointer]: Exclude remote jobs (0)
+                    - button "Show all jobs including remote" [ref=e125] [cursor=pointer]
+              - article [ref=e126]:
+                - heading "Appointment type" [level=3] [ref=e129]:
+                  - button "Appointment type" [ref=e130] [cursor=pointer]:
+                    - generic [ref=e131]: Appointment type
+              - article [ref=e132]:
+                - heading "Department and agency1" [level=3] [ref=e135]:
+                  - button "Department and agency1" [ref=e136] [cursor=pointer]:
+                    - generic [ref=e137]: Department and agency1
+              - article [ref=e138]:
+                - heading "Hiring path" [level=3] [ref=e141]:
+                  - button "Hiring path" [ref=e142] [cursor=pointer]:
+                    - generic [ref=e143]: Hiring path
+              - article [ref=e144]:
+                - heading "Location" [level=3] [ref=e147]:
+                  - button "Location" [ref=e148] [cursor=pointer]:
+                    - generic [ref=e149]: Location
+              - article [ref=e150]:
+                - heading "Pay" [level=3] [ref=e153]:
+                  - button "Pay" [ref=e154] [cursor=pointer]:
+                    - generic [ref=e155]: Pay
+              - article [ref=e156]:
+                - heading "Security clearance" [level=3] [ref=e159]:
+                  - button "Security clearance" [ref=e160] [cursor=pointer]:
+                    - generic [ref=e161]: Security clearance
+              - article [ref=e162]:
+                - heading "Series" [level=3] [ref=e165]:
+                  - button "Series" [ref=e166] [cursor=pointer]:
+                    - generic [ref=e167]: Series
+              - article [ref=e168]:
+                - heading "Travel percentage" [level=3] [ref=e171]:
+                  - button "Travel percentage" [ref=e172] [cursor=pointer]:
+                    - generic [ref=e173]: Travel percentage
+              - article [ref=e174]:
+                - heading "Work schedule" [level=3] [ref=e177]:
+                  - button "Work schedule" [ref=e178] [cursor=pointer]:
+                    - generic [ref=e179]: Work schedule
+        - generic [ref=e180]:
+          - heading "What you can do next" [level=2] [ref=e182]
+          - generic [ref=e183]:
+            - article [ref=e184]:
+              - heading "Add a resume to your profile" [level=3] [ref=e187]:
+                - button "Add a resume to your profile" [ref=e188] [cursor=pointer]:
+                  - generic [ref=e191]: Add a resume to your profile
+            - article [ref=e192]:
+              - heading "Get noticed by agency recruiters" [level=3] [ref=e195]:
+                - button "Get noticed by agency recruiters" [ref=e196] [cursor=pointer]:
+                  - generic [ref=e199]: Get noticed by agency recruiters
+            - article [ref=e200]:
+              - heading "Provide your military service information" [level=3] [ref=e203]:
+                - button "Provide your military service information" [ref=e204] [cursor=pointer]:
+                  - generic [ref=e207]: Provide your military service information
+  - contentinfo [ref=e208]:
+    - button "Return to top" [ref=e211] [cursor=pointer]
+    - generic [ref=e212]:
+      - generic [ref=e213]:
+        - generic [ref=e214]:
+          - img [ref=e215]
+          - paragraph [ref=e216]:
+            - text: USAJOBS is a
+            - link "Opens in a new window United States Office of Personnel Management" [ref=e217] [cursor=pointer]:
+              - /url: https://www.opm.gov
+              - generic [ref=e218]: Opens in a new window
+              - text: United States Office of Personnel Management
+            - text: website.
+        - generic [ref=e219]:
+          - link "(Opens in a new window) OPM on LinkedIn" [ref=e220] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/usajobs
+            - generic [ref=e221]: (Opens in a new window) OPM on LinkedIn
+            - img [ref=e222]
+          - link "(Opens in a new window) OPM YouTube channel" [ref=e224] [cursor=pointer]:
+            - /url: https://www.youtube.com/playlist?list=PLuzWeT0b0ErDyLedfJgutdV1_sf9q-2rZ
+            - generic [ref=e225]: (Opens in a new window) OPM YouTube channel
+            - img [ref=e226]
+      - generic [ref=e228]:
+        - list [ref=e229]:
+          - listitem [ref=e230]:
+            - link "Opens in a new window About USAJOBS" [ref=e231] [cursor=pointer]:
+              - /url: https://help.usajobs.gov/About
+              - generic [ref=e232]: Opens in a new window
+              - text: About USAJOBS
+          - listitem [ref=e233]:
+            - link "Opens in a new window Accessibility" [ref=e234] [cursor=pointer]:
+              - /url: https://help.usajobs.gov/faq/policy/accessibility-policy
+              - generic [ref=e235]: Opens in a new window
+              - text: Accessibility
+          - listitem [ref=e236]:
+            - link "Opens in a new window FOIA" [ref=e237] [cursor=pointer]:
+              - /url: https://www.opm.gov/information-management/freedom-of-information-act/
+              - generic [ref=e238]: Opens in a new window
+              - text: FOIA
+          - listitem [ref=e239]:
+            - link "Opens in a new window Inspector general" [ref=e240] [cursor=pointer]:
+              - /url: https://www.opm.gov/our-inspector-general/
+              - generic [ref=e241]: Opens in a new window
+              - text: Inspector general
+          - listitem [ref=e242]:
+            - link "Opens in a new window No Fear Act Data" [ref=e243] [cursor=pointer]:
+              - /url: https://www.opm.gov/information-management/no-fear-act/
+              - generic [ref=e244]: Opens in a new window
+              - text: No Fear Act Data
+          - listitem [ref=e245]:
+            - link "Opens in a new window Privacy policy" [ref=e246] [cursor=pointer]:
+              - /url: https://help.usajobs.gov/privacy
+              - generic [ref=e247]: Opens in a new window
+              - text: Privacy policy
+          - listitem [ref=e248]:
+            - link "Opens in a new window Reports and publications" [ref=e249] [cursor=pointer]:
+              - /url: https://www.opm.gov/about-us/reports-publications/
+              - generic [ref=e250]: Opens in a new window
+              - text: Reports and publications
+          - listitem [ref=e251]:
+            - link "Opens in a new window Terms and conditions" [ref=e252] [cursor=pointer]:
+              - /url: https://help.usajobs.gov/terms-and-conditions
+              - generic [ref=e253]: Opens in a new window
+              - text: Terms and conditions
+          - listitem [ref=e254]:
+            - link "Opens in a new window USA.gov" [ref=e255] [cursor=pointer]:
+              - /url: http://www.usa.gov/
+              - generic [ref=e256]: Opens in a new window
+              - text: USA.gov
+        - link "Opens in a new window Vote.gov" [ref=e258] [cursor=pointer]:
+          - /url: https://vote.gov/
+          - generic [ref=e259]: Opens in a new window
+          - text: Vote.gov

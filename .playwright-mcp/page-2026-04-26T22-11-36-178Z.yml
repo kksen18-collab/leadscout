@@ -1,0 +1,447 @@
+- generic [active] [ref=e1]:
+  - generic:
+    - generic:
+      - link "Skip to main content" [ref=e2] [cursor=pointer]
+      - link "Accessibility help" [ref=e3] [cursor=pointer]:
+        - /url: https://support.google.com/websearch/answer/181196?hl=en
+      - link "Accessibility feedback" [ref=e4] [cursor=pointer]
+  - generic [ref=e9]:
+    - search [ref=e10]:
+      - generic [ref=e12]:
+        - link "Go to Google Home" [ref=e14] [cursor=pointer]:
+          - /url: https://www.google.com/webhp?hl=en&sa=X&ved=0ahUKEwjvgea_xIyUAxW4AIYAHb-LBngQPAgJ
+          - img [ref=e15]
+        - generic [ref=e22]:
+          - generic [ref=e23]:
+            - combobox "Search" [ref=e26]: "\"Data Engineer\" AI Detroit jobs \"Data Engineer\" AI Detroit jobs"
+            - generic [ref=e27]:
+              - button "Clear" [ref=e29] [cursor=pointer]:
+                - img [ref=e31]
+              - generic [ref=e34]:
+                - button "Search by voice" [ref=e35] [cursor=pointer]:
+                  - img [ref=e36]
+                - button "Search by image" [ref=e38] [cursor=pointer]:
+                  - img [ref=e39]
+          - button "Search" [ref=e41] [cursor=pointer]:
+            - img [ref=e44]
+    - generic [ref=e46]:
+      - button "Settings" [ref=e48] [cursor=pointer]:
+        - img [ref=e51]
+      - generic [ref=e54]:
+        - button "Google apps" [ref=e56] [cursor=pointer]:
+          - img [ref=e57]
+        - link "Sign in" [ref=e61] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/search%3Fq%3D%2522Data%2BEngineer%2522%2BAI%2BDetroit%2Bjobs&ec=futura_srp_og_si_72236_p
+  - generic [ref=e63]:
+    - navigation [ref=e69]:
+      - generic [ref=e75]:
+        - list [ref=e76]:
+          - listitem [ref=e77]:
+            - link "AI Mode" [ref=e80] [cursor=pointer]:
+              - /url: /search?q=%22Data+Engineer%22+AI+Detroit+jobs&sca_esv=f626b95a298d7988&udm=50&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpyjlKjHcf0Gfll8GFgal4hcH_CSbh-ecHF6e0DRcn9hDo8EnTC7dSiGxV1OvrrtAoOKU3IrqbVFkZfH19j1Gai9vUJWTzIQ7_f7bqjWhjB6ZmRxcBdDauq46MpoS5GDaPfpZv-wxGU8NZq7MdOXliGn3tUzXANI5K_pcYZP_14KDYACDp0MLlZZXMv_3zO0yCIj-U-Q&aep=1&ntc=1&sa=X&ved=2ahUKEwjvgea_xIyUAxW4AIYAHb-LBngQ2J8OegQIDRAI
+              - generic [ref=e83]: AI Mode
+          - listitem [ref=e84]:
+            - link "All" [disabled] [ref=e85]:
+              - generic [ref=e87]: All
+          - listitem [ref=e88]:
+            - link "Jobs" [ref=e89] [cursor=pointer]:
+              - /url: /search?sca_esv=f626b95a298d7988&udm=8&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpyjlKjHcf0Gfll8GFgal4hcH_CSbh-ecHF6e0DRcn9hDo8EnTC7dSiGxV1OvrrtAoOKU3IrqbVFkZfH19j1Gai9vUJWTzIQ7_f7bqjWhjB6ZmRxcBdDauq46MpoS5GDaPfpZv-wxGU8NZq7MdOXliGn3tUzXANI5K_pcYZP_14KDYACDp0MLlZZXMv_3zO0yCIj-U-Q&q=%22Data+Engineer%22+AI+Detroit+jobs&sa=X&ved=2ahUKEwjvgea_xIyUAxW4AIYAHb-LBngQs6gLegQIExAB
+              - generic [ref=e91]: Jobs
+          - listitem [ref=e92]:
+            - link "News" [ref=e93] [cursor=pointer]:
+              - /url: /search?sca_esv=f626b95a298d7988&q=%22Data+Engineer%22+AI+Detroit+jobs&tbm=nws&source=lnms&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpyjlKjHcf0Gfll8GFgal4hcH_CSbh-ecHF6e0DRcn9hDo8EnTC7dSiGxV1OvrrtAoOKU3IrqbVFkZfH19j1Gai9vUJWTzIQ7_f7bqjWhjB6ZmRxcBdDauq46MpoS5GDaPfpZv-wxGU8NZq7MdOXliGn3tUzXANI5K_pcYZP_14KDYACDp0MLlZZXMv_3zO0yCIj-U-Q&sa=X&ved=2ahUKEwjvgea_xIyUAxW4AIYAHb-LBngQ0pQJegQIEhAB
+              - generic [ref=e95]: News
+          - listitem [ref=e96]:
+            - link "Images" [ref=e97] [cursor=pointer]:
+              - /url: /search?sca_esv=f626b95a298d7988&udm=2&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpyjlKjHcf0Gfll8GFgal4hcH_CSbh-ecHF6e0DRcn9hDo8EnTC7dSiGxV1OvrrtAoOKU3IrqbVFkZfH19j1Gai9vUJWTzIQ7_f7bqjWhjB6ZmRxcBdDauq46MpoS5GDaPfpZv-wxGU8NZq7MdOXliGn3tUzXANI5K_pcYZP_14KDYACDp0MLlZZXMv_3zO0yCIj-U-Q&q=%22Data+Engineer%22+AI+Detroit+jobs&sa=X&ved=2ahUKEwjvgea_xIyUAxW4AIYAHb-LBngQtKgLegQIEBAB
+              - generic [ref=e99]: Images
+          - listitem [ref=e100]:
+            - link "Forums" [ref=e101] [cursor=pointer]:
+              - /url: /search?sca_esv=f626b95a298d7988&udm=18&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpyjlKjHcf0Gfll8GFgal4hcH_CSbh-ecHF6e0DRcn9hDo8EnTC7dSiGxV1OvrrtAoOKU3IrqbVFkZfH19j1Gai9vUJWTzIQ7_f7bqjWhjB6ZmRxcBdDauq46MpoS5GDaPfpZv-wxGU8NZq7MdOXliGn3tUzXANI5K_pcYZP_14KDYACDp0MLlZZXMv_3zO0yCIj-U-Q&q=%22Data+Engineer%22+AI+Detroit+jobs&sa=X&ved=2ahUKEwjvgea_xIyUAxW4AIYAHb-LBngQs6gLegQIERAB
+              - generic [ref=e103]: Forums
+          - listitem [ref=e104]:
+            - link "Videos" [ref=e105] [cursor=pointer]:
+              - /url: /search?sca_esv=f626b95a298d7988&udm=7&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpyjlKjHcf0Gfll8GFgal4hcH_CSbh-ecHF6e0DRcn9hDo8EnTC7dSiGxV1OvrrtAoOKU3IrqbVFkZfH19j1Gai9vUJWTzIQ7_f7bqjWhjB6ZmRxcBdDauq46MpoS5GDaPfpZv-wxGU8NZq7MdOXliGn3tUzXANI5K_pcYZP_14KDYACDp0MLlZZXMv_3zO0yCIj-U-Q&q=%22Data+Engineer%22+AI+Detroit+jobs&sa=X&ved=2ahUKEwjvgea_xIyUAxW4AIYAHb-LBngQtKgLegQIDxAB
+              - generic [ref=e107]: Videos
+          - listitem [ref=e108]:
+            - button "More filters" [ref=e109] [cursor=pointer]:
+              - generic "More filters" [ref=e110]:
+                - generic [ref=e111]:
+                  - generic [ref=e112]: More
+                  - img [ref=e114]
+        - button "Tools" [ref=e117] [cursor=pointer]:
+          - generic [ref=e119]:
+            - generic [ref=e120]: Tools
+            - img [ref=e122]
+    - navigation [ref=e125]:
+      - navigation [ref=e128]:
+        - list [ref=e135]:
+          - listitem [ref=e136]:
+            - link "Add No degree" [ref=e137] [cursor=pointer]:
+              - /url: /search?sca_esv=f626b95a298d7988&q=%22Data+Engineer%22+AI+Detroit+jobs+no+degree&uds=ALYpb_ncDc7jTlmw6Mmq7NjuX5c-n0EzfQIGOgKMD5EW5YjzzC3EeihdZypJbxApN_jIuiNJRMTCRIfIZsQMgL-EaTQgwpvDr0jtiB10cr3kcNLiwTEmcdKZjYqKGqAiYInbsX7lHCy-L5jpkLiuK4ASqrGr5-zpKZKfR3bDi7LXXStPXLsvCLnrq9Giu22imZvwytdnjzXx&sa=X&ved=2ahUKEwjvgea_xIyUAxW4AIYAHb-LBngQxKsJKAB6BAgYEAE&ictx=0
+              - generic [ref=e139]: No degree
+          - listitem [ref=e140]:
+            - link "Add Remote" [ref=e141] [cursor=pointer]:
+              - /url: /search?sca_esv=f626b95a298d7988&q=%22Data+Engineer%22+AI+Detroit+jobs+remote&uds=ALYpb_ncDc7jTlmw6Mmq7NjuX5c-3_x93TMVYgu3qSTq_X9v4Hdp8A5izxgmsfPZIZbMGXBKMOoFLdl-gJ7-2--GblL6Fd47h7lSZuGV5kEgGi6CX9YDhEcLbWyS7BBMNhCftKH8E3zVGLjrWF7Zcz34lukA66sw86pJHMscopLANjnQp4Va-D2RRA2V5cdSezrPU0otCGIh&sa=X&ved=2ahUKEwjvgea_xIyUAxW4AIYAHb-LBngQxKsJKAF6BAgVEAE&ictx=0
+              - generic [ref=e143]: Remote
+          - listitem [ref=e144]:
+            - listitem [ref=e146]:
+              - button "Date posted" [ref=e148] [cursor=pointer]:
+                - generic [ref=e149]:
+                  - generic [ref=e150]: Date posted
+                  - img [ref=e153]
+          - listitem [ref=e155]:
+            - listitem [ref=e157]:
+              - button "Job type" [ref=e159] [cursor=pointer]:
+                - generic [ref=e160]:
+                  - generic [ref=e161]: Job type
+                  - img [ref=e164]
+    - heading "Search Results" [level=1] [ref=e166]
+    - main [ref=e172]:
+      - generic [ref=e178]:
+        - heading "Results for Detroit, MI" [level=2] [ref=e179]:
+          - generic [ref=e180]:
+            - text: Results for
+            - text: Detroit, MI
+        - generic [ref=e182]:
+          - text: ∙
+          - button "Choose area" [ref=e183] [cursor=pointer]
+        - button "How location is used" [ref=e186] [cursor=pointer]:
+          - img [ref=e188]
+      - generic [ref=e193]:
+        - generic [ref=e198]:
+          - generic [ref=e199]:
+            - heading "Jobs" [level=2] [ref=e201]
+            - button "Follow" [ref=e203] [cursor=pointer]:
+              - generic [ref=e205]: Follow
+          - tablist [ref=e207]:
+            - generic [ref=e209]:
+              - tab "Job postings" [selected] [ref=e211] [cursor=pointer]:
+                - generic [ref=e213]: Job postings
+              - tab "Saved jobs" [ref=e214] [cursor=pointer]:
+                - generic [ref=e217]: Saved jobs
+              - tab "Following" [ref=e218] [cursor=pointer]:
+                - generic [ref=e220]: Following
+          - generic [ref=e222]:
+            - generic [ref=e225]:
+              - button "AI Data Engineer - Consultant Deloitte Detroit, MI • via Jobs - Deloitte Add AI Data Engineer - Consultant to saves list Share Posted 1 month ago Employment Type Full-time" [ref=e229] [cursor=pointer]:
+                - generic [ref=e234]:
+                  - generic [ref=e235]:
+                    - generic [ref=e236]:
+                      - generic [ref=e237]: AI Data Engineer - Consultant
+                      - generic [ref=e238]: Deloitte
+                      - generic [ref=e239]: Detroit, MI • via Jobs - Deloitte
+                    - generic [ref=e240]:
+                      - button "Add AI Data Engineer - Consultant to saves list" [ref=e242]:
+                        - img [ref=e246]
+                      - button "Share" [ref=e248]:
+                        - img [ref=e252]
+                  - generic [ref=e254]:
+                    - generic [ref=e255]:
+                      - img [ref=e257]
+                      - generic "Posted 1 month ago" [ref=e260]: 1 month ago
+                    - generic [ref=e261]:
+                      - img [ref=e263]
+                      - generic "Employment Type Full-time" [ref=e265]: Full-time
+              - button "AI Data Engineer IntraEdge Detroit, MI • via ZipRecruiter Add AI Data Engineer to saves list Share Employment Type Full-time" [ref=e270] [cursor=pointer]:
+                - generic [ref=e275]:
+                  - generic [ref=e276]:
+                    - generic [ref=e277]:
+                      - generic [ref=e278]: AI Data Engineer
+                      - generic [ref=e279]: IntraEdge
+                      - generic [ref=e280]: Detroit, MI • via ZipRecruiter
+                    - generic [ref=e281]:
+                      - button "Add AI Data Engineer to saves list" [ref=e283]:
+                        - img [ref=e287]
+                      - button "Share" [ref=e289]:
+                        - img [ref=e293]
+                  - generic [ref=e296]:
+                    - img [ref=e298]
+                    - generic "Employment Type Full-time" [ref=e300]: Full-time
+              - button "AI Engineer Consultant Deloitte Detroit, MI • via Jobs - Deloitte Add AI Engineer Consultant to saves list Share Posted 21 hours ago Employment Type Full-time" [ref=e305] [cursor=pointer]:
+                - generic [ref=e310]:
+                  - generic [ref=e311]:
+                    - generic [ref=e312]:
+                      - generic [ref=e313]: AI Engineer Consultant
+                      - generic [ref=e314]: Deloitte
+                      - generic [ref=e315]: Detroit, MI • via Jobs - Deloitte
+                    - generic [ref=e316]:
+                      - button "Add AI Engineer Consultant to saves list" [ref=e318]:
+                        - img [ref=e322]
+                      - button "Share" [ref=e324]:
+                        - img [ref=e328]
+                  - generic [ref=e330]:
+                    - generic [ref=e331]:
+                      - img [ref=e333]
+                      - generic "Posted 21 hours ago" [ref=e336]: 21 hours ago
+                    - generic [ref=e337]:
+                      - img [ref=e339]
+                      - generic "Employment Type Full-time" [ref=e341]: Full-time
+            - link "100+ more jobs" [ref=e346] [cursor=pointer]:
+              - /url: https://www.google.com/search?q=%22Data%20Engineer%22%20AI%20Detroit%20jobs&jbr=sep%3A0&udm=8&ved=2ahUKEwjvgea_xIyUAxW4AIYAHb-LBngQ3L8LegQIHxAM
+              - separator [ref=e347]
+              - generic [ref=e348]:
+                - generic [ref=e349]: 100+ more jobs
+                - img [ref=e351]
+          - generic [ref=e354]:
+            - group [ref=e355]:
+              - button "Feedback" [ref=e356] [cursor=pointer]
+            - link "Learn more" [ref=e357] [cursor=pointer]:
+              - /url: https://support.google.com/websearch/?p=job_search_box&hl=en
+        - generic [ref=e360]:
+          - heading "Web results" [level=2] [ref=e361]
+          - generic [ref=e362]:
+            - generic [ref=e365]:
+              - link "Data Engineer jobs in Detroit, Mi Indeed https://www.indeed.com › q-data-engineer-l-detroit,-mi-j..." [ref=e367] [cursor=pointer]:
+                - /url: https://www.indeed.com/q-data-engineer-l-detroit,-mi-jobs.html
+                - heading "Data Engineer jobs in Detroit, Mi" [level=3] [ref=e368]
+                - generic [ref=e373]:
+                  - generic [ref=e375]: Indeed
+                  - generic [ref=e377]: https://www.indeed.com › q-data-engineer-l-detroit,-mi-j...
+              - button "About this result" [ref=e378] [cursor=pointer]:
+                - img [ref=e381]
+            - generic [ref=e384]:
+              - generic [ref=e385]:
+                - emphasis [ref=e386]: AI Data Engineer
+                - text: "- Manager. Deloitte."
+                - emphasis [ref=e387]: Detroit
+                - text: ", MI 48226. Transit information. Campus Martius. $130,800 - $241,000 a year. Full-time. Tool Development and Data ..."
+              - link "Read more" [ref=e388] [cursor=pointer]:
+                - /url: https://www.indeed.com/q-data-engineer-l-detroit,-mi-jobs.html#:~:text=AI%20Data%20Engineer%20%2D%20Manager,engineering%2C%20data%20management%2C%20and%20organization.
+        - generic [ref=e392]:
+          - generic [ref=e395]:
+            - link "$113k-$234k Remote Ai Data Engineer Jobs in Detroit, MI ZipRecruiter https://www.ziprecruiter.com › Jobs › -in-Detroit,MI" [ref=e397] [cursor=pointer]:
+              - /url: https://www.ziprecruiter.com/Jobs/Remote-Ai-Data-Engineer/-in-Detroit,MI
+              - heading "$113k-$234k Remote Ai Data Engineer Jobs in Detroit, MI" [level=3] [ref=e398]
+              - generic [ref=e403]:
+                - generic [ref=e405]: ZipRecruiter
+                - generic [ref=e407]: https://www.ziprecruiter.com › Jobs › -in-Detroit,MI
+            - button "About this result" [ref=e408] [cursor=pointer]:
+              - img [ref=e411]
+          - generic [ref=e415]:
+            - text: Browse 60
+            - emphasis [ref=e416]: DETROIT
+            - text: ", MI REMOTE"
+            - emphasis [ref=e417]: AI DATA ENGINEER jobs
+            - text: ($113k-$234k) from companies now hiring with openings. Find postings near you & 1-click ...
+        - generic [ref=e421]:
+          - generic [ref=e424]:
+            - link "698 Data Engineer jobs in Detroit, Michigan, United States LinkedIn https://www.linkedin.com › jobs › data-engineer-jobs-det..." [ref=e426] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/data-engineer-jobs-detroit-mi
+              - heading "698 Data Engineer jobs in Detroit, Michigan, United States" [level=3] [ref=e427]
+              - generic [ref=e432]:
+                - generic [ref=e434]: LinkedIn
+                - generic [ref=e436]: https://www.linkedin.com › jobs › data-engineer-jobs-det...
+            - button "About this result" [ref=e437] [cursor=pointer]:
+              - img [ref=e440]
+          - generic [ref=e443]:
+            - generic [ref=e444]:
+              - emphasis [ref=e445]: Detroit
+              - text: ", MI $112,597.33 - $152,810.66. Be an early applicant. 1 month ago."
+              - emphasis [ref=e446]: Data Engineer
+              - text: III/Senior (
+              - emphasis [ref=e447]: AI
+              - text: and Gen
+              - emphasis [ref=e448]: AI
+              - text: ).
+              - emphasis [ref=e449]: Data Engineer
+              - text: III/Senior (
+              - emphasis [ref=e450]: AI
+              - text: and Gen
+              - emphasis [ref=e451]: AI
+              - text: ).
+            - link "Read more" [ref=e452] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/data-engineer-jobs-detroit-mi#:~:text=Detroit%2C%20MI%20%24112%2C597.33%20%2D%20%24152%2C810.66,III%2FSenior%20(AI%20and%20Gen%20AI)
+        - generic [ref=e456]:
+          - generic [ref=e459]:
+            - link "Data and Analytics Engineering Jobs in Detroit at PwC PwC https://jobs.us.pwc.com › employment › detroit-michiga..." [ref=e461] [cursor=pointer]:
+              - /url: https://jobs.us.pwc.com/employment/detroit-michigan-united-states-data-and-analytics-engineering-jobs/932/8857792/6252001-5001836-5014227-4990729/4
+              - heading "Data and Analytics Engineering Jobs in Detroit at PwC" [level=3] [ref=e462]
+              - generic [ref=e467]:
+                - generic [ref=e469]: PwC
+                - generic [ref=e471]: https://jobs.us.pwc.com › employment › detroit-michiga...
+            - button "About this result" [ref=e472] [cursor=pointer]:
+              - img [ref=e475]
+          - generic [ref=e478]:
+            - generic [ref=e479]:
+              - text: Applied
+              - emphasis [ref=e480]: AI
+              - text: Health System Engineer – Senior Manager. Save for Later ...
+              - emphasis [ref=e481]: Data Engineer
+              - text: "- Senior Associate. Save for LaterRemove"
+              - emphasis [ref=e482]: job
+              - text: . Multiple ...
+            - link "Read more" [ref=e483] [cursor=pointer]:
+              - /url: https://jobs.us.pwc.com/employment/detroit-michigan-united-states-data-and-analytics-engineering-jobs/932/8857792/6252001-5001836-5014227-4990729/4#:~:text=Applied%20AI%20Health%20System%20Engineer,%E2%80%93%20Senior%20Manager&text=Data%20Engineer%20%2D%20Senior%20Associate,and%20Analytics%20Engineering%20Senior%20Associate
+        - generic [ref=e487]:
+          - generic [ref=e490]:
+            - link "Data Engineer Jobs in Detroit, MI Jobright https://jobright.ai › jobs › data-engineer-jobs-in-detroit-mi" [ref=e492] [cursor=pointer]:
+              - /url: https://jobright.ai/jobs/data-engineer-jobs-in-detroit-mi
+              - heading "Data Engineer Jobs in Detroit, MI" [level=3] [ref=e493]
+              - generic [ref=e498]:
+                - generic [ref=e500]: Jobright
+                - generic [ref=e502]: https://jobright.ai › jobs › data-engineer-jobs-in-detroit-mi
+            - button "About this result" [ref=e503] [cursor=pointer]:
+              - img [ref=e506]
+          - generic [ref=e510]:
+            - text: Best
+            - emphasis [ref=e511]: Data Engineer jobs
+            - text: available in
+            - emphasis [ref=e512]: Detroit
+            - text: ", MI on jobright."
+            - emphasis [ref=e513]: ai
+            - text: ". Apply to DE - Multiple Locations, US, DE: Multiple Location, US, Software Engineer, ..."
+        - generic [ref=e517]:
+          - generic [ref=e520]:
+            - link "Ai Engineer Jobs, Employment in Detroit, MI Indeed https://www.indeed.com › q-ai-engineer-l-detroit,-mi-jobs" [ref=e522] [cursor=pointer]:
+              - /url: https://www.indeed.com/q-ai-engineer-l-detroit,-mi-jobs.html
+              - heading "Ai Engineer Jobs, Employment in Detroit, MI" [level=3] [ref=e523]
+              - generic [ref=e528]:
+                - generic [ref=e530]: Indeed
+                - generic [ref=e532]: https://www.indeed.com › q-ai-engineer-l-detroit,-mi-jobs
+            - button "About this result" [ref=e533] [cursor=pointer]:
+              - img [ref=e536]
+          - generic [ref=e539]:
+            - generic [ref=e540]:
+              - emphasis [ref=e541]: Ai
+              - text: engineer
+              - emphasis [ref=e542]: jobs
+              - text: in
+              - emphasis [ref=e543]: Detroit
+              - text: ", MI ; Azure"
+              - emphasis [ref=e544]: Data Engineer
+              - text: "-"
+              - emphasis [ref=e545]: AI
+              - text: Integration Specialist with Microsoft Fabric and Power BI Expertise. HJ Software. Farmington Hills, MI ...
+            - link "Read more" [ref=e546] [cursor=pointer]:
+              - /url: https://www.indeed.com/q-ai-engineer-l-detroit,-mi-jobs.html#:~:text=Ai%20engineer%20jobs%20in%20Detroit%2C,MI&text=Azure%20Data%20Engineer%20%2D%20AI,Farmington%20Hills%2C%20MI%2048331
+        - generic [ref=e550]:
+          - generic [ref=e553]:
+            - link "Best Data Engineer Jobs in Detroit, MI 2026 Built In https://builtin.com › jobs › detroit › data-analytics › data..." [ref=e555] [cursor=pointer]:
+              - /url: https://builtin.com/jobs/detroit/data-analytics/data-engineering
+              - heading "Best Data Engineer Jobs in Detroit, MI 2026" [level=3] [ref=e556]
+              - generic [ref=e561]:
+                - generic [ref=e563]: Built In
+                - generic [ref=e565]: https://builtin.com › jobs › detroit › data-analytics › data...
+            - button "About this result" [ref=e566] [cursor=pointer]:
+              - img [ref=e569]
+          - generic [ref=e573]:
+            - text: Search the best
+            - emphasis [ref=e574]: Data Engineer Jobs
+            - text: from top companies & startups in
+            - emphasis [ref=e575]: Detroit
+            - text: ", MI. New"
+            - emphasis [ref=e576]: jobs
+            - text: added daily.
+        - generic [ref=e580]:
+          - generic [ref=e583]:
+            - link "AI Data Engineer - Manager at Detroit, MI 48208 - Job Code Pure Michigan Talent Connect https://jobs.mitalent.org › job-seeker › job-details › JobC..." [ref=e585] [cursor=pointer]:
+              - /url: https://jobs.mitalent.org/job-seeker/job-details/JobCode/369064178
+              - heading "AI Data Engineer - Manager at Detroit, MI 48208 - Job Code" [level=3] [ref=e586]
+              - generic [ref=e591]:
+                - generic [ref=e593]: Pure Michigan Talent Connect
+                - generic [ref=e595]: https://jobs.mitalent.org › job-seeker › job-details › JobC...
+            - button "About this result" [ref=e596] [cursor=pointer]:
+              - img [ref=e599]
+          - generic [ref=e603]:
+            - text: The
+            - emphasis [ref=e604]: AI Data Engineer
+            - text: will lead the data architecture and engineering delivery that enables
+            - emphasis [ref=e605]: AI
+            - text: /ML/GenAI solutions, ensuring data is trusted, secure, observable, ...
+        - generic [ref=e609]:
+          - generic [ref=e612]:
+            - link "AI jobs in Detroit, MI Dice https://www.dice.com › jobs › q-AI-l-Detroit,+MI-jobs" [ref=e614] [cursor=pointer]:
+              - /url: https://www.dice.com/jobs/q-AI-l-Detroit%2C%2BMI-jobs
+              - heading "AI jobs in Detroit, MI" [level=3] [ref=e615]
+              - generic [ref=e620]:
+                - generic [ref=e622]: Dice
+                - generic [ref=e624]: https://www.dice.com › jobs › q-AI-l-Detroit,+MI-jobs
+            - button "About this result" [ref=e625] [cursor=pointer]:
+              - img [ref=e628]
+          - generic [ref=e632]:
+            - emphasis [ref=e633]: Data Engineer
+            - text: (data analytics and
+            - emphasis [ref=e634]: AI
+            - text: focused)* - W2, CTH role. Remote. •. Today. Kellton Tech is a full-service software development company, offering end-to ...
+      - generic [ref=e636]:
+        - generic [ref=e641]:
+          - heading "People also search for" [level=2] [ref=e643]
+          - generic [ref=e645]:
+            - generic [ref=e646]:
+              - link "Entry level data engineer ai detroit jobs" [ref=e650] [cursor=pointer]:
+                - /url: /search?sca_esv=f626b95a298d7988&q=Entry+level+data+engineer+ai+detroit+jobs&sa=X&ved=2ahUKEwjvgea_xIyUAxW4AIYAHb-LBngQ1QJ6BAhPEAE
+                - generic [ref=e651]:
+                  - generic [ref=e656]: Entry level data engineer ai detroit jobs
+                  - img [ref=e660]
+              - link "Junior data engineer ai detroit jobs" [ref=e665] [cursor=pointer]:
+                - /url: /search?sca_esv=f626b95a298d7988&q=Junior+data+engineer+ai+detroit+jobs&sa=X&ved=2ahUKEwjvgea_xIyUAxW4AIYAHb-LBngQ1QJ6BAhREAE
+                - generic [ref=e666]:
+                  - generic [ref=e671]: Junior data engineer ai detroit jobs
+                  - img [ref=e675]
+            - generic [ref=e677]:
+              - link "Data engineer ai detroit jobs salary" [ref=e681] [cursor=pointer]:
+                - /url: /search?sca_esv=f626b95a298d7988&q=Data+engineer+ai+detroit+jobs+salary&sa=X&ved=2ahUKEwjvgea_xIyUAxW4AIYAHb-LBngQ1QJ6BAhQEAE
+                - generic [ref=e682]:
+                  - generic [ref=e687]: Data engineer ai detroit jobs salary
+                  - img [ref=e691]
+              - link "Data engineer ai detroit jobs remote" [ref=e696] [cursor=pointer]:
+                - /url: /search?sca_esv=f626b95a298d7988&q=Data+engineer+ai+detroit+jobs+remote&sa=X&ved=2ahUKEwjvgea_xIyUAxW4AIYAHb-LBngQ1QJ6BAhSEAE
+                - generic [ref=e697]:
+                  - generic [ref=e702]: Data engineer ai detroit jobs remote
+                  - img [ref=e706]
+        - navigation [ref=e708]:
+          - heading "Page Navigation" [level=1] [ref=e709]
+          - text: "1"
+          - link "Page 2" [ref=e712] [cursor=pointer]:
+            - /url: /search?q=%22Data+Engineer%22+AI+Detroit+jobs&sca_esv=f626b95a298d7988&ei=lo3uae_eLbiBmLQPv5eawAc&start=10&sa=N&sstk=Af77f_e0xjHuNyvxguzMYt-Ja_2e1N6DckNfPrSmfzRpsQoga2oMvZg8rCxa85gEUpq-AFgeS-gJ5lquYEDzOipe389gvWn4N3URaQ&ved=2ahUKEwjvgea_xIyUAxW4AIYAHb-LBngQ8tMDegQITBAE
+            - text: "2"
+          - link "Page 3" [ref=e714] [cursor=pointer]:
+            - /url: /search?q=%22Data+Engineer%22+AI+Detroit+jobs&sca_esv=f626b95a298d7988&ei=lo3uae_eLbiBmLQPv5eawAc&start=20&sa=N&sstk=Af77f_e0xjHuNyvxguzMYt-Ja_2e1N6DckNfPrSmfzRpsQoga2oMvZg8rCxa85gEUpq-AFgeS-gJ5lquYEDzOipe389gvWn4N3URaQ&ved=2ahUKEwjvgea_xIyUAxW4AIYAHb-LBngQ8tMDegQITBAG
+            - text: "3"
+          - link "Page 4" [ref=e716] [cursor=pointer]:
+            - /url: /search?q=%22Data+Engineer%22+AI+Detroit+jobs&sca_esv=f626b95a298d7988&ei=lo3uae_eLbiBmLQPv5eawAc&start=30&sa=N&sstk=Af77f_e0xjHuNyvxguzMYt-Ja_2e1N6DckNfPrSmfzRpsQoga2oMvZg8rCxa85gEUpq-AFgeS-gJ5lquYEDzOipe389gvWn4N3URaQ&ved=2ahUKEwjvgea_xIyUAxW4AIYAHb-LBngQ8tMDegQITBAI
+            - text: "4"
+          - link "Page 5" [ref=e718] [cursor=pointer]:
+            - /url: /search?q=%22Data+Engineer%22+AI+Detroit+jobs&sca_esv=f626b95a298d7988&ei=lo3uae_eLbiBmLQPv5eawAc&start=40&sa=N&sstk=Af77f_e0xjHuNyvxguzMYt-Ja_2e1N6DckNfPrSmfzRpsQoga2oMvZg8rCxa85gEUpq-AFgeS-gJ5lquYEDzOipe389gvWn4N3URaQ&ved=2ahUKEwjvgea_xIyUAxW4AIYAHb-LBngQ8tMDegQITBAK
+            - text: "5"
+          - link "Page 6" [ref=e720] [cursor=pointer]:
+            - /url: /search?q=%22Data+Engineer%22+AI+Detroit+jobs&sca_esv=f626b95a298d7988&ei=lo3uae_eLbiBmLQPv5eawAc&start=50&sa=N&sstk=Af77f_e0xjHuNyvxguzMYt-Ja_2e1N6DckNfPrSmfzRpsQoga2oMvZg8rCxa85gEUpq-AFgeS-gJ5lquYEDzOipe389gvWn4N3URaQ&ved=2ahUKEwjvgea_xIyUAxW4AIYAHb-LBngQ8tMDegQITBAM
+            - text: "6"
+          - link "Page 7" [ref=e722] [cursor=pointer]:
+            - /url: /search?q=%22Data+Engineer%22+AI+Detroit+jobs&sca_esv=f626b95a298d7988&ei=lo3uae_eLbiBmLQPv5eawAc&start=60&sa=N&sstk=Af77f_e0xjHuNyvxguzMYt-Ja_2e1N6DckNfPrSmfzRpsQoga2oMvZg8rCxa85gEUpq-AFgeS-gJ5lquYEDzOipe389gvWn4N3URaQ&ved=2ahUKEwjvgea_xIyUAxW4AIYAHb-LBngQ8tMDegQITBAO
+            - text: "7"
+          - link "Page 8" [ref=e724] [cursor=pointer]:
+            - /url: /search?q=%22Data+Engineer%22+AI+Detroit+jobs&sca_esv=f626b95a298d7988&ei=lo3uae_eLbiBmLQPv5eawAc&start=70&sa=N&sstk=Af77f_e0xjHuNyvxguzMYt-Ja_2e1N6DckNfPrSmfzRpsQoga2oMvZg8rCxa85gEUpq-AFgeS-gJ5lquYEDzOipe389gvWn4N3URaQ&ved=2ahUKEwjvgea_xIyUAxW4AIYAHb-LBngQ8tMDegQITBAQ
+            - text: "8"
+          - link "Page 9" [ref=e726] [cursor=pointer]:
+            - /url: /search?q=%22Data+Engineer%22+AI+Detroit+jobs&sca_esv=f626b95a298d7988&ei=lo3uae_eLbiBmLQPv5eawAc&start=80&sa=N&sstk=Af77f_e0xjHuNyvxguzMYt-Ja_2e1N6DckNfPrSmfzRpsQoga2oMvZg8rCxa85gEUpq-AFgeS-gJ5lquYEDzOipe389gvWn4N3URaQ&ved=2ahUKEwjvgea_xIyUAxW4AIYAHb-LBngQ8tMDegQITBAS
+            - text: "9"
+          - link "Page 10" [ref=e728] [cursor=pointer]:
+            - /url: /search?q=%22Data+Engineer%22+AI+Detroit+jobs&sca_esv=f626b95a298d7988&ei=lo3uae_eLbiBmLQPv5eawAc&start=90&sa=N&sstk=Af77f_e0xjHuNyvxguzMYt-Ja_2e1N6DckNfPrSmfzRpsQoga2oMvZg8rCxa85gEUpq-AFgeS-gJ5lquYEDzOipe389gvWn4N3URaQ&ved=2ahUKEwjvgea_xIyUAxW4AIYAHb-LBngQ8tMDegQITBAU
+            - text: "10"
+          - heading "Next" [level=2] [ref=e730]:
+            - link "Next" [ref=e731] [cursor=pointer]:
+              - /url: /search?q=%22Data+Engineer%22+AI+Detroit+jobs&sca_esv=f626b95a298d7988&ei=lo3uae_eLbiBmLQPv5eawAc&start=10&sa=N&sstk=Af77f_e0xjHuNyvxguzMYt-Ja_2e1N6DckNfPrSmfzRpsQoga2oMvZg8rCxa85gEUpq-AFgeS-gJ5lquYEDzOipe389gvWn4N3URaQ&ved=2ahUKEwjvgea_xIyUAxW4AIYAHb-LBngQ8NMDegQITBAW
+              - generic [ref=e733]: Next
+      - navigation
+    - contentinfo [ref=e734]:
+      - heading "Footer Links" [level=1] [ref=e735]
+      - generic [ref=e739]:
+        - generic [ref=e743]:
+          - button "Rochester, Michigan - From your IP address" [ref=e745] [cursor=pointer]:
+            - generic [ref=e746]: Rochester, Michigan
+            - generic [ref=e748]:
+              - text: "-"
+              - generic [ref=e749]: From your IP address
+          - text: "-"
+          - button "Update location" [ref=e751] [cursor=pointer]: Update location
+        - generic [ref=e754]:
+          - link "Help" [ref=e755] [cursor=pointer]:
+            - /url: https://support.google.com/websearch/?p=ws_results_help&hl=en&fg=1
+          - link "Send feedback" [ref=e756] [cursor=pointer]:
+            - /url: "#"
+          - link "Privacy" [ref=e757] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy?hl=en&fg=1
+          - link "Terms" [ref=e758] [cursor=pointer]:
+            - /url: https://policies.google.com/terms?hl=en&fg=1

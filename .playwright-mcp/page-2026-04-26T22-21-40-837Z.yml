@@ -1,0 +1,1056 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#gnav-header-end"
+  - main [ref=e3]:
+    - generic [ref=e5]:
+      - navigation "Primary" [ref=e7]:
+        - generic [ref=e9]:
+          - generic [ref=e10]:
+            - generic [ref=e11]:
+              - button "Skip to main content" [ref=e12] [cursor=pointer]:
+                - generic [ref=e13]: Skip to main content
+              - link "Indeed Home" [ref=e14] [cursor=pointer]:
+                - /url: /?from=gnav-jobsearch--indeedmobile
+                - img [ref=e16]
+              - list [ref=e18]:
+                - listitem [ref=e19]:
+                  - link "Home" [ref=e21] [cursor=pointer]:
+                    - /url: https://www.indeed.com/
+                - listitem [ref=e22]:
+                  - link "Company reviews" [ref=e24] [cursor=pointer]:
+                    - /url: https://www.indeed.com/companies
+                - listitem [ref=e25]:
+                  - link "Find salaries" [ref=e27] [cursor=pointer]:
+                    - /url: https://www.indeed.com/career/salaries
+            - generic [ref=e28]:
+              - list [ref=e29]:
+                - listitem [ref=e30]:
+                  - link "Sign in" [ref=e33] [cursor=pointer]:
+                    - /url: https://secure.indeed.com/auth?hl=en_US&co=US&continue=https%3A%2F%2Fwww.indeed.com%2Fjobs%3Fq%3Dartificial%2Bintelligence%26l%3DDetroit%252C%2BMI%26salary%3D%2524180%252C000&tmpl=desktop&from=gnav-util-jobsearch--indeedmobile&jsContinue=https%3A%2F%2Fonboarding.indeed.com%2Fonboarding%3Fhl%3Den_US%26co%3DUS%26from%3Dgnav-jobsearch--indeedmobile&empContinue=https%3A%2F%2Faccount.indeed.com%2Fmyaccess
+              - link "Employers / Post Job" [ref=e38] [cursor=pointer]:
+                - /url: https://www.indeed.com/hire?co=US&hl=en
+          - generic [ref=e39]: Start of main content
+      - generic [ref=e41]:
+        - search [ref=e46]:
+          - generic [ref=e49]:
+            - generic [ref=e51]:
+              - generic [ref=e52]:
+                - generic [ref=e53]: "Keyword : all jobs"
+                - generic [ref=e56]:
+                  - img [ref=e58]
+                  - 'combobox "search: Job title, keywords, or company" [ref=e60]': artificial intelligence
+                  - button "Clear what input" [ref=e62] [cursor=pointer]:
+                    - img [ref=e63]
+              - separator [ref=e65]:
+                - generic [ref=e66]: "&nbsp;"
+              - generic [ref=e67]:
+                - generic [ref=e68]: Edit location input box label
+                - generic [ref=e71]:
+                  - img [ref=e73]
+                  - combobox "Edit location" [ref=e75]: Detroit, MI
+                  - button "Clear location input" [ref=e77] [cursor=pointer]:
+                    - img [ref=e78]
+            - button "Search" [ref=e81] [cursor=pointer]
+          - list [ref=e84]:
+            - button "Pay filter" [ref=e86] [cursor=pointer]:
+              - text: Pay
+              - generic [ref=e87]: "1"
+            - button "Remote filter" [ref=e89] [cursor=pointer]: Remote
+            - button "Distance filter" [ref=e91] [cursor=pointer]:
+              - text: Distance
+              - generic [ref=e92]: "1"
+            - button "Job Type filter" [ref=e94] [cursor=pointer]: Job Type
+            - button "Experience level filter" [ref=e96] [cursor=pointer]: Experience level
+            - button "Education filter" [ref=e98] [cursor=pointer]: Education
+            - button "Encouraged to apply filter" [ref=e100] [cursor=pointer]: Encouraged to apply
+            - button "Date posted filter" [ref=e102] [cursor=pointer]: Date posted
+        - generic [ref=e108]:
+          - generic [ref=e109]:
+            - generic [ref=e110]:
+              - link "Upload your resume" [ref=e111] [cursor=pointer]:
+                - /url: /promo/resume?from=serptop3&subfrom=resprmrtop&trk.origin=jobsearch&trk.variant=resprmrtop&trk.tk=1jn5u4guq20au0ag
+              - text: "- Let employers find you"
+              - separator [ref=e112]:
+                - generic [ref=e113]: "&nbsp;"
+            - generic [ref=e114]:
+              - generic [ref=e115]:
+                - heading "artificial intelligence jobs in Detroit, MI" [level=1] [ref=e116]
+                - button "help icon" [ref=e119] [cursor=pointer]:
+                  - img "help icon" [ref=e120]
+              - generic [ref=e124]:
+                - generic [ref=e125]: "Sort by:"
+                - generic [ref=e126]:
+                  - text: relevance -
+                  - 'link "Sort by: date" [ref=e127] [cursor=pointer]':
+                    - /url: /jobs?q=artificial%20intelligence&l=Detroit%2C%20MI&salary=%24180%2C000&sort=date
+                    - text: date
+            - list [ref=e131]:
+              - listitem
+              - listitem [ref=e132]:
+                - generic [ref=e134]:
+                  - generic:
+                    - generic [ref=e137]:
+                      - heading "full details of HPC Solution Architect - AI Infrastructure(S2S)" [level=2] [ref=e139]:
+                        - button "full details of HPC Solution Architect - AI Infrastructure(S2S)" [pressed] [ref=e140] [cursor=pointer]: HPC Solution Architect - AI Infrastructure(S2S)
+                      - generic [ref=e141]:
+                        - generic [ref=e142]:
+                          - img "Company logo" [ref=e144]
+                          - generic [ref=e145]:
+                            - generic [ref=e147]: Deloitte
+                            - generic [ref=e148]:
+                              - text: Detroit, MI 48226
+                              - generic [ref=e149]: (Downtown area)
+                            - generic [ref=e150]:
+                              - img [ref=e151]
+                              - generic [ref=e153]: Campus Martius
+                        - list [ref=e155]:
+                          - listitem [ref=e156]:
+                            - generic [ref=e159]: $130,800 - $241,000 a year
+                          - listitem [ref=e160]:
+                            - generic [ref=e163]: Full-time
+                      - button "Save job Toggle" [ref=e165] [cursor=pointer]:
+                        - img [ref=e166]
+                    - list [ref=e170]:
+                      - listitem [ref=e171]: As a Solution Architect on the Silicon2Service team in Deloitte's AI & Engineering practice, you will design and drive deployment of fully integrated…
+              - listitem [ref=e173]:
+                - generic [ref=e175]:
+                  - generic:
+                    - generic [ref=e178]:
+                      - generic [ref=e179]:
+                        - heading "full details of Director of Software Engineering" [level=2] [ref=e180]:
+                          - button "full details of Director of Software Engineering" [ref=e181] [cursor=pointer]: Director of Software Engineering
+                        - generic [ref=e186]: Easily apply
+                      - generic [ref=e188]:
+                        - img "Company logo" [ref=e190]
+                        - generic [ref=e191]:
+                          - generic [ref=e193]: Whisker
+                          - generic [ref=e194]: Auburn Hills, MI 48326
+                      - button "Save job Toggle" [ref=e196] [cursor=pointer]:
+                        - img [ref=e197]
+                    - list [ref=e201]:
+                      - listitem [ref=e202]: A core focus is owning data flow from ingestion and modeling to storage and access creating clean pathways across teams.
+                      - listitem [ref=e203]: On-site gym with Peloton.
+              - listitem
+              - listitem [ref=e205]:
+                - generic [ref=e207]:
+                  - generic:
+                    - generic [ref=e210]:
+                      - heading "full details of Senior Manager - Growth Leader, Marketing Technology / AI and Enablement (Life Sciences)" [level=2] [ref=e212]:
+                        - button "full details of Senior Manager - Growth Leader, Marketing Technology / AI and Enablement (Life Sciences)" [ref=e213] [cursor=pointer]: Senior Manager - Growth Leader, Marketing Technology / AI and Enablement (Life Sciences)
+                      - generic [ref=e214]:
+                        - generic [ref=e216]:
+                          - generic [ref=e218]: Deloitte
+                          - generic [ref=e219]:
+                            - text: Detroit, MI 48226
+                            - generic [ref=e220]: (Downtown area)
+                          - generic [ref=e221]:
+                            - img [ref=e222]
+                            - generic [ref=e224]: Campus Martius
+                        - list [ref=e226]:
+                          - listitem [ref=e227]:
+                            - generic [ref=e230]: $158,900 - $292,900 a year
+                          - listitem [ref=e231]:
+                            - generic [ref=e234]: Full-time
+                      - button "Save job Toggle" [ref=e236] [cursor=pointer]:
+                        - img [ref=e237]
+                    - generic [ref=e239]:
+                      - list [ref=e241]:
+                        - listitem [ref=e242]: As a Senior Manager, you will operate as a market-facing growth leader responsible for originating, shaping, and closing new business while delivering high-…
+                      - list [ref=e246]:
+                        - listitem [ref=e247]:
+                          - generic [ref=e248]:
+                            - text: View all
+                            - link "Deloitte jobs in Detroit, MI" [ref=e249] [cursor=pointer]:
+                              - /url: /q-deloitte-l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Detroit jobs" [ref=e250] [cursor=pointer]:
+                              - /url: /l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Growth Marketer jobs in Detroit, MI" [ref=e251] [cursor=pointer]:
+                              - /url: /q-growth-marketer-l-detroit,-mi-jobs.html
+                        - listitem [ref=e252]:
+                          - generic [ref=e253]:
+                            - text: "Salary Search:"
+                            - link "Senior Manager - Growth Leader, Marketing Technology / AI and Enablement (Life Sciences) salaries in Detroit, MI" [ref=e254] [cursor=pointer]:
+                              - /url: /career/growth-marketer/salaries/Detroit--MI?campaignid=serp-more&fromjk=39200470743780b0&from=serp-more
+                        - listitem [ref=e255]:
+                          - generic [ref=e256]:
+                            - text: See popular
+                            - link "questions & answers about Deloitte" [ref=e257] [cursor=pointer]:
+                              - /url: /cmp/Deloitte/faq
+              - listitem [ref=e259]:
+                - generic [ref=e263]:
+                  - generic:
+                    - generic [ref=e266]:
+                      - heading "full details of Manager - Marketing Technology / AI and Enablement (Life Sciences)" [level=2] [ref=e268]:
+                        - button "full details of Manager - Marketing Technology / AI and Enablement (Life Sciences)" [ref=e269] [cursor=pointer]: Manager - Marketing Technology / AI and Enablement (Life Sciences)
+                      - generic [ref=e270]:
+                        - generic [ref=e272]:
+                          - generic [ref=e274]: Deloitte
+                          - generic [ref=e275]:
+                            - text: Detroit, MI 48226
+                            - generic [ref=e276]: (Downtown area)
+                          - generic [ref=e277]:
+                            - img [ref=e278]
+                            - generic [ref=e280]: Campus Martius
+                        - list [ref=e282]:
+                          - listitem [ref=e283]:
+                            - generic [ref=e286]: $130,800 - $241,000 a year
+                          - listitem [ref=e287]:
+                            - generic [ref=e290]: Full-time
+                      - link "View similar jobs with this employer" [ref=e292] [cursor=pointer]:
+                        - /url: /addlLoc/redirect?tk=1jn5u4guq20au0ag&jk=087b0e15575058a0&dest=%2Fjobs%3Fq%3Dartificial%2Bintelligence%26nl%3D%26l%3DDetroit%252C%2BMI%26radius%3D25%26grpKey%3DoAEB8gcFdG5mZWy4D9ofqhAkCglub3JtdGl0bGUaF2xpZmUgc2NpZW5jZSBjb25zdWx0YW50
+                        - text: View similar jobs with this employer
+                        - img [ref=e293]
+                      - button "Save job Toggle" [ref=e296] [cursor=pointer]:
+                        - img [ref=e297]
+                    - generic [ref=e299]:
+                      - list [ref=e301]:
+                        - listitem [ref=e302]: Recruiting for this role ends on June 26, 2026.
+                        - listitem [ref=e303]: You will be expected to manage complex transformation programs while also supporting business development…
+                      - list [ref=e307]:
+                        - listitem [ref=e308]:
+                          - generic [ref=e309]:
+                            - text: View all
+                            - link "Deloitte jobs in Detroit, MI" [ref=e310] [cursor=pointer]:
+                              - /url: /q-deloitte-l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Detroit jobs" [ref=e311] [cursor=pointer]:
+                              - /url: /l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Life Science Consultant jobs in Detroit, MI" [ref=e312] [cursor=pointer]:
+                              - /url: /q-life-science-consultant-l-detroit,-mi-jobs.html
+                        - listitem [ref=e313]:
+                          - generic [ref=e314]:
+                            - text: "Salary Search:"
+                            - link "Manager - Marketing Technology / AI and Enablement (Life Sciences) salaries in Detroit, MI" [ref=e315] [cursor=pointer]:
+                              - /url: /career/life-science-consultant/salaries/Detroit--MI?campaignid=serp-more&fromjk=087b0e15575058a0&from=serp-more
+                        - listitem [ref=e316]:
+                          - generic [ref=e317]:
+                            - text: See popular
+                            - link "questions & answers about Deloitte" [ref=e318] [cursor=pointer]:
+                              - /url: /cmp/Deloitte/faq
+              - listitem [ref=e320]:
+                - generic [ref=e322]:
+                  - generic:
+                    - generic [ref=e325]:
+                      - heading "full details of Marketing Cloud AI Architect - Specialist Master" [level=2] [ref=e327]:
+                        - button "full details of Marketing Cloud AI Architect - Specialist Master" [ref=e328] [cursor=pointer]: Marketing Cloud AI Architect - Specialist Master
+                      - generic [ref=e329]:
+                        - generic [ref=e331]:
+                          - generic [ref=e333]: Deloitte
+                          - generic [ref=e334]:
+                            - text: Detroit, MI 48226
+                            - generic [ref=e335]: (Downtown area)
+                          - generic [ref=e336]:
+                            - img [ref=e337]
+                            - generic [ref=e339]: Campus Martius
+                        - list [ref=e341]:
+                          - listitem [ref=e342]:
+                            - generic [ref=e345]: $130,800 - $241,000 a year
+                          - listitem [ref=e346]:
+                            - generic [ref=e349]: Full-time
+                      - button "Save job Toggle" [ref=e351] [cursor=pointer]:
+                        - img [ref=e352]
+                    - generic [ref=e354]:
+                      - list [ref=e356]:
+                        - listitem [ref=e357]: Our Deloitte Customer team empowers organizations to build deeper relationships with customers through innovative strategies, advanced analytics, Generative AI,…
+                      - list [ref=e361]:
+                        - listitem [ref=e362]:
+                          - generic [ref=e363]:
+                            - text: View all
+                            - link "Deloitte jobs in Detroit, MI" [ref=e364] [cursor=pointer]:
+                              - /url: /q-deloitte-l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Detroit jobs" [ref=e365] [cursor=pointer]:
+                              - /url: /l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Cloud Architect jobs in Detroit, MI" [ref=e366] [cursor=pointer]:
+                              - /url: /q-cloud-architect-l-detroit,-mi-jobs.html
+                        - listitem [ref=e367]:
+                          - generic [ref=e368]:
+                            - text: "Salary Search:"
+                            - link "Marketing Cloud AI Architect - Specialist Master salaries in Detroit, MI" [ref=e369] [cursor=pointer]:
+                              - /url: /career/cloud-architect/salaries/Detroit--MI?campaignid=serp-more&fromjk=9784afcbecb3280f&from=serp-more
+                        - listitem [ref=e370]:
+                          - generic [ref=e371]:
+                            - text: See popular
+                            - link "questions & answers about Deloitte" [ref=e372] [cursor=pointer]:
+                              - /url: /cmp/Deloitte/faq
+              - listitem
+              - listitem [ref=e374]:
+                - generic [ref=e376]:
+                  - generic:
+                    - generic [ref=e379]:
+                      - heading "full details of Azure AI Security Manager" [level=2] [ref=e381]:
+                        - button "full details of Azure AI Security Manager" [ref=e382] [cursor=pointer]: Azure AI Security Manager
+                      - generic [ref=e383]:
+                        - generic [ref=e384]:
+                          - img "Company logo" [ref=e386]
+                          - generic [ref=e387]:
+                            - generic [ref=e389]: Deloitte
+                            - generic [ref=e390]:
+                              - text: Detroit, MI 48226
+                              - generic [ref=e391]: (Downtown area)
+                            - generic [ref=e392]:
+                              - img [ref=e393]
+                              - generic [ref=e395]: Campus Martius
+                        - list [ref=e397]:
+                          - listitem [ref=e398]:
+                            - generic [ref=e401]: $144,200 - $265,600 a year
+                          - listitem [ref=e402]:
+                            - generic [ref=e405]: Full-time
+                      - button "Save job Toggle" [ref=e407] [cursor=pointer]:
+                        - img [ref=e408]
+                    - list [ref=e412]:
+                      - listitem [ref=e413]: As a Manager in Cyber specializing in Microsoft Azure and AI Security, you will lead complex client engagements to secure Microsoft Azure IaaS, PaaS and AI…
+              - listitem [ref=e415]:
+                - generic [ref=e417]:
+                  - generic:
+                    - generic [ref=e420]:
+                      - generic [ref=e421]:
+                        - heading "full details of Head of Data" [level=2] [ref=e422]:
+                          - button "full details of Head of Data" [ref=e423] [cursor=pointer]: Head of Data
+                        - generic [ref=e428]: Easily apply
+                      - generic [ref=e430]:
+                        - img "Company logo" [ref=e432]
+                        - generic [ref=e433]:
+                          - generic [ref=e435]: Whisker
+                          - generic [ref=e436]: Auburn Hills, MI 48326
+                      - button "Save job Toggle" [ref=e438] [cursor=pointer]:
+                        - img [ref=e439]
+                    - list [ref=e443]:
+                      - listitem [ref=e444]: Strong experience in data architecture, data engineering, and business intelligence systems.
+                      - listitem [ref=e445]: The Head of Data will lead the centralization of data, business…
+              - listitem [ref=e447]:
+                - generic [ref=e449]:
+                  - generic:
+                    - generic [ref=e452]:
+                      - heading "full details of Engineering Managed Services Services Outside Sales & Delivery Lead - Senior Manager" [level=2] [ref=e454]:
+                        - button "full details of Engineering Managed Services Services Outside Sales & Delivery Lead - Senior Manager" [ref=e455] [cursor=pointer]: Engineering Managed Services Services Outside Sales & Delivery Lead - Senior Manager
+                      - generic [ref=e456]:
+                        - generic [ref=e458]:
+                          - generic [ref=e460]: Deloitte
+                          - generic [ref=e461]:
+                            - text: Detroit, MI 48226
+                            - generic [ref=e462]: (Downtown area)
+                          - generic [ref=e463]:
+                            - img [ref=e464]
+                            - generic [ref=e466]: Campus Martius
+                        - list [ref=e468]:
+                          - listitem [ref=e469]:
+                            - generic [ref=e472]: $158,900 - $292,900 a year
+                          - listitem [ref=e473]:
+                            - generic [ref=e476]: Full-time
+                      - button "Save job Toggle" [ref=e478] [cursor=pointer]:
+                        - img [ref=e479]
+                    - generic [ref=e481]:
+                      - list [ref=e483]:
+                        - listitem [ref=e484]: You'll work alongside talented professionals reimagining and re-engineering operations and processes that are critical to businesses.
+                      - list [ref=e488]:
+                        - listitem [ref=e489]:
+                          - generic [ref=e490]:
+                            - text: View all
+                            - link "Deloitte jobs in Detroit, MI" [ref=e491] [cursor=pointer]:
+                              - /url: /q-deloitte-l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Detroit jobs" [ref=e492] [cursor=pointer]:
+                              - /url: /l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Outside Sales Representative jobs in Detroit, MI" [ref=e493] [cursor=pointer]:
+                              - /url: /q-outside-sales-representative-l-detroit,-mi-jobs.html
+                        - listitem [ref=e494]:
+                          - generic [ref=e495]:
+                            - text: "Salary Search:"
+                            - link "Engineering Managed Services Services Outside Sales & Delivery Lead - Senior Manager salaries in Detroit, MI" [ref=e496] [cursor=pointer]:
+                              - /url: /career/outside-sales-representative/salaries/Detroit--MI?campaignid=serp-more&fromjk=62c5f2c96165b6ac&from=serp-more
+                        - listitem [ref=e497]:
+                          - generic [ref=e498]:
+                            - text: See popular
+                            - link "questions & answers about Deloitte" [ref=e499] [cursor=pointer]:
+                              - /url: /cmp/Deloitte/faq
+              - listitem [ref=e501]:
+                - generic [ref=e503]:
+                  - generic:
+                    - generic [ref=e506]:
+                      - generic [ref=e507]:
+                        - heading "full details of Strategy Leadership_AI & Data_Strategy Senior Manager" [level=2] [ref=e508]:
+                          - button "full details of Strategy Leadership_AI & Data_Strategy Senior Manager" [ref=e509] [cursor=pointer]: Strategy Leadership_AI & Data_Strategy Senior Manager
+                        - generic [ref=e514]: Often replies in 6 days
+                      - generic [ref=e515]:
+                        - generic [ref=e517]:
+                          - generic [ref=e519]: Accenture
+                          - generic [ref=e520]:
+                            - text: Detroit, MI 48226
+                            - generic [ref=e521]: (Downtown area)
+                          - generic [ref=e522]:
+                            - img [ref=e523]
+                            - generic [ref=e525]: Campus Martius
+                        - list [ref=e527]:
+                          - listitem [ref=e528]:
+                            - generic [ref=e531]: $122,700 - $317,200 a year
+                          - listitem [ref=e532]:
+                            - generic [ref=e535]: Full-time
+                          - listitem [ref=e536]:
+                            - generic [ref=e539]: 401(k)
+                          - listitem [ref=e540]:
+                            - generic [ref=e543]: Health insurance
+                          - listitem [ref=e544]:
+                            - generic [ref=e547]: Paid time off
+                          - listitem [ref=e548]:
+                            - generic [ref=e551]: Vision insurance
+                          - listitem [ref=e552]:
+                            - generic [ref=e555]: Dental insurance
+                          - listitem [ref=e556]:
+                            - generic [ref=e559]: Disability insurance
+                      - button "Save job Toggle" [ref=e561] [cursor=pointer]:
+                        - img [ref=e562]
+                    - generic [ref=e564]:
+                      - list [ref=e566]:
+                        - listitem [ref=e567]: Experience with decision intelligence and decision science methods, techniques, and tools.
+                        - listitem [ref=e568]: This role is ideal for someone who thrives at the intersection of…
+                      - list [ref=e572]:
+                        - listitem [ref=e573]:
+                          - generic [ref=e574]:
+                            - text: View all
+                            - link "Accenture jobs in Detroit, MI" [ref=e575] [cursor=pointer]:
+                              - /url: /q-accenture-l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Detroit jobs" [ref=e576] [cursor=pointer]:
+                              - /url: /l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Data Manager jobs in Detroit, MI" [ref=e577] [cursor=pointer]:
+                              - /url: /q-data-manager-l-detroit,-mi-jobs.html
+                        - listitem [ref=e578]:
+                          - generic [ref=e579]:
+                            - text: "Salary Search:"
+                            - link "Strategy Leadership_AI & Data_Strategy Senior Manager salaries in Detroit, MI" [ref=e580] [cursor=pointer]:
+                              - /url: /career/data-manager/salaries/Detroit--MI?campaignid=serp-more&fromjk=d449837b55c16ad0&from=serp-more
+                        - listitem [ref=e581]:
+                          - generic [ref=e582]:
+                            - text: See popular
+                            - link "questions & answers about Accenture" [ref=e583] [cursor=pointer]:
+                              - /url: /cmp/Accenture/faq
+              - listitem [ref=e585]:
+                - generic [ref=e587]:
+                  - generic:
+                    - generic [ref=e590]:
+                      - generic [ref=e591]:
+                        - heading "full details of Strategy Leadership_AI & Data_Strategy Associate Director" [level=2] [ref=e592]:
+                          - button "full details of Strategy Leadership_AI & Data_Strategy Associate Director" [ref=e593] [cursor=pointer]: Strategy Leadership_AI & Data_Strategy Associate Director
+                        - generic [ref=e598]: Often replies in 6 days
+                      - generic [ref=e599]:
+                        - generic [ref=e601]:
+                          - generic [ref=e603]: Accenture
+                          - generic [ref=e604]:
+                            - text: Detroit, MI 48226
+                            - generic [ref=e605]: (Downtown area)
+                          - generic [ref=e606]:
+                            - img [ref=e607]
+                            - generic [ref=e609]: Campus Martius
+                        - list [ref=e611]:
+                          - listitem [ref=e612]:
+                            - generic [ref=e615]: $150,900 - $387,800 a year
+                          - listitem [ref=e616]:
+                            - generic [ref=e619]: Full-time
+                          - listitem [ref=e620]:
+                            - generic [ref=e623]: 401(k)
+                          - listitem [ref=e624]:
+                            - generic [ref=e627]: Health insurance
+                          - listitem [ref=e628]:
+                            - generic [ref=e631]: Paid time off
+                          - listitem [ref=e632]:
+                            - generic [ref=e635]: Vision insurance
+                          - listitem [ref=e636]:
+                            - generic [ref=e639]: Dental insurance
+                          - listitem [ref=e640]:
+                            - generic [ref=e643]: Disability insurance
+                      - button "Save job Toggle" [ref=e645] [cursor=pointer]:
+                        - img [ref=e646]
+                    - generic [ref=e648]:
+                      - list [ref=e650]:
+                        - listitem [ref=e651]: Experience with decision intelligence and decision science methods, techniques, and tools.
+                        - listitem [ref=e652]: This is a market-facing, high-impact leadership position with direct…
+                      - list [ref=e656]:
+                        - listitem [ref=e657]:
+                          - generic [ref=e658]:
+                            - text: View all
+                            - link "Accenture jobs in Detroit, MI" [ref=e659] [cursor=pointer]:
+                              - /url: /q-accenture-l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Detroit jobs" [ref=e660] [cursor=pointer]:
+                              - /url: /l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Associate Director jobs in Detroit, MI" [ref=e661] [cursor=pointer]:
+                              - /url: /q-associate-director-l-detroit,-mi-jobs.html
+                        - listitem [ref=e662]:
+                          - generic [ref=e663]:
+                            - text: "Salary Search:"
+                            - link "Strategy Leadership_AI & Data_Strategy Associate Director salaries in Detroit, MI" [ref=e664] [cursor=pointer]:
+                              - /url: /career/associate-director/salaries/Detroit--MI?campaignid=serp-more&fromjk=0a86cb2327bfff09&from=serp-more
+                        - listitem [ref=e665]:
+                          - generic [ref=e666]:
+                            - text: See popular
+                            - link "questions & answers about Accenture" [ref=e667] [cursor=pointer]:
+                              - /url: /cmp/Accenture/faq
+              - listitem
+              - listitem [ref=e669]:
+                - generic [ref=e671]:
+                  - generic:
+                    - generic [ref=e674]:
+                      - generic [ref=e675]:
+                        - heading "full details of Palantir Forward Deployed Senior Engineer" [level=2] [ref=e676]:
+                          - button "full details of Palantir Forward Deployed Senior Engineer" [ref=e677] [cursor=pointer]: Palantir Forward Deployed Senior Engineer
+                        - generic [ref=e682]: Often replies in 6 days
+                      - generic [ref=e683]:
+                        - generic [ref=e685]:
+                          - generic [ref=e687]: Accenture
+                          - generic [ref=e688]: Hybrid work in Detroit, MI 48226
+                          - generic [ref=e689]:
+                            - img [ref=e690]
+                            - generic [ref=e692]: Campus Martius
+                        - list [ref=e694]:
+                          - listitem [ref=e695]:
+                            - generic [ref=e698]: $87,400 - $305,000 a year
+                          - listitem [ref=e699]:
+                            - generic [ref=e702]: Full-time
+                          - listitem [ref=e703]:
+                            - generic [ref=e706]: 401(k)
+                          - listitem [ref=e707]:
+                            - generic [ref=e710]: Health insurance
+                          - listitem [ref=e711]:
+                            - generic [ref=e714]: Paid time off
+                          - listitem [ref=e715]:
+                            - generic [ref=e718]: Vision insurance
+                          - listitem [ref=e719]:
+                            - generic [ref=e722]: Dental insurance
+                          - listitem [ref=e723]:
+                            - generic [ref=e726]: Disability insurance
+                      - button "Save job Toggle" [ref=e728] [cursor=pointer]:
+                        - img [ref=e729]
+                    - generic [ref=e731]:
+                      - list [ref=e733]:
+                        - listitem [ref=e734]: You will work as part of a small team of engineers, domain experts, and other Deployment Strategists to turn a client’s vision into reality by deploying…
+                      - list [ref=e738]:
+                        - listitem [ref=e739]:
+                          - generic [ref=e740]:
+                            - text: View all
+                            - link "Accenture jobs in Detroit, MI" [ref=e741] [cursor=pointer]:
+                              - /url: /q-accenture-l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Detroit jobs" [ref=e742] [cursor=pointer]:
+                              - /url: /l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Senior Engineer jobs in Detroit, MI" [ref=e743] [cursor=pointer]:
+                              - /url: /q-senior-engineer-l-detroit,-mi-jobs.html
+                        - listitem [ref=e744]:
+                          - generic [ref=e745]:
+                            - text: "Salary Search:"
+                            - link "Palantir Forward Deployed Senior Engineer salaries in Detroit, MI" [ref=e746] [cursor=pointer]:
+                              - /url: /career/senior-engineer/salaries/Detroit--MI?campaignid=serp-more&fromjk=7269447808883b0a&from=serp-more
+                        - listitem [ref=e747]:
+                          - generic [ref=e748]:
+                            - text: See popular
+                            - link "questions & answers about Accenture" [ref=e749] [cursor=pointer]:
+                              - /url: /cmp/Accenture/faq
+              - listitem [ref=e751]:
+                - generic [ref=e753]:
+                  - generic:
+                    - generic [ref=e756]:
+                      - heading "full details of Technical Product Manager - Safety Compliance" [level=2] [ref=e758]:
+                        - button "full details of Technical Product Manager - Safety Compliance" [ref=e759] [cursor=pointer]: Technical Product Manager - Safety Compliance
+                      - generic [ref=e760]:
+                        - generic [ref=e762]:
+                          - generic [ref=e764]: Ford Motor Company
+                          - generic [ref=e765]: Hybrid work in Dearborn, MI
+                        - list [ref=e767]:
+                          - listitem [ref=e768]:
+                            - generic [ref=e771]: $132,800 - $250,800 a year
+                          - listitem [ref=e772]:
+                            - generic [ref=e775]: Full-time
+                          - listitem [ref=e776]:
+                            - generic [ref=e779]: Tuition reimbursement
+                          - listitem [ref=e780]:
+                            - generic [ref=e783]: Paid parental leave
+                          - listitem [ref=e784]:
+                            - generic [ref=e787]: Prescription drug insurance
+                          - listitem [ref=e788]:
+                            - generic [ref=e791]: Parental leave
+                          - listitem [ref=e792]:
+                            - generic [ref=e795]: Health insurance
+                          - listitem [ref=e796]:
+                            - generic [ref=e799]: Paid time off
+                      - button "Save job Toggle" [ref=e801] [cursor=pointer]:
+                        - img [ref=e802]
+                    - generic [ref=e804]:
+                      - list [ref=e806]:
+                        - listitem [ref=e807]: Regulatory agencies frequently issue mandates, orders, or consent decrees that impose significant and often time-bound obligations, impacting multiple domains…
+                      - list [ref=e811]:
+                        - listitem [ref=e812]:
+                          - generic [ref=e813]:
+                            - text: View all
+                            - link "Ford Motor Company jobs in Dearborn, MI" [ref=e814] [cursor=pointer]:
+                              - /url: /q-ford-motor-company-l-dearborn,-mi-jobs.html
+                            - text: "-"
+                            - link "Dearborn jobs" [ref=e815] [cursor=pointer]:
+                              - /url: /l-dearborn,-mi-jobs.html
+                            - text: "-"
+                            - link "Technical Product Manager jobs in Dearborn, MI" [ref=e816] [cursor=pointer]:
+                              - /url: /q-technical-product-manager-l-dearborn,-mi-jobs.html
+                        - listitem [ref=e817]:
+                          - generic [ref=e818]:
+                            - text: "Salary Search:"
+                            - link "Technical Product Manager - Safety Compliance salaries in Dearborn, MI" [ref=e819] [cursor=pointer]:
+                              - /url: /career/technical-product-manager/salaries/Dearborn--MI?campaignid=serp-more&fromjk=ab5a9045a790d52a&from=serp-more
+                        - listitem [ref=e820]:
+                          - generic [ref=e821]:
+                            - text: See popular
+                            - link "questions & answers about Ford Motor Company" [ref=e822] [cursor=pointer]:
+                              - /url: /cmp/Ford-Motor-Company/faq
+              - listitem [ref=e824]:
+                - generic [ref=e826]:
+                  - generic:
+                    - generic [ref=e829]:
+                      - generic [ref=e830]:
+                        - heading "full details of AI Governance Manager" [level=2] [ref=e831]:
+                          - button "full details of AI Governance Manager" [ref=e832] [cursor=pointer]: AI Governance Manager
+                        - generic [ref=e837]: Often replies in 1 day
+                      - generic [ref=e838]:
+                        - generic [ref=e840]:
+                          - generic [ref=e842]: PRICE WATERHOUSE COOPERS
+                          - generic [ref=e843]:
+                            - text: Detroit, MI 48226
+                            - generic [ref=e844]: (Downtown area)
+                          - generic [ref=e845]:
+                            - img [ref=e846]
+                            - generic [ref=e848]: Congress St
+                        - list [ref=e850]:
+                          - listitem [ref=e851]:
+                            - generic [ref=e854]: $99,000 - $297,000 a year
+                          - listitem [ref=e855]:
+                            - generic [ref=e858]: 401(k)
+                          - listitem [ref=e859]:
+                            - generic [ref=e862]: Health insurance
+                          - listitem [ref=e863]:
+                            - generic [ref=e866]: Vision insurance
+                          - listitem [ref=e867]:
+                            - generic [ref=e870]: Dental insurance
+                          - listitem [ref=e871]:
+                            - generic [ref=e874]: Paid holidays
+                      - button "Save job Toggle" [ref=e876] [cursor=pointer]:
+                        - img [ref=e877]
+                    - generic [ref=e879]:
+                      - list [ref=e881]:
+                        - listitem [ref=e882]: They evaluate compliance with regulations including assessing governance and risk management processes and related controls.
+                        - listitem [ref=e883]: At least 5 years of experience.
+                      - list [ref=e887]:
+                        - listitem [ref=e888]:
+                          - generic [ref=e889]:
+                            - text: View all
+                            - link "PRICE WATERHOUSE COOPERS jobs in Detroit, MI" [ref=e890] [cursor=pointer]:
+                              - /url: /q-price-waterhouse-coopers-l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Detroit jobs" [ref=e891] [cursor=pointer]:
+                              - /url: /l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Governance Manager jobs in Detroit, MI" [ref=e892] [cursor=pointer]:
+                              - /url: /q-governance-manager-l-detroit,-mi-jobs.html
+                        - listitem [ref=e893]:
+                          - generic [ref=e894]:
+                            - text: "Salary Search:"
+                            - link "AI Governance Manager salaries in Detroit, MI" [ref=e895] [cursor=pointer]:
+                              - /url: /career/governance-manager/salaries/Detroit--MI?campaignid=serp-more&fromjk=3d6db2befee73b74&from=serp-more
+                        - listitem [ref=e896]:
+                          - generic [ref=e897]:
+                            - text: See popular
+                            - link "questions & answers about PRICE WATERHOUSE COOPERS" [ref=e898] [cursor=pointer]:
+                              - /url: /cmp/Pwc/faq
+              - listitem [ref=e900]:
+                - generic [ref=e902]:
+                  - generic:
+                    - generic [ref=e905]:
+                      - heading "full details of Deloitte Cyber Forward Deployed Engineer/Manager" [level=2] [ref=e907]:
+                        - button "full details of Deloitte Cyber Forward Deployed Engineer/Manager" [ref=e908] [cursor=pointer]: Deloitte Cyber Forward Deployed Engineer/Manager
+                      - generic [ref=e909]:
+                        - generic [ref=e911]:
+                          - generic [ref=e913]: Deloitte
+                          - generic [ref=e914]:
+                            - text: Detroit, MI 48226
+                            - generic [ref=e915]: (Downtown area)
+                          - generic [ref=e916]:
+                            - img [ref=e917]
+                            - generic [ref=e919]: Campus Martius
+                        - list [ref=e921]:
+                          - listitem [ref=e922]:
+                            - generic [ref=e925]: $130,800 - $241,000 a year
+                          - listitem [ref=e926]:
+                            - generic [ref=e929]: Full-time
+                      - button "Save job Toggle" [ref=e931] [cursor=pointer]:
+                        - img [ref=e932]
+                    - generic [ref=e934]:
+                      - list [ref=e936]:
+                        - listitem [ref=e937]: You will lead teams on delivering high-quality solutions while playing a key role in deal shaping, scaling delivery practices, and enabling long-term client and…
+                      - list [ref=e941]:
+                        - listitem [ref=e942]:
+                          - generic [ref=e943]:
+                            - text: View all
+                            - link "Deloitte jobs in Detroit, MI" [ref=e944] [cursor=pointer]:
+                              - /url: /q-deloitte-l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Detroit jobs" [ref=e945] [cursor=pointer]:
+                              - /url: /l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Deployment Manager jobs in Detroit, MI" [ref=e946] [cursor=pointer]:
+                              - /url: /q-deployment-manager-l-detroit,-mi-jobs.html
+                        - listitem [ref=e947]:
+                          - generic [ref=e948]:
+                            - text: "Salary Search:"
+                            - link "Deloitte Cyber Forward Deployed Engineer/Manager salaries in Detroit, MI" [ref=e949] [cursor=pointer]:
+                              - /url: /career/deployment-manager/salaries/Detroit--MI?campaignid=serp-more&fromjk=b075da05c5772818&from=serp-more
+                        - listitem [ref=e950]:
+                          - generic [ref=e951]:
+                            - text: See popular
+                            - link "questions & answers about Deloitte" [ref=e952] [cursor=pointer]:
+                              - /url: /cmp/Deloitte/faq
+              - listitem [ref=e954]:
+                - generic [ref=e956]:
+                  - generic:
+                    - generic [ref=e959]:
+                      - heading "full details of Engineering Managed Services Delivery Manager" [level=2] [ref=e961]:
+                        - button "full details of Engineering Managed Services Delivery Manager" [ref=e962] [cursor=pointer]: Engineering Managed Services Delivery Manager
+                      - generic [ref=e963]:
+                        - generic [ref=e965]:
+                          - generic [ref=e967]: Deloitte
+                          - generic [ref=e968]:
+                            - text: Detroit, MI 48226
+                            - generic [ref=e969]: (Downtown area)
+                          - generic [ref=e970]:
+                            - img [ref=e971]
+                            - generic [ref=e973]: Campus Martius
+                        - list [ref=e975]:
+                          - listitem [ref=e976]:
+                            - generic [ref=e979]: $130,800 - $241,000 a year
+                          - listitem [ref=e980]:
+                            - generic [ref=e983]: Full-time
+                      - button "Save job Toggle" [ref=e985] [cursor=pointer]:
+                        - img [ref=e986]
+                    - generic [ref=e988]:
+                      - list [ref=e990]:
+                        - listitem [ref=e991]: You'll work alongside talented professionals reimagining and re-engineering operations and processes that are critical to businesses.
+                      - list [ref=e995]:
+                        - listitem [ref=e996]:
+                          - generic [ref=e997]:
+                            - text: View all
+                            - link "Deloitte jobs in Detroit, MI" [ref=e998] [cursor=pointer]:
+                              - /url: /q-deloitte-l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Detroit jobs" [ref=e999] [cursor=pointer]:
+                              - /url: /l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Engineering Manager jobs in Detroit, MI" [ref=e1000] [cursor=pointer]:
+                              - /url: /q-engineering-manager-l-detroit,-mi-jobs.html
+                        - listitem [ref=e1001]:
+                          - generic [ref=e1002]:
+                            - text: "Salary Search:"
+                            - link "Engineering Managed Services Delivery Manager salaries in Detroit, MI" [ref=e1003] [cursor=pointer]:
+                              - /url: /career/engineering-manager/salaries/Detroit--MI?campaignid=serp-more&fromjk=659b6081f462d1f6&from=serp-more
+                        - listitem [ref=e1004]:
+                          - generic [ref=e1005]:
+                            - text: See popular
+                            - link "questions & answers about Deloitte" [ref=e1006] [cursor=pointer]:
+                              - /url: /cmp/Deloitte/faq
+              - listitem
+            - navigation "pagination" [ref=e1008]:
+              - list [ref=e1009]:
+                - listitem [ref=e1010]:
+                  - link "1" [ref=e1011] [cursor=pointer]:
+                    - /url: "#"
+                - listitem [ref=e1012]:
+                  - link "2" [ref=e1013] [cursor=pointer]:
+                    - /url: /jobs?q=artificial+intelligence&l=Detroit%2C+MI&radius=25&start=10
+                - listitem [ref=e1014]:
+                  - link "3" [ref=e1015] [cursor=pointer]:
+                    - /url: /jobs?q=artificial+intelligence&l=Detroit%2C+MI&radius=25&start=20
+                - listitem [ref=e1016]:
+                  - link "4" [ref=e1017] [cursor=pointer]:
+                    - /url: /jobs?q=artificial+intelligence&l=Detroit%2C+MI&radius=25&start=30
+                - listitem [ref=e1018]:
+                  - link "5" [ref=e1019] [cursor=pointer]:
+                    - /url: /jobs?q=artificial+intelligence&l=Detroit%2C+MI&radius=25&start=40
+                - listitem [ref=e1020]:
+                  - link "Next Page" [ref=e1021] [cursor=pointer]:
+                    - /url: /jobs?q=artificial+intelligence&l=Detroit%2C+MI&radius=25&start=10
+                    - img [ref=e1022]
+            - generic [ref=e1028]:
+              - generic [ref=e1029]:
+                - generic [ref=e1031]:
+                  - text: Get email updates for the latest
+                  - strong [ref=e1032]: artificial intelligence
+                  - text: jobs in
+                  - strong [ref=e1033]: Detroit, MI
+                - generic [ref=e1034] [cursor=pointer]:
+                  - switch [ref=e1035]
+                  - img [ref=e1038]
+              - paragraph [ref=e1041]:
+                - text: By creating a job alert, you agree to our
+                - link "Terms (opens in a new tab)" [ref=e1042] [cursor=pointer]:
+                  - /url: /legal?hl=en
+                  - text: Terms
+                  - img [ref=e1043]
+                - text: . You can change your consent settings at any time by unsubscribing or as detailed in our terms.
+            - generic [ref=e1046]:
+              - heading "People also searched:" [level=3] [ref=e1047]
+              - list [ref=e1048]:
+                - listitem [ref=e1049]:
+                  - link "machine learning" [ref=e1050] [cursor=pointer]:
+                    - /url: /q-machine-learning-l-detroit,-mi-jobs.html
+                    - generic [ref=e1052]: machine learning
+                - listitem [ref=e1053]:
+                  - link "machine learning engineer" [ref=e1054] [cursor=pointer]:
+                    - /url: /q-machine-learning-engineer-l-detroit,-mi-jobs.html
+                    - generic [ref=e1056]: machine learning engineer
+                - listitem [ref=e1057]:
+                  - link "data scientist" [ref=e1058] [cursor=pointer]:
+                    - /url: /q-data-scientist-l-detroit,-mi-jobs.html
+                    - generic [ref=e1060]: data scientist
+                - listitem [ref=e1061]:
+                  - link "data science" [ref=e1062] [cursor=pointer]:
+                    - /url: /q-data-science-l-detroit,-mi-jobs.html
+                    - generic [ref=e1064]: data science
+                - listitem [ref=e1065]:
+                  - link "cyber security" [ref=e1066] [cursor=pointer]:
+                    - /url: /q-cyber-security-l-detroit,-mi-jobs.html
+                    - generic [ref=e1068]: cyber security
+                - listitem [ref=e1069]:
+                  - link "deep learning" [ref=e1070] [cursor=pointer]:
+                    - /url: /q-deep-learning-l-detroit,-mi-jobs.html
+                    - generic [ref=e1072]: deep learning
+                - listitem [ref=e1073]:
+                  - link "software engineer" [ref=e1074] [cursor=pointer]:
+                    - /url: /q-software-engineer-l-detroit,-mi-jobs.html
+                    - generic [ref=e1076]: software engineer
+                - listitem [ref=e1077]:
+                  - link "python" [ref=e1078] [cursor=pointer]:
+                    - /url: /q-python-l-detroit,-mi-jobs.html
+                    - generic [ref=e1080]: python
+                - listitem [ref=e1081]:
+                  - link "computer science" [ref=e1082] [cursor=pointer]:
+                    - /url: /q-computer-science-l-detroit,-mi-jobs.html
+                    - generic [ref=e1084]: computer science
+                - listitem [ref=e1085]:
+                  - link "data analyst" [ref=e1086] [cursor=pointer]:
+                    - /url: /q-data-analyst-l-detroit,-mi-jobs.html
+                    - generic [ref=e1088]: data analyst
+            - generic [ref=e1089]:
+              - heading "Resume Resources:" [level=2] [ref=e1090]
+              - list [ref=e1091]:
+                - listitem [ref=e1092]:
+                  - link "Resume Samples" [ref=e1093] [cursor=pointer]:
+                    - /url: https://www.indeed.com/career-advice/resume-samples?from=jobsearch_footer
+                - text: "-"
+                - listitem [ref=e1094]:
+                  - link "Resume Templates" [ref=e1095] [cursor=pointer]:
+                    - /url: https://www.indeed.com/profile/resume-templates?from=jobsearch_footer
+            - generic [ref=e1096]:
+              - heading "Career Resources:" [level=2] [ref=e1097]
+              - list [ref=e1098]:
+                - listitem [ref=e1099]:
+                  - link "Career Explorer" [ref=e1100] [cursor=pointer]:
+                    - /url: /career/salaries?from=jobsearch_footer
+                - text: "-"
+                - listitem [ref=e1101]:
+                  - link "Explore High Paying Jobs" [ref=e1102] [cursor=pointer]:
+                    - /url: /explorer/
+            - generic [ref=e1103]:
+              - heading "Employer Resources:" [level=2] [ref=e1104]
+              - list [ref=e1105]:
+                - listitem [ref=e1106]:
+                  - link "How to Write a Job Description" [ref=e1107] [cursor=pointer]:
+                    - /url: /hire/how-to-write-a-job-description?from=jobsearch_footer
+                - text: "-"
+                - listitem [ref=e1108]:
+                  - link "How to Hire Employees" [ref=e1109] [cursor=pointer]:
+                    - /url: /hire/how-to-hire?from=jobsearch_footer
+          - generic "Job Post Details" [ref=e1111]:
+            - button "Return to Search Result" [ref=e1112]
+            - heading "Job Post Details" [level=2] [ref=e1113]
+            - generic [ref=e1117]:
+              - generic [ref=e1119]:
+                - generic [ref=e1120]:
+                  - img "Deloitte logo" [ref=e1121]
+                  - img "Deloitte logo" [ref=e1122]
+                - generic [ref=e1123]:
+                  - heading "HPC Solution Architect - AI Infrastructure(S2S) - job post" [level=2] [ref=e1125]:
+                    - generic [ref=e1126]:
+                      - text: HPC Solution Architect - AI Infrastructure(S2S)
+                      - generic [ref=e1127]: "- job post"
+                  - generic [ref=e1131]:
+                    - generic [ref=e1132]:
+                      - link "Deloitte (opens in a new tab)" [ref=e1135] [cursor=pointer]:
+                        - /url: https://www.indeed.com/cmp/Deloitte?campaignid=mobvjcmp&from=mobviewjob&tk=1jn5u4i5l20au000&fromjk=c1984aaaa4e5b1ee
+                        - text: Deloitte
+                        - img [ref=e1136]
+                      - generic [ref=e1138]:
+                        - generic [ref=e1139]: · 3.9
+                        - generic [ref=e1140]: 3.9 out of 5 stars
+                        - img [ref=e1141]
+                    - generic [ref=e1144]: 1001 Woodward Ave Ste 700, Detroit, MI 48226
+                - generic [ref=e1147]:
+                  - generic [ref=e1148]: $130,800 - $241,000 a year
+                  - generic [ref=e1149]: "- Full-time"
+                - generic [ref=e1151]:
+                  - generic [ref=e1152]: You must create an Indeed account before continuing to the company website to apply
+                  - button "Apply on company site (opens in a new tab)" [ref=e1158] [cursor=pointer]:
+                    - generic [ref=e1159]: Apply on company site
+                    - img [ref=e1160]
+                  - button "Save job" [ref=e1165] [cursor=pointer]:
+                    - img "save-icon" [ref=e1166]
+                  - button "Share Job" [ref=e1168] [cursor=pointer]
+              - generic [ref=e1171]:
+                - generic [ref=e1172]:
+                  - generic [ref=e1178]:
+                    - generic [ref=e1179]:
+                      - generic [ref=e1180]:
+                        - heading "Profile insights" [level=2] [ref=e1181]
+                        - text: Find out how your skills align with the job description
+                      - group "Skills" [ref=e1183]:
+                        - img [ref=e1184]
+                        - generic [ref=e1186]:
+                          - heading "Skills" [level=3] [ref=e1187]
+                          - group "Do you have experience in Technical solutions implementation?" [ref=e1188]:
+                            - generic [ref=e1190]:
+                              - text: Do you have experience in
+                              - strong [ref=e1191]: Technical solutions implementation
+                              - text: "?"
+                            - generic [ref=e1192]:
+                              - button "Yes" [ref=e1193] [cursor=pointer]:
+                                - generic [ref=e1194]: "Yes"
+                              - button "No" [ref=e1195] [cursor=pointer]:
+                                - generic [ref=e1196]: "No"
+                    - separator [ref=e1197]:
+                      - generic [ref=e1198]: "&nbsp;"
+                  - generic [ref=e1204]:
+                    - generic [ref=e1205]:
+                      - heading "Job details" [level=2] [ref=e1207]
+                      - generic [ref=e1208]:
+                        - group "Pay" [ref=e1209]:
+                          - img [ref=e1210]
+                          - generic [ref=e1212]:
+                            - heading "Pay" [level=3] [ref=e1213]
+                            - list [ref=e1215]:
+                              - listitem [ref=e1216]:
+                                - generic [ref=e1221]: $130,800 - $241,000 a year
+                        - group "Job type" [ref=e1222]:
+                          - img [ref=e1223]
+                          - generic [ref=e1226]:
+                            - heading "Job type" [level=3] [ref=e1227]
+                            - list [ref=e1229]:
+                              - listitem [ref=e1230]:
+                                - generic [ref=e1235]: Full-time
+                    - separator [ref=e1236]:
+                      - generic [ref=e1237]: "&nbsp;"
+                  - heading "Full job description" [level=2] [ref=e1239]
+                  - generic [ref=e1241]:
+                    - text: HPC Solution Architect - AI Infrastructure(S2S)
+                    - text: As a Solution Architect on the Silicon2Service team in Deloitte's AI & Engineering practice, you will design and drive deployment of fully integrated architectures for GPU-accelerated AI factories and high-performance computing infrastructure in close partnership with Deloitte AI specialists and our ecosystem partners. You will shape end-to-end solutions-from discovery and reference architecture mapping through sizing and implementation. You will partner with Sales Executives, AI application specialists, delivery engineering, and managed services to help clients achieve measurable outcomes from private AI assets. You will lead technical solution strategy for pursuits and active opportunities and translate complex client needs into clear, complete solutions and delivery requirements.
+                    - text: Recruiting for this role ends on April 10th.
+                    - text: Work you'll do
+                    - text: "As a Solution Architect on the Silicon2Service team, you will be responsible for:"
+                    - list [ref=e1242]:
+                      - listitem [ref=e1243]: Leading architecture for pursuits and active opportunities, including discovery, requirements, constraints, and target-state design
+                      - listitem [ref=e1244]: Creatively defining reference architectures for on-premises, cloud, and hybrid GPU platforms across compute, network, storage, security, software and operations
+                      - listitem [ref=e1245]: Driving architecture trade-offs and decisions across performance, scalability, reliability, locality, total cost of ownership, time-to-value, and risk
+                      - listitem [ref=e1246]: Owning the technical solution strategy in proposals and RFPs, including architecture narrative, assumptions, dependencies, sizing guidance, and delivery approach
+                      - listitem [ref=e1247]: Facilitating client workshops and technical reviews and translating engineering detail into executive-ready communications
+                      - listitem [ref=e1248]: Architecting complex, innovative technology solutions with a focus on business outcomes, cost of quality, and long-term scalability and sustainability.
+                      - listitem [ref=e1249]: Engaging with C-Suite client leadership during sales and delivery, including leading technical pre-sales discussions, shaping proposals, and supporting the closing of new business opportunities
+                      - listitem [ref=e1250]: Supporting go-to-market strategies, including participation in industry events, conferences, and client briefings
+                    - text: The Team
+                    - text: The Silicon to Service team at Deloitte delivers end-to-end AI factories and advanced technology services that help organizations build, deploy, and operate large-scale, private AI and data platforms. We enable the next phase of enterprise AI adoption through private AI economics with cloud-like ese of use. Join this unique opportunity to work on innovative AI platforms and emerging technologies in the rapidly evolving AI market while solving complex enterprise problems for some of the world's largest organizations.
+                    - text: Qualifications
+                    - text: "Required:"
+                    - list [ref=e1251]:
+                      - listitem [ref=e1252]: 10+ years of experience in infrastructure architecture or engineering for large-scale platforms including design, implementation, operations, and optimization.
+                      - listitem [ref=e1253]: 4+ years designing or delivering GPU-accelerated platforms for AI, ML, or high-performance computing
+                      - listitem [ref=e1254]: 3+ years Linux system administration in production environments
+                      - listitem [ref=e1255]: 3+ years designing or operating distributed compute clusters for AI/HPC in hybrid cloud setups, including multi-GPU topologies, partitioning, scheduler integration, and scalability for edge-to-cloud workloads.
+                      - listitem [ref=e1256]: 2+ years with high-performance networking or storage for AI/HPC
+                      - listitem [ref=e1257]: 2+ years building containerized platforms using Kubernetes or Red Hat OpenShift, including GPU operators/drivers, CUDA container runtime, and cluster lifecycle automation
+                      - listitem [ref=e1258]: 2+ years automating infrastructure as code(IaC) with tools like Terraform and Ansible
+                      - listitem [ref=e1259]: At least 2 end-to-end deployments of reference architectures in the cloud or on-prem, including variants with security controls, network segmentation, operational runbooks, and validation testing
+                      - listitem [ref=e1260]: Experience in pre-sales or sales engineering, including discovery, solution demonstrations, and proposal/RFP contributions
+                      - listitem [ref=e1261]: Ability to travel 50%, on average, based on the work you do and the clients and industries/sectors you serve.
+                      - listitem [ref=e1262]: Limited immigration sponsorship may be available.
+                    - text: "Preferred:"
+                    - list [ref=e1263]:
+                      - listitem [ref=e1264]: 2+ years implementing AI/HPC cluster scheduling (Slurm and Kubernetes), including multi-tenant queues, quotas, and GPU-aware policies
+                      - listitem [ref=e1265]: 2+ years supporting generative AI infrastructure patterns, including multi-node distributed training
+                      - listitem [ref=e1266]: Experience with AI agents and frameworks
+                      - listitem [ref=e1267]: Experience with high-throughput storage for AI/HPC
+                      - listitem [ref=e1268]: Experience executing NVIDIA co-sell motions with OEMS (Dell, HPC, Lenovo), CSPs ( AWS, Azure, Google Cloud), or independent software vendors ( Run:ai, OpenShift, Weights & Biases)
+                    - text: The wage range for this role takes into account the wide range of factors that are considered in making compensation decisions including but not limited to skill sets; experience and training; licensure and certifications; and other business and organizational needs. The disclosed range estimate has not been adjusted for the applicable geographic differential associated with the location at which the position may be filled. At Deloitte, it is not typical for an individual to be hired at or near the top of the range for their role and compensation decisions are dependent on the facts and circumstances of each case. A reasonable estimate of the current range is $130,800 to $241,000.
+                    - text: You may also be eligible to participate in a discretionary annual incentive program, subject to the rules governing the program, whereby an award, if any, depends on various factors, including, without limitation, individual and organizational performance.
+                  - separator [ref=e1269]:
+                    - generic [ref=e1270]: "&nbsp;"
+                - generic [ref=e1271]:
+                  - generic [ref=e1272]:
+                    - heading "Explore other jobs" [level=2] [ref=e1273]
+                    - heading "Discover opportunities beyond Deloitte" [level=2] [ref=e1274]
+                  - separator:
+                    - generic [ref=e1275]: "&nbsp;"
+                - button "Report job" [ref=e1282] [cursor=pointer]: Report job
+            - button "Return to Search Result" [ref=e1284]
+      - contentinfo [ref=e1289]:
+        - generic [ref=e1290]:
+          - list [ref=e1291]:
+            - listitem [ref=e1292]:
+              - link "Hiring Lab" [ref=e1294] [cursor=pointer]:
+                - /url: https://www.hiringlab.org
+            - listitem [ref=e1295]:
+              - link "Career advice" [ref=e1297] [cursor=pointer]:
+                - /url: https://www.indeed.com/career-advice
+            - listitem [ref=e1298]:
+              - link "Browse jobs" [ref=e1300] [cursor=pointer]:
+                - /url: https://www.indeed.com/browsejobs
+            - listitem [ref=e1301]:
+              - link "Browse companies" [ref=e1303] [cursor=pointer]:
+                - /url: https://www.indeed.com/companies/browse-companies
+            - listitem [ref=e1304]:
+              - link "Salaries" [ref=e1306] [cursor=pointer]:
+                - /url: https://www.indeed.com/career/salaries
+            - listitem [ref=e1307]:
+              - link "Indeed Events" [ref=e1309] [cursor=pointer]:
+                - /url: https://www.indeedevents.com/
+            - listitem [ref=e1310]:
+              - link "Work at Indeed" [ref=e1312] [cursor=pointer]:
+                - /url: https://www.indeed.com/cmp/Indeed/about
+            - listitem [ref=e1313]:
+              - link "Countries" [ref=e1315] [cursor=pointer]:
+                - /url: https://www.indeed.com/worldwide
+            - listitem [ref=e1316]:
+              - link "About" [ref=e1318] [cursor=pointer]:
+                - /url: https://www.indeed.com/about
+            - listitem [ref=e1319]:
+              - link "Help" [ref=e1321] [cursor=pointer]:
+                - /url: https://www.indeed.com/help
+            - listitem [ref=e1322]:
+              - link "ESG at Indeed" [ref=e1324] [cursor=pointer]:
+                - /url: https://www.indeed.com/esg?from=gnav-jobsearch--indeedmobile
+          - list [ref=e1325]:
+            - listitem [ref=e1326]: © 2026 Indeed
+            - listitem [ref=e1327]:
+              - link "Your Privacy Choices" [ref=e1329] [cursor=pointer]:
+                - /url: https://www.indeed.com/legal/ccpa-dns?hl=en
+                - text: Your Privacy Choices
+                - img [ref=e1331]
+            - listitem [ref=e1336]:
+              - link "Accessibility at Indeed" [ref=e1338] [cursor=pointer]:
+                - /url: https://www.indeed.com/esg/accessibility?hl=en
+            - listitem [ref=e1339]:
+              - link "Privacy Center and Ad Choices" [ref=e1341] [cursor=pointer]:
+                - /url: https://hrtechprivacy.com/brands/indeed#privacypolicy
+            - listitem [ref=e1342]:
+              - link "Terms" [ref=e1344] [cursor=pointer]:
+                - /url: https://www.indeed.com/legal?hl=en
+          - list:
+            - listitem

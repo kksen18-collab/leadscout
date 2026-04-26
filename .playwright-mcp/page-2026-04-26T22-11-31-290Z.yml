@@ -1,0 +1,270 @@
+- generic [active] [ref=e1]:
+  - generic:
+    - generic:
+      - link "Skip to main content" [ref=e2] [cursor=pointer]
+      - link "Accessibility help" [ref=e3] [cursor=pointer]:
+        - /url: https://support.google.com/websearch/answer/181196?hl=en
+      - link "Accessibility feedback" [ref=e4] [cursor=pointer]
+  - generic [ref=e9]:
+    - search [ref=e10]:
+      - generic [ref=e12]:
+        - link "Go to Google Home" [ref=e14] [cursor=pointer]:
+          - /url: https://www.google.com/webhp?hl=en&sa=X&ved=0ahUKEwjEr9G9xIyUAxU_rSsGHQcdML4QPAgJ
+          - img [ref=e15]
+        - generic [ref=e22]:
+          - generic [ref=e23]:
+            - combobox "Search" [ref=e26]: site:jobs.smartrecruiters.com Data Engineer AI Detroit site:jobs.smartrecruiters.com Data Engineer AI Detroit
+            - generic [ref=e27]:
+              - button "Clear" [ref=e29] [cursor=pointer]:
+                - img [ref=e31]
+              - generic [ref=e34]:
+                - button "Search by voice" [ref=e35] [cursor=pointer]:
+                  - img [ref=e36]
+                - button "Search by image" [ref=e38] [cursor=pointer]:
+                  - img [ref=e39]
+          - button "Search" [ref=e41] [cursor=pointer]:
+            - img [ref=e44]
+    - generic [ref=e46]:
+      - button "Settings" [ref=e48] [cursor=pointer]:
+        - img [ref=e51]
+      - generic [ref=e54]:
+        - button "Google apps" [ref=e56] [cursor=pointer]:
+          - img [ref=e57]
+        - link "Sign in" [ref=e61] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/search%3Fq%3Dsite%253Ajobs.smartrecruiters.com%2BData%2BEngineer%2BAI%2BDetroit&ec=futura_srp_og_si_72236_p
+  - generic [ref=e63]:
+    - navigation [ref=e69]:
+      - generic [ref=e75]:
+        - list [ref=e76]:
+          - listitem [ref=e77]:
+            - link "AI Mode" [ref=e80] [cursor=pointer]:
+              - /url: /search?q=site:jobs.smartrecruiters.com+Data+Engineer+AI+Detroit&sca_esv=f626b95a298d7988&udm=50&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpaEWjvZ2Py1XXV8d8KvlI3ppPEReeCOS7s1VbbZz2TLutTM8bcskdZ5Z5EWAFJPjTghF9mS0qmGrv36U8kfuC6nUPLLDWPuoTmHe0G0B0oij00aFYqcSZfapqMiWddGj1MZt7QqrEbK3k9MNZTnDqTdCFVZEof2DbDKnWtyDgTl3l0vM1ScJGVFD4knuqe3tEn5sRYA&aep=1&ntc=1&sa=X&ved=2ahUKEwjEr9G9xIyUAxU_rSsGHQcdML4Q2J8OegQIDhAI
+              - generic [ref=e83]: AI Mode
+          - listitem [ref=e84]:
+            - link "All" [disabled] [ref=e85]:
+              - generic [ref=e87]: All
+          - listitem [ref=e88]:
+            - link "Images" [ref=e89] [cursor=pointer]:
+              - /url: /search?sca_esv=f626b95a298d7988&udm=2&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpaEWjvZ2Py1XXV8d8KvlI3ppPEReeCOS7s1VbbZz2TLutTM8bcskdZ5Z5EWAFJPjTghF9mS0qmGrv36U8kfuC6nUPLLDWPuoTmHe0G0B0oij00aFYqcSZfapqMiWddGj1MZt7QqrEbK3k9MNZTnDqTdCFVZEof2DbDKnWtyDgTl3l0vM1ScJGVFD4knuqe3tEn5sRYA&q=site:jobs.smartrecruiters.com+Data+Engineer+AI+Detroit&sa=X&ved=2ahUKEwjEr9G9xIyUAxU_rSsGHQcdML4QtKgLegQIFBAB
+              - generic [ref=e91]: Images
+          - listitem [ref=e92]:
+            - link "News" [ref=e93] [cursor=pointer]:
+              - /url: /search?sca_esv=f626b95a298d7988&q=site:jobs.smartrecruiters.com+Data+Engineer+AI+Detroit&tbm=nws&source=lnms&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpaEWjvZ2Py1XXV8d8KvlI3ppPEReeCOS7s1VbbZz2TLutTM8bcskdZ5Z5EWAFJPjTghF9mS0qmGrv36U8kfuC6nUPLLDWPuoTmHe0G0B0oij00aFYqcSZfapqMiWddGj1MZt7QqrEbK3k9MNZTnDqTdCFVZEof2DbDKnWtyDgTl3l0vM1ScJGVFD4knuqe3tEn5sRYA&sa=X&ved=2ahUKEwjEr9G9xIyUAxU_rSsGHQcdML4Q0pQJegQIERAB
+              - generic [ref=e95]: News
+          - listitem [ref=e96]:
+            - link "Videos" [ref=e97] [cursor=pointer]:
+              - /url: /search?sca_esv=f626b95a298d7988&udm=7&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpaEWjvZ2Py1XXV8d8KvlI3ppPEReeCOS7s1VbbZz2TLutTM8bcskdZ5Z5EWAFJPjTghF9mS0qmGrv36U8kfuC6nUPLLDWPuoTmHe0G0B0oij00aFYqcSZfapqMiWddGj1MZt7QqrEbK3k9MNZTnDqTdCFVZEof2DbDKnWtyDgTl3l0vM1ScJGVFD4knuqe3tEn5sRYA&q=site:jobs.smartrecruiters.com+Data+Engineer+AI+Detroit&sa=X&ved=2ahUKEwjEr9G9xIyUAxU_rSsGHQcdML4QtKgLegQIEhAB
+              - generic [ref=e99]: Videos
+          - listitem [ref=e100]:
+            - link "Forums" [ref=e101] [cursor=pointer]:
+              - /url: /search?sca_esv=f626b95a298d7988&udm=18&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpaEWjvZ2Py1XXV8d8KvlI3ppPEReeCOS7s1VbbZz2TLutTM8bcskdZ5Z5EWAFJPjTghF9mS0qmGrv36U8kfuC6nUPLLDWPuoTmHe0G0B0oij00aFYqcSZfapqMiWddGj1MZt7QqrEbK3k9MNZTnDqTdCFVZEof2DbDKnWtyDgTl3l0vM1ScJGVFD4knuqe3tEn5sRYA&q=site:jobs.smartrecruiters.com+Data+Engineer+AI+Detroit&sa=X&ved=2ahUKEwjEr9G9xIyUAxU_rSsGHQcdML4Qs6gLegQIEBAB
+              - generic [ref=e103]: Forums
+          - listitem [ref=e104]:
+            - link "Shopping" [ref=e105] [cursor=pointer]:
+              - /url: /search?sca_esv=f626b95a298d7988&udm=28&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpaEWjvZ2Py1XXV8d8KvlI3ppPEReeCOS7s1VbbZz2TLutTM8bcskdZ5Z5EWAFJPjTghF9mS0qmGrv36U8kfuC6nUPLLDWPuoTmHe0G0B0oij00aFYqcSZfapqMiWddGj1MZt7QqrEbK3k9MNZTnDqTdCFVZEof2DbDKnWtyDgTl3l0vM1ScJGVFD4knuqe3tEn5sRYA&q=site:jobs.smartrecruiters.com+Data+Engineer+AI+Detroit&ved=1t:220175&ictx=111
+              - generic [ref=e107]: Shopping
+          - listitem [ref=e108]:
+            - button "More filters" [ref=e109] [cursor=pointer]:
+              - generic "More filters" [ref=e110]:
+                - generic [ref=e111]:
+                  - generic [ref=e112]: More
+                  - img [ref=e114]
+        - button "Tools" [ref=e117] [cursor=pointer]:
+          - generic [ref=e119]:
+            - generic [ref=e120]: Tools
+            - img [ref=e122]
+    - heading "Search Results" [level=1] [ref=e124]
+    - main [ref=e130]:
+      - generic [ref=e134]:
+        - generic [ref=e137]:
+          - heading "Web results" [level=2] [ref=e138]
+          - generic [ref=e139]:
+            - generic [ref=e142]:
+              - link "Expeditors Data Engineer III/Senior (AI and Gen AI) SmartRecruiters https://jobs.smartrecruiters.com › Expeditors › 7440001..." [ref=e144] [cursor=pointer]:
+                - /url: https://jobs.smartrecruiters.com/Expeditors/744000121504507-data-engineer-iii-senior-ai-and-gen-ai-
+                - heading "Expeditors Data Engineer III/Senior (AI and Gen AI)" [level=3] [ref=e145]
+                - generic [ref=e150]:
+                  - generic [ref=e152]: SmartRecruiters
+                  - generic [ref=e154]: https://jobs.smartrecruiters.com › Expeditors › 7440001...
+              - button "About this result" [ref=e155] [cursor=pointer]:
+                - img [ref=e158]
+            - generic [ref=e162]:
+              - text: We are seeking a highly skilled and hands-on Data Engineer III or Senior Data Engineer to
+              - emphasis [ref=e163]: design, build, and operate enterprise-scale data pipelines
+              - text: ", ..."
+        - generic [ref=e167]:
+          - generic [ref=e170]:
+            - link "Arista Networks Advisory Systems Engineer - Detroit SmartRecruiters https://jobs.smartrecruiters.com › AristaNetworks › 744..." [ref=e172] [cursor=pointer]:
+              - /url: https://jobs.smartrecruiters.com/AristaNetworks/744000119437122-advisory-systems-engineer-detroit
+              - heading "Arista Networks Advisory Systems Engineer - Detroit" [level=3] [ref=e173]
+              - generic [ref=e178]:
+                - generic [ref=e180]: SmartRecruiters
+                - generic [ref=e182]: https://jobs.smartrecruiters.com › AristaNetworks › 744...
+            - button "About this result" [ref=e183] [cursor=pointer]:
+              - img [ref=e186]
+          - generic [ref=e189]:
+            - generic [ref=e190]:
+              - text: Job Description ·
+              - emphasis [ref=e191]: Proactively reach out to the customer
+              - text: to position Arista products in DC, Campus, Routing, AI, CV etc in order to expand account footprint.
+            - link "Read more" [ref=e192] [cursor=pointer]:
+              - /url: https://jobs.smartrecruiters.com/AristaNetworks/744000119437122-advisory-systems-engineer-detroit#:~:text=Job%20Description&text=Proactively%20reach%20out%20to%20the,order%20to%20expand%20account%20footprint.
+        - generic [ref=e196]:
+          - generic [ref=e199]:
+            - link "Arista Networks AI Pursuit Strategic Account Manager SmartRecruiters https://jobs.smartrecruiters.com › AristaNetworks › 744..." [ref=e201] [cursor=pointer]:
+              - /url: https://jobs.smartrecruiters.com/AristaNetworks/744000119901634-ai-pursuit-strategic-account-manager
+              - heading "Arista Networks AI Pursuit Strategic Account Manager" [level=3] [ref=e202]
+              - generic [ref=e207]:
+                - generic [ref=e209]: SmartRecruiters
+                - generic [ref=e211]: https://jobs.smartrecruiters.com › AristaNetworks › 744...
+            - button "About this result" [ref=e212] [cursor=pointer]:
+              - img [ref=e215]
+          - generic [ref=e218]:
+            - generic [ref=e219]:
+              - emphasis [ref=e220]: Arist
+              - text: a Networks is an industry leader in data-driven, client-to-cloud networking for large data center, campus and routing environments.
+            - link "Read more" [ref=e221] [cursor=pointer]:
+              - /url: https://jobs.smartrecruiters.com/AristaNetworks/744000119901634-ai-pursuit-strategic-account-manager#:~:text=Arista%20Networks%20is%20an%20industry,center%2C%20campus%20and%20routing%20environments.
+        - generic [ref=e225]:
+          - generic [ref=e228]:
+            - link "Ample Insight Inc. Business Development Representative (AI) SmartRecruiters https://jobs.smartrecruiters.com › AmpleInsightInc › 74..." [ref=e230] [cursor=pointer]:
+              - /url: https://jobs.smartrecruiters.com/AmpleInsightInc/744000112837027-business-development-representative-ai-
+              - heading "Ample Insight Inc. Business Development Representative (AI)" [level=3] [ref=e231]
+              - generic [ref=e236]:
+                - generic [ref=e238]: SmartRecruiters
+                - generic [ref=e240]: https://jobs.smartrecruiters.com › AmpleInsightInc › 74...
+            - button "About this result" [ref=e241] [cursor=pointer]:
+              - img [ref=e244]
+          - generic [ref=e247]:
+            - generic [ref=e248]:
+              - text: You will join a world-class team of
+              - emphasis [ref=e249]: engineers
+              - text: and
+              - emphasis [ref=e250]: data
+              - text: scientists from Facebook, Uber, Amazon and Google. We are a fast growing consulting firm based in ...
+            - link "Read more" [ref=e251] [cursor=pointer]:
+              - /url: https://jobs.smartrecruiters.com/AmpleInsightInc/744000112837027-business-development-representative-ai-#:~:text=You%20will%20join%20a%20world%2Dclass,their%20engineering%20and%20data%20capabilities.
+        - generic [ref=e255]:
+          - generic [ref=e258]:
+            - link "Sonoma Consulting Inc. Full Stack Engineer SmartRecruiters https://jobs.smartrecruiters.com › SonomaConsultingInc" [ref=e260] [cursor=pointer]:
+              - /url: https://jobs.smartrecruiters.com/SonomaConsultingInc/111548818-full-stack-engineer
+              - heading "Sonoma Consulting Inc. Full Stack Engineer" [level=3] [ref=e261]
+              - generic [ref=e266]:
+                - generic [ref=e268]: SmartRecruiters
+                - generic [ref=e270]: https://jobs.smartrecruiters.com › SonomaConsultingInc
+            - button "About this result" [ref=e271] [cursor=pointer]:
+              - img [ref=e274]
+          - generic [ref=e277]:
+            - text: Halo Group is a premier provider of IT talent. We place technology experts within the teams of the world's leading companies to help them build innovative
+            - link "Read more" [ref=e278] [cursor=pointer]:
+              - /url: https://jobs.smartrecruiters.com/SonomaConsultingInc/111548818-full-stack-engineer#:~:text=Halo%20Group%20is%20a%20premier,to%20help%20them%20build%20innovative
+        - generic [ref=e282]:
+          - generic [ref=e285]:
+            - link "Bosch Group AI and SW Development Engineering Intern SmartRecruiters https://jobs.smartrecruiters.com › BoschGroup › 74400..." [ref=e287] [cursor=pointer]:
+              - /url: https://jobs.smartrecruiters.com/BoschGroup/744000112950702-ai-and-sw-development-engineering-intern-
+              - heading "Bosch Group AI and SW Development Engineering Intern" [level=3] [ref=e288]
+              - generic [ref=e293]:
+                - generic [ref=e295]: SmartRecruiters
+                - generic [ref=e297]: https://jobs.smartrecruiters.com › BoschGroup › 74400...
+            - button "About this result" [ref=e298] [cursor=pointer]:
+              - img [ref=e301]
+          - generic [ref=e304]:
+            - generic [ref=e305]:
+              - emphasis [ref=e306]: Strong academic record with a GPA of 3.0 or higher
+              - text: . Solid understanding of fundamental computer science principles, including data structures, algorithms.
+            - link "Read more" [ref=e307] [cursor=pointer]:
+              - /url: https://jobs.smartrecruiters.com/BoschGroup/744000112950702-ai-and-sw-development-engineering-intern-#:~:text=Strong%20academic%20record%20with%20a,principles%2C%20including%20data%20structures%2C%20algorithms.
+          - generic [ref=e309]:
+            - text: "Missing: Detroit ‎| Show results with:"
+            - link "Detroit" [ref=e310] [cursor=pointer]:
+              - /url: /search?sca_esv=f626b95a298d7988&q=site:jobs.smartrecruiters.com+Data+Engineer+AI+%22Detroit%22&sa=X&ved=2ahUKEwjEr9G9xIyUAxU_rSsGHQcdML4Q5t4CegQINBAB
+        - generic [ref=e314]:
+          - generic [ref=e317]:
+            - link "Solution Consultant – Adaptive ERP (New Business) SmartRecruiters https://jobs.smartrecruiters.com › QADInc › 74400011..." [ref=e319] [cursor=pointer]:
+              - /url: https://jobs.smartrecruiters.com/QADInc/744000118254907-solution-consultant-adaptive-erp-new-business-
+              - heading "Solution Consultant – Adaptive ERP (New Business)" [level=3] [ref=e320]
+              - generic [ref=e325]:
+                - generic [ref=e327]: SmartRecruiters
+                - generic [ref=e329]: https://jobs.smartrecruiters.com › QADInc › 74400011...
+            - button "About this result" [ref=e330] [cursor=pointer]:
+              - img [ref=e333]
+          - generic [ref=e336]:
+            - generic [ref=e337]:
+              - text: "Next-Gen Tech Fluency: Familiarity with Generative"
+              - emphasis [ref=e338]: AI
+              - text: applications and how they are transforming enterprise software and supply chain analytics. Cloud ...
+            - link "Read more" [ref=e339] [cursor=pointer]:
+              - /url: https://jobs.smartrecruiters.com/QADInc/744000118254907-solution-consultant-adaptive-erp-new-business-#:~:text=Next%2DGen%20Tech%20Fluency%3A%20Familiarity%20with,and%20modern%20cloud%20deployment%20methodologies.
+        - generic [ref=e343]:
+          - generic [ref=e346]:
+            - link "Sonoma Consulting Inc. ServiceNow Business Analyst SmartRecruiters https://jobs.smartrecruiters.com › SonomaConsultingInc" [ref=e348] [cursor=pointer]:
+              - /url: https://jobs.smartrecruiters.com/SonomaConsultingInc/743999658911273-servicenow-business-analyst
+              - heading "Sonoma Consulting Inc. ServiceNow Business Analyst" [level=3] [ref=e349]
+              - generic [ref=e354]:
+                - generic [ref=e356]: SmartRecruiters
+                - generic [ref=e358]: https://jobs.smartrecruiters.com › SonomaConsultingInc
+            - button "About this result" [ref=e359] [cursor=pointer]:
+              - img [ref=e362]
+          - generic [ref=e365]:
+            - text: We currently have an immediate need for a seasoned Senior Business Analyst with experience in Project Management with experience working within Service Desk ...
+            - link "Read more" [ref=e366] [cursor=pointer]:
+              - /url: https://jobs.smartrecruiters.com/SonomaConsultingInc/743999658911273-servicenow-business-analyst#:~:text=We%20currently%20have%20an%20immediate,within%20Service%20Desk%20transition%20environments.
+        - generic [ref=e370]:
+          - generic [ref=e373]:
+            - link "Sonoma Consulting Inc. DevOps Developer (Puppet) SmartRecruiters https://jobs.smartrecruiters.com › SonomaConsultingInc" [ref=e375] [cursor=pointer]:
+              - /url: https://jobs.smartrecruiters.com/SonomaConsultingInc/743999651225902-devops-developer-puppet-
+              - heading "Sonoma Consulting Inc. DevOps Developer (Puppet)" [level=3] [ref=e376]
+              - generic [ref=e381]:
+                - generic [ref=e383]: SmartRecruiters
+                - generic [ref=e385]: https://jobs.smartrecruiters.com › SonomaConsultingInc
+            - button "About this result" [ref=e386] [cursor=pointer]:
+              - img [ref=e389]
+          - generic [ref=e392]:
+            - text: Strong experience with automation/configuration management using Puppet, Chef or an equivalent. • Good knowledge with Puppet, Puppet's declarative language to ...
+            - link "Read more" [ref=e393] [cursor=pointer]:
+              - /url: https://jobs.smartrecruiters.com/SonomaConsultingInc/743999651225902-devops-developer-puppet-#:~:text=%E2%80%A2%20Strong%20experience%20with%20automation%2Fconfiguration,Puppet%2C%20Puppet's%20declarative%20language%20to
+        - generic [ref=e397]:
+          - generic [ref=e400]:
+            - link "AECOM Architect I SmartRecruiters https://jobs.smartrecruiters.com › AECOM2 › 7440001..." [ref=e402] [cursor=pointer]:
+              - /url: https://jobs.smartrecruiters.com/AECOM2/744000117990417-architect-i
+              - heading "AECOM Architect I" [level=3] [ref=e403]
+              - generic [ref=e408]:
+                - generic [ref=e410]: SmartRecruiters
+                - generic [ref=e412]: https://jobs.smartrecruiters.com › AECOM2 › 7440001...
+            - button "About this result" [ref=e413] [cursor=pointer]:
+              - img [ref=e416]
+          - generic [ref=e420]:
+            - emphasis [ref=e421]: AECOM is seeking an Architect I to be based in Detroit
+            - text: ", MI. This is an exciting opportunity for an early-career professional to contribute to impactful ..."
+      - generic [ref=e423]:
+        - generic [ref=e424]:
+          - heading "Notices about Filtered Results" [level=2] [ref=e425]
+          - paragraph [ref=e427]:
+            - generic [ref=e428]:
+              - text: In order to show you the most relevant results, we have omitted some entries very similar to the 10 already displayed.
+              - text: If you like, you can
+              - link "repeat the search with the omitted results included" [ref=e429] [cursor=pointer]:
+                - /url: /search?q=site:jobs.smartrecruiters.com+Data+Engineer+AI+Detroit&sca_esv=f626b95a298d7988&filter=0
+              - text: .
+        - navigation
+      - navigation
+    - contentinfo [ref=e430]:
+      - heading "Footer Links" [level=1] [ref=e431]
+      - generic [ref=e435]:
+        - generic [ref=e439]:
+          - button "Rochester, Michigan - From your IP address" [ref=e441] [cursor=pointer]:
+            - generic [ref=e442]: Rochester, Michigan
+            - generic [ref=e444]:
+              - text: "-"
+              - generic [ref=e445]: From your IP address
+          - text: "-"
+          - button "Update location" [ref=e447] [cursor=pointer]: Update location
+        - generic [ref=e450]:
+          - link "Help" [ref=e451] [cursor=pointer]:
+            - /url: https://support.google.com/websearch/?p=ws_results_help&hl=en&fg=1
+          - link "Send feedback" [ref=e452] [cursor=pointer]:
+            - /url: "#"
+          - link "Privacy" [ref=e453] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy?hl=en&fg=1
+          - link "Terms" [ref=e454] [cursor=pointer]:
+            - /url: https://policies.google.com/terms?hl=en&fg=1

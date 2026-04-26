@@ -1,0 +1,440 @@
+- generic [active] [ref=e1]:
+  - generic:
+    - generic:
+      - link "Skip to main content" [ref=e2] [cursor=pointer]
+      - link "Accessibility help" [ref=e3] [cursor=pointer]:
+        - /url: https://support.google.com/websearch/answer/181196?hl=en
+      - link "Accessibility feedback" [ref=e4] [cursor=pointer]
+  - generic [ref=e9]:
+    - search [ref=e10]:
+      - generic [ref=e12]:
+        - link "Go to Google Home" [ref=e14] [cursor=pointer]:
+          - /url: https://www.google.com/webhp?hl=en&sa=X&ved=0ahUKEwi0mtmuyIyUAxVOAHkGHVbvLV0QPAgJ
+          - img [ref=e15]
+        - generic [ref=e22]:
+          - generic [ref=e23]:
+            - combobox "Search" [ref=e26]: entry level business analyst jobs freshers USA entry level business analyst jobs freshers USA
+            - generic [ref=e27]:
+              - button "Clear" [ref=e29] [cursor=pointer]:
+                - img [ref=e31]
+              - generic [ref=e34]:
+                - button "Search by voice" [ref=e35] [cursor=pointer]:
+                  - img [ref=e36]
+                - button "Search by image" [ref=e38] [cursor=pointer]:
+                  - img [ref=e39]
+          - button "Search" [ref=e41] [cursor=pointer]:
+            - img [ref=e44]
+    - generic [ref=e46]:
+      - button "Settings" [ref=e48] [cursor=pointer]:
+        - img [ref=e51]
+      - generic [ref=e54]:
+        - button "Google apps" [ref=e56] [cursor=pointer]:
+          - img [ref=e57]
+        - link "Sign in" [ref=e61] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/search%3Fq%3Dentry%2Blevel%2Bbusiness%2Banalyst%2Bjobs%2Bfreshers%2BUSA&ec=futura_srp_og_si_72236_p
+  - generic [ref=e63]:
+    - navigation [ref=e69]:
+      - generic [ref=e75]:
+        - list [ref=e76]:
+          - listitem [ref=e77]:
+            - link "AI Mode" [ref=e80] [cursor=pointer]:
+              - /url: /search?q=entry+level+business+analyst+jobs+freshers+USA&sca_esv=f626b95a298d7988&udm=50&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpyjlKjHcf0Gfll8GFgal4haNVIint9M7fiHA5ViscyHEGwqMqUbzPfzB9q45l0Wch2_vmfqlkDj70t_PewloF6gOigISkE2xXXqGeFfTAoddfUvSeSc1BQZQy_XN9ucmaH7WG3AxQCvgCHctwpW9vZhvBmqSKqrZcVOkBCtd4TQmXF2L-YgKC6jDlEUPIlm3gi1DS2A&aep=1&ntc=1&sa=X&ved=2ahUKEwi0mtmuyIyUAxVOAHkGHVbvLV0Q2J8OegQIDRAI
+              - generic [ref=e83]: AI Mode
+          - listitem [ref=e84]:
+            - link "All" [disabled] [ref=e85]:
+              - generic [ref=e87]: All
+          - listitem [ref=e88]:
+            - link "Jobs" [ref=e89] [cursor=pointer]:
+              - /url: /search?sca_esv=f626b95a298d7988&udm=8&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpyjlKjHcf0Gfll8GFgal4haNVIint9M7fiHA5ViscyHEGwqMqUbzPfzB9q45l0Wch2_vmfqlkDj70t_PewloF6gOigISkE2xXXqGeFfTAoddfUvSeSc1BQZQy_XN9ucmaH7WG3AxQCvgCHctwpW9vZhvBmqSKqrZcVOkBCtd4TQmXF2L-YgKC6jDlEUPIlm3gi1DS2A&q=entry+level+business+analyst+jobs+freshers+USA&sa=X&ved=2ahUKEwi0mtmuyIyUAxVOAHkGHVbvLV0Qs6gLegQIEhAB
+              - generic [ref=e91]: Jobs
+          - listitem [ref=e92]:
+            - link "Forums" [ref=e93] [cursor=pointer]:
+              - /url: /search?sca_esv=f626b95a298d7988&udm=18&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpyjlKjHcf0Gfll8GFgal4haNVIint9M7fiHA5ViscyHEGwqMqUbzPfzB9q45l0Wch2_vmfqlkDj70t_PewloF6gOigISkE2xXXqGeFfTAoddfUvSeSc1BQZQy_XN9ucmaH7WG3AxQCvgCHctwpW9vZhvBmqSKqrZcVOkBCtd4TQmXF2L-YgKC6jDlEUPIlm3gi1DS2A&q=entry+level+business+analyst+jobs+freshers+USA&sa=X&ved=2ahUKEwi0mtmuyIyUAxVOAHkGHVbvLV0Qs6gLegQIExAB
+              - generic [ref=e95]: Forums
+          - listitem [ref=e96]:
+            - link "News" [ref=e97] [cursor=pointer]:
+              - /url: /search?sca_esv=f626b95a298d7988&q=entry+level+business+analyst+jobs+freshers+USA&tbm=nws&source=lnms&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpyjlKjHcf0Gfll8GFgal4haNVIint9M7fiHA5ViscyHEGwqMqUbzPfzB9q45l0Wch2_vmfqlkDj70t_PewloF6gOigISkE2xXXqGeFfTAoddfUvSeSc1BQZQy_XN9ucmaH7WG3AxQCvgCHctwpW9vZhvBmqSKqrZcVOkBCtd4TQmXF2L-YgKC6jDlEUPIlm3gi1DS2A&sa=X&ved=2ahUKEwi0mtmuyIyUAxVOAHkGHVbvLV0Q0pQJegQIERAB
+              - generic [ref=e99]: News
+          - listitem [ref=e100]:
+            - link "Images" [ref=e101] [cursor=pointer]:
+              - /url: /search?sca_esv=f626b95a298d7988&udm=2&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpyjlKjHcf0Gfll8GFgal4haNVIint9M7fiHA5ViscyHEGwqMqUbzPfzB9q45l0Wch2_vmfqlkDj70t_PewloF6gOigISkE2xXXqGeFfTAoddfUvSeSc1BQZQy_XN9ucmaH7WG3AxQCvgCHctwpW9vZhvBmqSKqrZcVOkBCtd4TQmXF2L-YgKC6jDlEUPIlm3gi1DS2A&q=entry+level+business+analyst+jobs+freshers+USA&sa=X&ved=2ahUKEwi0mtmuyIyUAxVOAHkGHVbvLV0QtKgLegQIDxAB
+              - generic [ref=e103]: Images
+          - listitem [ref=e104]:
+            - link "Shopping" [ref=e105] [cursor=pointer]:
+              - /url: /search?sca_esv=f626b95a298d7988&udm=28&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpyjlKjHcf0Gfll8GFgal4haNVIint9M7fiHA5ViscyHEGwqMqUbzPfzB9q45l0Wch2_vmfqlkDj70t_PewloF6gOigISkE2xXXqGeFfTAoddfUvSeSc1BQZQy_XN9ucmaH7WG3AxQCvgCHctwpW9vZhvBmqSKqrZcVOkBCtd4TQmXF2L-YgKC6jDlEUPIlm3gi1DS2A&q=entry+level+business+analyst+jobs+freshers+USA&ved=1t:220175&ictx=111
+              - generic [ref=e107]: Shopping
+          - listitem [ref=e108]:
+            - button "More filters" [ref=e109] [cursor=pointer]:
+              - generic "More filters" [ref=e110]:
+                - generic [ref=e111]:
+                  - generic [ref=e112]: More
+                  - img [ref=e114]
+        - button "Tools" [ref=e117] [cursor=pointer]:
+          - generic [ref=e119]:
+            - generic [ref=e120]: Tools
+            - img [ref=e122]
+    - navigation [ref=e125]:
+      - navigation [ref=e128]:
+        - list [ref=e135]:
+          - listitem [ref=e136]:
+            - link "Add No degree" [ref=e137] [cursor=pointer]:
+              - /url: /search?sca_esv=f626b95a298d7988&q=entry+level+business+analyst+jobs+freshers+USA+no+degree&uds=ALYpb_ncDc7jTlmw6Mmq7NjuX5c-WSzUguoCJ279d6ww0GTBOBtl5L2UKS60MTpaDJr-lzgpOxHK9yRGWKw_NIh0CDVQDs-Lc44y--cyDTwqL6oF0YrdxeSJ0Tn62ibWKTY0lhSHceyaAbMoeqvK9qsWPWYt5ARO5RP-g7kAx0LLyLw5oIMs5BrE5KK5Puu5LSDYhQj-eD6bTqG7Fw4VnSCxxpR4SOWksw&sa=X&ved=2ahUKEwi0mtmuyIyUAxVOAHkGHVbvLV0QxKsJKAB6BAgVEAE&ictx=0
+              - generic [ref=e139]: No degree
+          - listitem [ref=e140]:
+            - link "Add Remote" [ref=e141] [cursor=pointer]:
+              - /url: /search?sca_esv=f626b95a298d7988&q=entry+level+business+analyst+jobs+freshers+USA+remote&uds=ALYpb_ncDc7jTlmw6Mmq7NjuX5c-J3sv1lfnPvABCMwdVDYvw70Qt67YR5yiI7ABuj1k5trKky0po7Ktpc_VhIB8GE_-6bDzQH77orgJea2pXeayZmHa_0OaINj6R9pKSaZF65H-hJrTt67dGt93Q-BFFCW0IULE811B-kK_n--Zf-t9V8y9jtylySsjiR7Kokhp8v9WH5WK_cGlDlXLAncz72tAfWzvXA&sa=X&ved=2ahUKEwi0mtmuyIyUAxVOAHkGHVbvLV0QxKsJKAF6BAgWEAE&ictx=0
+              - generic [ref=e143]: Remote
+          - listitem [ref=e144]:
+            - listitem [ref=e146]:
+              - button "Job type" [ref=e148] [cursor=pointer]:
+                - generic [ref=e149]:
+                  - generic [ref=e150]: Job type
+                  - img [ref=e153]
+          - listitem [ref=e155]:
+            - listitem [ref=e157]:
+              - button "Date posted" [ref=e159] [cursor=pointer]:
+                - generic [ref=e160]:
+                  - generic [ref=e161]: Date posted
+                  - img [ref=e164]
+    - heading "Search Results" [level=1] [ref=e166]
+    - main [ref=e172]:
+      - generic [ref=e178]:
+        - heading "Results for United States" [level=2] [ref=e179]:
+          - generic [ref=e180]:
+            - text: Results for
+            - text: United States
+        - generic [ref=e182]:
+          - text: ∙
+          - button "Choose area" [ref=e183] [cursor=pointer]
+        - button "How location is used" [ref=e186] [cursor=pointer]:
+          - img [ref=e188]
+      - generic [ref=e193]:
+        - generic [ref=e198]:
+          - generic [ref=e199]:
+            - heading "Jobs" [level=2] [ref=e201]
+            - button "Follow" [ref=e203]:
+              - generic [ref=e205]: Follow
+          - tablist [ref=e207]:
+            - generic [ref=e209]:
+              - tab "Job postings" [selected] [ref=e211] [cursor=pointer]:
+                - generic [ref=e213]: Job postings
+              - tab "Saved jobs" [ref=e214] [cursor=pointer]:
+                - generic [ref=e217]: Saved jobs
+              - tab "Following" [ref=e218] [cursor=pointer]:
+                - generic [ref=e220]: Following
+          - generic [ref=e222]:
+            - generic [ref=e225]:
+              - button "Business Analyst/ Data Analyst - Entry Level Insilico Logix Herndon, VA • via ZipRecruiter Add Business Analyst/ Data Analyst - Entry Level to saves list Share Employment Type Full-time Dental insurance Health insurance" [ref=e229] [cursor=pointer]:
+                - generic [ref=e234]:
+                  - generic [ref=e235]:
+                    - generic [ref=e236]:
+                      - generic [ref=e237]: Business Analyst/ Data Analyst - Entry Level
+                      - generic [ref=e238]: Insilico Logix
+                      - generic [ref=e239]: Herndon, VA • via ZipRecruiter
+                    - generic [ref=e240]:
+                      - button "Add Business Analyst/ Data Analyst - Entry Level to saves list" [ref=e242]:
+                        - img [ref=e246]
+                      - button "Share" [ref=e248]:
+                        - img [ref=e252]
+                  - generic [ref=e254]:
+                    - generic [ref=e255]:
+                      - img [ref=e257]
+                      - generic "Employment Type Full-time" [ref=e259]: Full-time
+                    - generic [ref=e260]:
+                      - img [ref=e262]
+                      - generic [ref=e267]: Dental insurance
+                    - generic [ref=e268]:
+                      - img [ref=e270]
+                      - generic [ref=e273]: Health insurance
+              - button "Entry level Business Analyst SQexpets LLC East Brunswick, NJ • via Smart Recruiters Jobs Add Entry level Business Analyst to saves list Share Employment Type Full-time" [ref=e278] [cursor=pointer]:
+                - generic [ref=e279]:
+                  - generic [ref=e282]: S
+                  - generic [ref=e283]:
+                    - generic [ref=e284]:
+                      - generic [ref=e285]:
+                        - generic [ref=e286]: Entry level Business Analyst
+                        - generic [ref=e287]: SQexpets LLC
+                        - generic [ref=e288]: East Brunswick, NJ • via Smart Recruiters Jobs
+                      - generic [ref=e289]:
+                        - button "Add Entry level Business Analyst to saves list" [ref=e291]:
+                          - img [ref=e295]
+                        - button "Share" [ref=e297]:
+                          - img [ref=e301]
+                    - generic [ref=e304]:
+                      - img [ref=e306]
+                      - generic "Employment Type Full-time" [ref=e308]: Full-time
+              - button "Entry Level Business Analyst at SynergisticIT Fort Wayne, IN SynergisticIT Fort Wayne, IN • via Ppslacademy.com Add Entry Level Business Analyst at SynergisticIT Fort Wayne, IN to saves list Share Posted 23 days ago Employment Type Full-time" [ref=e313] [cursor=pointer]:
+                - generic [ref=e314]:
+                  - generic [ref=e317]: S
+                  - generic [ref=e318]:
+                    - generic [ref=e319]:
+                      - generic [ref=e320]:
+                        - generic [ref=e321]: Entry Level Business Analyst at SynergisticIT Fort Wayne, IN
+                        - generic [ref=e322]: SynergisticIT
+                        - generic [ref=e323]: Fort Wayne, IN • via Ppslacademy.com
+                      - generic [ref=e324]:
+                        - button "Add Entry Level Business Analyst at SynergisticIT Fort Wayne, IN to saves list" [ref=e326]:
+                          - img [ref=e330]
+                        - button "Share" [ref=e332]:
+                          - img [ref=e336]
+                    - generic [ref=e338]:
+                      - generic [ref=e339]:
+                        - img [ref=e341]
+                        - generic "Posted 23 days ago" [ref=e344]: 23 days ago
+                      - generic [ref=e345]:
+                        - img [ref=e347]
+                        - generic "Employment Type Full-time" [ref=e349]: Full-time
+            - link "36 more jobs" [ref=e354] [cursor=pointer]:
+              - /url: /search?q=entry+level+business+analyst+jobs+freshers+USA&sca_esv=f626b95a298d7988&udm=8&sa=X&ved=2ahUKEwi0mtmuyIyUAxVOAHkGHVbvLV0Q3L8LegQIHxAM
+              - separator [ref=e355]
+              - generic [ref=e356]:
+                - generic [ref=e357]: 36 more jobs
+                - img [ref=e359]
+          - generic [ref=e362]:
+            - group [ref=e363]:
+              - button "Feedback" [ref=e364] [cursor=pointer]
+            - link "Learn more" [ref=e365] [cursor=pointer]:
+              - /url: https://support.google.com/websearch/?p=job_search_box&hl=en
+        - generic [ref=e368]:
+          - heading "Web results" [level=2] [ref=e369]
+          - generic [ref=e370]:
+            - generic [ref=e373]:
+              - link "Entry Level Business Analyst Jobs, Employment Indeed https://www.indeed.com › q-entry-level-business-analyst-..." [ref=e375] [cursor=pointer]:
+                - /url: https://www.indeed.com/q-entry-level-business-analyst-jobs.html
+                - heading "Entry Level Business Analyst Jobs, Employment" [level=3] [ref=e376]
+                - generic [ref=e381]:
+                  - generic [ref=e383]: Indeed
+                  - generic [ref=e385]: https://www.indeed.com › q-entry-level-business-analyst-...
+              - button "About this result" [ref=e386] [cursor=pointer]:
+                - img [ref=e389]
+            - generic [ref=e393]:
+              - emphasis [ref=e394]: 2933 Entry Level Business Analyst jobs available on Indeed.com
+              - text: . Apply to Business Analyst, Business Systems Analyst, Operations Analyst and more!
+        - generic [ref=e398]:
+          - generic [ref=e401]:
+            - link "511 Entry Level Business Analyst jobs in United States LinkedIn https://www.linkedin.com › jobs › entry-level-business-a..." [ref=e403] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/entry-level-business-analyst-jobs
+              - heading "511 Entry Level Business Analyst jobs in United States" [level=3] [ref=e404]
+              - generic [ref=e409]:
+                - generic [ref=e411]: LinkedIn
+                - generic [ref=e413]: https://www.linkedin.com › jobs › entry-level-business-a...
+            - button "About this result" [ref=e414] [cursor=pointer]:
+              - img [ref=e417]
+          - generic [ref=e420]:
+            - generic [ref=e421]:
+              - emphasis [ref=e422]: 511 Entry Level Business Analyst Jobs in United States
+              - text: (78 new) ; FNS, Inc. Torrance, CA ; LaSalle Network. Chicago, IL ; ATC. New York, United States ; ATC.
+            - link "Read more" [ref=e423] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/entry-level-business-analyst-jobs#:~:text=511%20Entry%20Level%20Business%20Analyst,in%20United%20States%20(78%20new)&text=FNS%2C%20Inc.,Torrance%2C%20CA&text=LaSalle%20Network,Chicago%2C%20IL&text=ATC,New%20York%2C%20United%20States&text=ATC
+        - generic [ref=e427]:
+          - generic [ref=e430]:
+            - link "Entry Level Business Analyst Jobs (NOW HIRING) ZipRecruiter https://www.ziprecruiter.com › Jobs › Entry-Level-Busi..." [ref=e432] [cursor=pointer]:
+              - /url: https://www.ziprecruiter.com/Jobs/Entry-Level-Business-Analyst
+              - heading "Entry Level Business Analyst Jobs (NOW HIRING)" [level=3] [ref=e433]
+              - generic [ref=e438]:
+                - generic [ref=e440]: ZipRecruiter
+                - generic [ref=e442]: https://www.ziprecruiter.com › Jobs › Entry-Level-Busi...
+            - button "About this result" [ref=e443] [cursor=pointer]:
+              - img [ref=e446]
+          - generic [ref=e449]:
+            - generic [ref=e450]:
+              - text: As of Apr 26, 2026, the
+              - emphasis [ref=e451]: average hourly pay for entry level business analyst in the United States is $38.63
+              - text: ", according to ZipRecruiter salary data."
+            - link "Read more" [ref=e452] [cursor=pointer]:
+              - /url: https://www.ziprecruiter.com/Jobs/Entry-Level-Business-Analyst#:~:text=As%20of%20Apr%2026%2C%202026%2C,according%20to%20ZipRecruiter%20salary%20data.
+        - generic [ref=e456]:
+          - generic [ref=e459]:
+            - link "12826 Entry level business analyst jobs in United States Glassdoor https://www.glassdoor.com › Job › us-entry-level-busin..." [ref=e461] [cursor=pointer]:
+              - /url: https://www.glassdoor.com/Job/us-entry-level-business-analyst-jobs-SRCH_IL.0,2_IN1_KO3,31.htm
+              - heading "12826 Entry level business analyst jobs in United States" [level=3] [ref=e462]
+              - generic [ref=e467]:
+                - generic [ref=e469]: Glassdoor
+                - generic [ref=e471]: https://www.glassdoor.com › Job › us-entry-level-busin...
+            - button "About this result" [ref=e472] [cursor=pointer]:
+              - img [ref=e475]
+          - generic [ref=e479]:
+            - emphasis [ref=e480]: Search Entry level business analyst jobs in United States
+            - text: with company ratings & salaries. 12826 open jobs for Entry level business analyst in US.
+        - generic [ref=e484]:
+          - generic [ref=e487]:
+            - link "entry level business analyst jobs Dice https://www.dice.com › jobs › q-entry+level+business+a..." [ref=e489] [cursor=pointer]:
+              - /url: https://www.dice.com/jobs/q-entry+level+business+analyst-jobs
+              - heading "entry level business analyst jobs" [level=3] [ref=e490]
+              - generic [ref=e495]:
+                - generic [ref=e497]: Dice
+                - generic [ref=e499]: https://www.dice.com › jobs › q-entry+level+business+a...
+            - button "About this result" [ref=e500] [cursor=pointer]:
+              - img [ref=e503]
+          - generic [ref=e506]:
+            - generic [ref=e507]:
+              - text: "Job Title:"
+              - emphasis [ref=e508]: Business Systems Analyst
+              - text: "Work Location: Richardson, TX Duration: 8 month contract with option to extend or hire Education/Experience Required: ..."
+            - link "Read more" [ref=e509] [cursor=pointer]:
+              - /url: https://www.dice.com/jobs/q-entry+level+business+analyst-jobs#:~:text=Easy%20Apply
+        - generic [ref=e513]:
+          - generic [ref=e516]:
+            - link "Jobs in United States | Business analyst Entry level ACCA Careers | jobs https://jobs.accaglobal.com › jobs › entry-level" [ref=e518] [cursor=pointer]:
+              - /url: https://jobs.accaglobal.com/jobs/united-states/business-analyst/entry-level/
+              - heading "Jobs in United States | Business analyst Entry level" [level=3] [ref=e519]
+              - generic [ref=e524]:
+                - generic [ref=e526]: ACCA Careers | jobs
+                - generic [ref=e528]: https://jobs.accaglobal.com › jobs › entry-level
+            - button "About this result" [ref=e529] [cursor=pointer]:
+              - img [ref=e532]
+          - generic [ref=e535]:
+            - generic [ref=e536]:
+              - text: Found 57 Business
+              - emphasis [ref=e537]: analyst, Entry level jobs
+              - text: ; Business Analyst Intern · Boston, Massachusetts, United States; USD 22.50 - 27.00 per hour ; IT Business Analyst ...
+            - link "Read more" [ref=e538] [cursor=pointer]:
+              - /url: https://jobs.accaglobal.com/jobs/united-states/business-analyst/entry-level/#:~:text=Found%2057%20Business%20analyst%2C%20Entry,level%20jobs&text=Business%20Analyst%20Intern&text=Boston%2C%20Massachusetts%2C%20United%20States,22.50%20%2D%2027.00%20per%20hour&text=IT%20Business%20Analyst%20Intern
+        - generic [ref=e542]:
+          - generic [ref=e545]:
+            - link "Remote Entry-level Business Analyst Jobs – Apply Now Remote Rocketship https://www.remoterocketship.com › jobs › entry-level-..." [ref=e547] [cursor=pointer]:
+              - /url: https://www.remoterocketship.com/jobs/entry-level-business-analyst/
+              - heading "Remote Entry-level Business Analyst Jobs – Apply Now" [level=3] [ref=e548]
+              - generic [ref=e553]:
+                - generic [ref=e555]: Remote Rocketship
+                - generic [ref=e557]: https://www.remoterocketship.com › jobs › entry-level-...
+            - button "About this result" [ref=e558] [cursor=pointer]:
+              - img [ref=e561]
+          - generic [ref=e565]:
+            - emphasis [ref=e566]: Search 21 entry-level business analyst remote jobs
+            - text: (no experience required). Apply to flexible positions like strategy analyst, business process analyst.
+        - generic [ref=e570]:
+          - generic [ref=e573]:
+            - link "Business Analyst - Jobs McKinsey & Company https://www.mckinsey.com › careers › search-jobs › bu..." [ref=e575] [cursor=pointer]:
+              - /url: https://www.mckinsey.com/careers/search-jobs/jobs/businessanalyst-15136
+              - heading "Business Analyst - Jobs" [level=3] [ref=e576]
+              - generic [ref=e581]:
+                - generic [ref=e583]: McKinsey & Company
+                - generic [ref=e585]: https://www.mckinsey.com › careers › search-jobs › bu...
+            - button "About this result" [ref=e586] [cursor=pointer]:
+              - img [ref=e589]
+          - generic [ref=e592]:
+            - generic [ref=e593]:
+              - text: As a
+              - emphasis [ref=e594]: business analyst
+              - text: ", you will join a client service team and take ownership of a workstream to solve some of the toughest challenges our clients face."
+            - link "Read more" [ref=e595] [cursor=pointer]:
+              - /url: https://www.mckinsey.com/careers/search-jobs/jobs/businessanalyst-15136#:~:text=As%20a%20business%20analyst%2C%20you,toughest%20challenges%20our%20clients%20face.
+        - generic [ref=e599]:
+          - generic [ref=e602]:
+            - link "Entry Level Business Analyst Jobs Robert Half https://www.roberthalf.com › jobs › all › entry-level busi..." [ref=e604] [cursor=pointer]:
+              - /url: https://www.roberthalf.com/us/en/jobs/all/entry-level%20business%20analyst
+              - heading "Entry Level Business Analyst Jobs" [level=3] [ref=e605]
+              - generic [ref=e610]:
+                - generic [ref=e612]: Robert Half
+                - generic [ref=e614]: https://www.roberthalf.com › jobs › all › entry-level busi...
+            - button "About this result" [ref=e615] [cursor=pointer]:
+              - img [ref=e618]
+          - generic [ref=e622]:
+            - emphasis [ref=e623]: Search and apply to our open Entry Level Business Analyst jobs
+            - text: . Our full-time, freelance and temporary Entry Level Business Analyst roles are updated daily.
+          - generic [ref=e625]:
+            - text: "Missing: freshers ‎| Show results with:"
+            - link "freshers" [ref=e626] [cursor=pointer]:
+              - /url: /search?sca_esv=f626b95a298d7988&q=entry+level+business+analyst+jobs+%22freshers%22+USA&sa=X&ved=2ahUKEwi0mtmuyIyUAxVOAHkGHVbvLV0Q5t4CegQIOxAB
+      - generic [ref=e628]:
+        - generic [ref=e633]:
+          - heading "People also search for" [level=2] [ref=e635]
+          - generic [ref=e637]:
+            - generic [ref=e638]:
+              - link "Entry level business analyst jobs freshers usa without experience" [ref=e642] [cursor=pointer]:
+                - /url: /search?sca_esv=f626b95a298d7988&q=Entry+level+business+analyst+jobs+freshers+usa+without+experience&sa=X&ved=2ahUKEwi0mtmuyIyUAxVOAHkGHVbvLV0Q1QJ6BAhEEAE
+                - generic [ref=e643]:
+                  - generic [ref=e648]: Entry level business analyst jobs freshers usa without experience
+                  - img [ref=e652]
+              - link "Entry level business analyst jobs freshers usa remote" [ref=e657] [cursor=pointer]:
+                - /url: /search?sca_esv=f626b95a298d7988&q=Entry+level+business+analyst+jobs+freshers+usa+remote&sa=X&ved=2ahUKEwi0mtmuyIyUAxVOAHkGHVbvLV0Q1QJ6BAhGEAE
+                - generic [ref=e658]:
+                  - generic [ref=e663]: Entry level business analyst jobs freshers usa remote
+                  - img [ref=e667]
+              - link "Entry level business analyst jobs freshers usa no experience" [ref=e672] [cursor=pointer]:
+                - /url: /search?sca_esv=f626b95a298d7988&q=Entry+level+business+analyst+jobs+freshers+usa+no+experience&sa=X&ved=2ahUKEwi0mtmuyIyUAxVOAHkGHVbvLV0Q1QJ6BAhFEAE
+                - generic [ref=e673]:
+                  - generic [ref=e678]: Entry level business analyst jobs freshers usa no experience
+                  - img [ref=e682]
+              - link "Entry level business analyst jobs freshers usa no experience needed" [ref=e687] [cursor=pointer]:
+                - /url: /search?sca_esv=f626b95a298d7988&q=Entry+level+business+analyst+jobs+freshers+usa+no+experience+needed&sa=X&ved=2ahUKEwi0mtmuyIyUAxVOAHkGHVbvLV0Q1QJ6BAhDEAE
+                - generic [ref=e688]:
+                  - generic [ref=e693]: Entry level business analyst jobs freshers usa no experience needed
+                  - img [ref=e697]
+            - generic [ref=e699]:
+              - link "Entry level Business Analyst jobs with no experience" [ref=e703] [cursor=pointer]:
+                - /url: /search?sca_esv=f626b95a298d7988&q=Entry+level+Business+Analyst+jobs+with+no+experience&sa=X&ved=2ahUKEwi0mtmuyIyUAxVOAHkGHVbvLV0Q1QJ6BAhAEAE
+                - generic [ref=e704]:
+                  - generic [ref=e709]: Entry level Business Analyst jobs with no experience
+                  - img [ref=e713]
+              - link "Entry level business analyst jobs freshers usa salary" [ref=e718] [cursor=pointer]:
+                - /url: /search?sca_esv=f626b95a298d7988&q=Entry+level+business+analyst+jobs+freshers+usa+salary&sa=X&ved=2ahUKEwi0mtmuyIyUAxVOAHkGHVbvLV0Q1QJ6BAg_EAE
+                - generic [ref=e719]:
+                  - generic [ref=e724]: Entry level business analyst jobs freshers usa salary
+                  - img [ref=e728]
+              - link "Entry level business analyst jobs freshers usa part time" [ref=e733] [cursor=pointer]:
+                - /url: /search?sca_esv=f626b95a298d7988&q=Entry+level+business+analyst+jobs+freshers+usa+part+time&sa=X&ved=2ahUKEwi0mtmuyIyUAxVOAHkGHVbvLV0Q1QJ6BAhCEAE
+                - generic [ref=e734]:
+                  - generic [ref=e739]: Entry level business analyst jobs freshers usa part time
+                  - img [ref=e743]
+              - link "Entry level Business Analyst (Remote)" [ref=e748] [cursor=pointer]:
+                - /url: /search?sca_esv=f626b95a298d7988&q=Entry+level+Business+Analyst+(Remote)&sa=X&ved=2ahUKEwi0mtmuyIyUAxVOAHkGHVbvLV0Q1QJ6BAhBEAE
+                - generic [ref=e749]:
+                  - generic [ref=e754]: Entry level Business Analyst (Remote)
+                  - img [ref=e758]
+        - navigation [ref=e760]:
+          - heading "Page Navigation" [level=1] [ref=e761]
+          - text: "1"
+          - link "Page 2" [ref=e764] [cursor=pointer]:
+            - /url: /search?q=entry+level+business+analyst+jobs+freshers+USA&sca_esv=f626b95a298d7988&ei=pJHuabS4Js6A5OMP1t636QU&start=10&sa=N&sstk=Af77f_dnRAEnOHFtqI3iOUjONpk8kTi7jSosFqSiJcDAwlfIo3bhGJqtmInwnWAuxJiejIHEcdmz1DcbUxbaZzcaz86vfH7bdBQ14g&ved=2ahUKEwi0mtmuyIyUAxVOAHkGHVbvLV0Q8tMDegQIPBAE
+            - text: "2"
+          - link "Page 3" [ref=e766] [cursor=pointer]:
+            - /url: /search?q=entry+level+business+analyst+jobs+freshers+USA&sca_esv=f626b95a298d7988&ei=pJHuabS4Js6A5OMP1t636QU&start=20&sa=N&sstk=Af77f_dnRAEnOHFtqI3iOUjONpk8kTi7jSosFqSiJcDAwlfIo3bhGJqtmInwnWAuxJiejIHEcdmz1DcbUxbaZzcaz86vfH7bdBQ14g&ved=2ahUKEwi0mtmuyIyUAxVOAHkGHVbvLV0Q8tMDegQIPBAG
+            - text: "3"
+          - link "Page 4" [ref=e768] [cursor=pointer]:
+            - /url: /search?q=entry+level+business+analyst+jobs+freshers+USA&sca_esv=f626b95a298d7988&ei=pJHuabS4Js6A5OMP1t636QU&start=30&sa=N&sstk=Af77f_dnRAEnOHFtqI3iOUjONpk8kTi7jSosFqSiJcDAwlfIo3bhGJqtmInwnWAuxJiejIHEcdmz1DcbUxbaZzcaz86vfH7bdBQ14g&ved=2ahUKEwi0mtmuyIyUAxVOAHkGHVbvLV0Q8tMDegQIPBAI
+            - text: "4"
+          - link "Page 5" [ref=e770] [cursor=pointer]:
+            - /url: /search?q=entry+level+business+analyst+jobs+freshers+USA&sca_esv=f626b95a298d7988&ei=pJHuabS4Js6A5OMP1t636QU&start=40&sa=N&sstk=Af77f_dnRAEnOHFtqI3iOUjONpk8kTi7jSosFqSiJcDAwlfIo3bhGJqtmInwnWAuxJiejIHEcdmz1DcbUxbaZzcaz86vfH7bdBQ14g&ved=2ahUKEwi0mtmuyIyUAxVOAHkGHVbvLV0Q8tMDegQIPBAK
+            - text: "5"
+          - link "Page 6" [ref=e772] [cursor=pointer]:
+            - /url: /search?q=entry+level+business+analyst+jobs+freshers+USA&sca_esv=f626b95a298d7988&ei=pJHuabS4Js6A5OMP1t636QU&start=50&sa=N&sstk=Af77f_dnRAEnOHFtqI3iOUjONpk8kTi7jSosFqSiJcDAwlfIo3bhGJqtmInwnWAuxJiejIHEcdmz1DcbUxbaZzcaz86vfH7bdBQ14g&ved=2ahUKEwi0mtmuyIyUAxVOAHkGHVbvLV0Q8tMDegQIPBAM
+            - text: "6"
+          - link "Page 7" [ref=e774] [cursor=pointer]:
+            - /url: /search?q=entry+level+business+analyst+jobs+freshers+USA&sca_esv=f626b95a298d7988&ei=pJHuabS4Js6A5OMP1t636QU&start=60&sa=N&sstk=Af77f_dnRAEnOHFtqI3iOUjONpk8kTi7jSosFqSiJcDAwlfIo3bhGJqtmInwnWAuxJiejIHEcdmz1DcbUxbaZzcaz86vfH7bdBQ14g&ved=2ahUKEwi0mtmuyIyUAxVOAHkGHVbvLV0Q8tMDegQIPBAO
+            - text: "7"
+          - link "Page 8" [ref=e776] [cursor=pointer]:
+            - /url: /search?q=entry+level+business+analyst+jobs+freshers+USA&sca_esv=f626b95a298d7988&ei=pJHuabS4Js6A5OMP1t636QU&start=70&sa=N&sstk=Af77f_dnRAEnOHFtqI3iOUjONpk8kTi7jSosFqSiJcDAwlfIo3bhGJqtmInwnWAuxJiejIHEcdmz1DcbUxbaZzcaz86vfH7bdBQ14g&ved=2ahUKEwi0mtmuyIyUAxVOAHkGHVbvLV0Q8tMDegQIPBAQ
+            - text: "8"
+          - link "Page 9" [ref=e778] [cursor=pointer]:
+            - /url: /search?q=entry+level+business+analyst+jobs+freshers+USA&sca_esv=f626b95a298d7988&ei=pJHuabS4Js6A5OMP1t636QU&start=80&sa=N&sstk=Af77f_dnRAEnOHFtqI3iOUjONpk8kTi7jSosFqSiJcDAwlfIo3bhGJqtmInwnWAuxJiejIHEcdmz1DcbUxbaZzcaz86vfH7bdBQ14g&ved=2ahUKEwi0mtmuyIyUAxVOAHkGHVbvLV0Q8tMDegQIPBAS
+            - text: "9"
+          - link "Page 10" [ref=e780] [cursor=pointer]:
+            - /url: /search?q=entry+level+business+analyst+jobs+freshers+USA&sca_esv=f626b95a298d7988&ei=pJHuabS4Js6A5OMP1t636QU&start=90&sa=N&sstk=Af77f_dnRAEnOHFtqI3iOUjONpk8kTi7jSosFqSiJcDAwlfIo3bhGJqtmInwnWAuxJiejIHEcdmz1DcbUxbaZzcaz86vfH7bdBQ14g&ved=2ahUKEwi0mtmuyIyUAxVOAHkGHVbvLV0Q8tMDegQIPBAU
+            - text: "10"
+          - heading "Next" [level=2] [ref=e782]:
+            - link "Next" [ref=e783] [cursor=pointer]:
+              - /url: /search?q=entry+level+business+analyst+jobs+freshers+USA&sca_esv=f626b95a298d7988&ei=pJHuabS4Js6A5OMP1t636QU&start=10&sa=N&sstk=Af77f_dnRAEnOHFtqI3iOUjONpk8kTi7jSosFqSiJcDAwlfIo3bhGJqtmInwnWAuxJiejIHEcdmz1DcbUxbaZzcaz86vfH7bdBQ14g&ved=2ahUKEwi0mtmuyIyUAxVOAHkGHVbvLV0Q8NMDegQIPBAW
+              - generic [ref=e785]: Next
+      - navigation
+    - contentinfo [ref=e786]:
+      - heading "Footer Links" [level=1] [ref=e787]
+      - generic [ref=e791]:
+        - generic [ref=e795]:
+          - button "Rochester, Michigan - From your IP address" [ref=e797] [cursor=pointer]:
+            - generic [ref=e798]: Rochester, Michigan
+            - generic [ref=e800]:
+              - text: "-"
+              - generic [ref=e801]: From your IP address
+          - text: "-"
+          - button "Update location" [ref=e803] [cursor=pointer]: Update location
+        - generic [ref=e806]:
+          - link "Help" [ref=e807] [cursor=pointer]:
+            - /url: https://support.google.com/websearch/?p=ws_results_help&hl=en&fg=1
+          - link "Send feedback" [ref=e808] [cursor=pointer]:
+            - /url: "#"
+          - link "Privacy" [ref=e809] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy?hl=en&fg=1
+          - link "Terms" [ref=e810] [cursor=pointer]:
+            - /url: https://policies.google.com/terms?hl=en&fg=1

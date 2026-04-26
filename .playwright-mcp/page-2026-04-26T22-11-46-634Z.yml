@@ -1,0 +1,1221 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#gnav-header-end"
+  - main [ref=e3]:
+    - generic [ref=e5]:
+      - navigation "Primary" [ref=e7]:
+        - generic [ref=e9]:
+          - generic [ref=e10]:
+            - generic [ref=e11]:
+              - button "Skip to main content" [ref=e12] [cursor=pointer]:
+                - generic [ref=e13]: Skip to main content
+              - link "Indeed Home" [ref=e14] [cursor=pointer]:
+                - /url: /?from=gnav-jobsearch--indeedmobile
+                - img [ref=e16]
+              - list [ref=e18]:
+                - listitem [ref=e19]:
+                  - link "Home" [ref=e21] [cursor=pointer]:
+                    - /url: https://www.indeed.com/
+                - listitem [ref=e22]:
+                  - link "Company reviews" [ref=e24] [cursor=pointer]:
+                    - /url: https://www.indeed.com/companies
+                - listitem [ref=e25]:
+                  - link "Find salaries" [ref=e27] [cursor=pointer]:
+                    - /url: https://www.indeed.com/career/salaries
+            - generic [ref=e28]:
+              - list [ref=e29]:
+                - listitem [ref=e30]:
+                  - link "Sign in" [ref=e33] [cursor=pointer]:
+                    - /url: https://secure.indeed.com/auth?hl=en_US&co=US&continue=https%3A%2F%2Fwww.indeed.com%2Fjobs%3Fq%3Ddata%2Bengineer%2Bai%26l%3DDetroit%252C%2BMI&tmpl=desktop&from=gnav-util-jobsearch--indeedmobile&jsContinue=https%3A%2F%2Fonboarding.indeed.com%2Fonboarding%3Fhl%3Den_US%26co%3DUS%26from%3Dgnav-jobsearch--indeedmobile&empContinue=https%3A%2F%2Faccount.indeed.com%2Fmyaccess
+              - link "Employers / Post Job" [ref=e38] [cursor=pointer]:
+                - /url: https://www.indeed.com/hire?co=US&hl=en
+          - generic [ref=e39]: Start of main content
+      - generic [ref=e41]:
+        - search [ref=e46]:
+          - generic [ref=e49]:
+            - generic [ref=e51]:
+              - generic [ref=e52]:
+                - generic [ref=e53]: "Keyword : all jobs"
+                - generic [ref=e56]:
+                  - img [ref=e58]
+                  - 'combobox "search: Job title, keywords, or company" [ref=e60]': data engineer ai
+                  - button "Clear what input" [ref=e62] [cursor=pointer]:
+                    - img [ref=e63]
+              - separator [ref=e65]:
+                - generic [ref=e66]: "&nbsp;"
+              - generic [ref=e67]:
+                - generic [ref=e68]: Edit location input box label
+                - generic [ref=e71]:
+                  - img [ref=e73]
+                  - combobox "Edit location" [ref=e75]: Detroit, MI
+                  - button "Clear location input" [ref=e77] [cursor=pointer]:
+                    - img [ref=e78]
+            - button "Search" [ref=e81] [cursor=pointer]
+          - list [ref=e84]:
+            - button "Pay filter" [ref=e86] [cursor=pointer]: Pay
+            - button "Remote filter" [ref=e88] [cursor=pointer]: Remote
+            - button "Distance filter" [ref=e90] [cursor=pointer]:
+              - text: Distance
+              - generic [ref=e91]: "1"
+            - button "Job Type filter" [ref=e93] [cursor=pointer]: Job Type
+            - button "Experience level filter" [ref=e95] [cursor=pointer]: Experience level
+            - button "Education filter" [ref=e97] [cursor=pointer]: Education
+            - button "Encouraged to apply filter" [ref=e99] [cursor=pointer]: Encouraged to apply
+            - button "Date posted filter" [ref=e101] [cursor=pointer]: Date posted
+        - generic [ref=e107]:
+          - generic [ref=e108]:
+            - generic [ref=e109]:
+              - link "Upload your resume" [ref=e110] [cursor=pointer]:
+                - /url: /promo/resume?from=serptop3&subfrom=resprmrtop&trk.origin=jobsearch&trk.variant=resprmrtop&trk.tk=1jn5tidovg3if8ab
+              - text: "- Let employers find you"
+              - separator [ref=e111]:
+                - generic [ref=e112]: "&nbsp;"
+            - generic [ref=e113]:
+              - generic [ref=e114]:
+                - heading "data engineer ai jobs in Detroit, MI" [level=1] [ref=e115]
+                - button "help icon" [ref=e118] [cursor=pointer]:
+                  - img "help icon" [ref=e119]
+              - generic [ref=e123]:
+                - generic [ref=e124]: "Sort by:"
+                - generic [ref=e125]:
+                  - text: relevance -
+                  - 'link "Sort by: date" [ref=e126] [cursor=pointer]':
+                    - /url: /jobs?q=data%20engineer%20ai&l=Detroit%2C%20MI&sort=date
+                    - text: date
+            - list [ref=e130]:
+              - listitem
+              - listitem [ref=e131]:
+                - generic [ref=e133]:
+                  - generic:
+                    - generic [ref=e136]:
+                      - heading "full details of Senior Forward Deployed Engineer, Microsoft AI & Data" [level=2] [ref=e138]:
+                        - button "full details of Senior Forward Deployed Engineer, Microsoft AI & Data" [pressed] [ref=e139] [cursor=pointer]: Senior Forward Deployed Engineer, Microsoft AI & Data
+                      - generic [ref=e140]:
+                        - generic [ref=e142]:
+                          - generic [ref=e144]: Deloitte
+                          - generic [ref=e145]:
+                            - text: Detroit, MI 48226
+                            - generic [ref=e146]: (Downtown area)
+                          - generic [ref=e147]:
+                            - img [ref=e148]
+                            - generic [ref=e150]: Campus Martius
+                        - list [ref=e152]:
+                          - listitem [ref=e153]:
+                            - generic [ref=e156]: $130,800 - $241,000 a year
+                          - listitem [ref=e157]:
+                            - generic [ref=e160]: Full-time
+                      - button "Save job Toggle" [ref=e162] [cursor=pointer]:
+                        - img [ref=e163]
+                    - generic [ref=e165]:
+                      - list [ref=e167]:
+                        - listitem [ref=e168]: 5+ years of experience in software engineering, data engineering, data science, or analytics engineering.
+                        - listitem [ref=e169]: Data engineering experience with Spark, Airflow/dbt,…
+                      - list [ref=e173]:
+                        - listitem [ref=e174]:
+                          - generic [ref=e175]:
+                            - text: View all
+                            - link "Deloitte jobs in Detroit, MI" [ref=e176] [cursor=pointer]:
+                              - /url: /q-deloitte-l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Detroit jobs" [ref=e177] [cursor=pointer]:
+                              - /url: /l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Senior Engineer jobs in Detroit, MI" [ref=e178] [cursor=pointer]:
+                              - /url: /q-senior-engineer-l-detroit,-mi-jobs.html
+                        - listitem [ref=e179]:
+                          - generic [ref=e180]:
+                            - text: "Salary Search:"
+                            - link "Senior Forward Deployed Engineer, Microsoft AI & Data salaries in Detroit, MI" [ref=e181] [cursor=pointer]:
+                              - /url: /career/senior-engineer/salaries/Detroit--MI?campaignid=serp-more&fromjk=a683a071688950de&from=serp-more
+                        - listitem [ref=e182]:
+                          - generic [ref=e183]:
+                            - text: See popular
+                            - link "questions & answers about Deloitte" [ref=e184] [cursor=pointer]:
+                              - /url: /cmp/Deloitte/faq
+              - listitem [ref=e186]:
+                - generic [ref=e188]:
+                  - generic:
+                    - generic [ref=e191]:
+                      - heading "full details of Cyber AI Data Engineer Senior Consultant" [level=2] [ref=e193]:
+                        - button "full details of Cyber AI Data Engineer Senior Consultant" [ref=e194] [cursor=pointer]: Cyber AI Data Engineer Senior Consultant
+                      - generic [ref=e195]:
+                        - generic [ref=e197]:
+                          - generic [ref=e199]: Deloitte
+                          - generic [ref=e200]:
+                            - text: Detroit, MI 48226
+                            - generic [ref=e201]: (Downtown area)
+                          - generic [ref=e202]:
+                            - img [ref=e203]
+                            - generic [ref=e205]: Campus Martius
+                        - list [ref=e207]:
+                          - listitem [ref=e208]:
+                            - generic [ref=e211]: $118,700 - $218,600 a year
+                          - listitem [ref=e212]:
+                            - generic [ref=e215]: Full-time
+                      - button "Save job Toggle" [ref=e217] [cursor=pointer]:
+                        - img [ref=e218]
+                    - generic [ref=e220]:
+                      - list [ref=e222]:
+                        - listitem [ref=e223]: Experience with security telemetry pipelines (SIEM/SOAR data, vulnerability data, identity logs, cloud security posture findings).
+                      - list [ref=e227]:
+                        - listitem [ref=e228]:
+                          - generic [ref=e229]:
+                            - text: View all
+                            - link "Deloitte jobs in Detroit, MI" [ref=e230] [cursor=pointer]:
+                              - /url: /q-deloitte-l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Detroit jobs" [ref=e231] [cursor=pointer]:
+                              - /url: /l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Data Consultant jobs in Detroit, MI" [ref=e232] [cursor=pointer]:
+                              - /url: /q-data-consultant-l-detroit,-mi-jobs.html
+                        - listitem [ref=e233]:
+                          - generic [ref=e234]:
+                            - text: "Salary Search:"
+                            - link "Cyber AI Data Engineer Senior Consultant salaries in Detroit, MI" [ref=e235] [cursor=pointer]:
+                              - /url: /career/data-consultant/salaries/Detroit--MI?campaignid=serp-more&fromjk=bc2483f2dc10aa24&from=serp-more
+                        - listitem [ref=e236]:
+                          - generic [ref=e237]:
+                            - text: See popular
+                            - link "questions & answers about Deloitte" [ref=e238] [cursor=pointer]:
+                              - /url: /cmp/Deloitte/faq
+              - listitem
+              - listitem [ref=e240]:
+                - generic [ref=e242]:
+                  - generic [ref=e243]:
+                    - heading "Slightly farther from Detroit, MI" [level=2] [ref=e247]
+                    - generic [ref=e251]:
+                      - button "Previous" [disabled]:
+                        - img
+                      - button "Next" [ref=e252] [cursor=pointer]:
+                        - img [ref=e253]
+                  - generic [ref=e257]:
+                    - button "Skip past carousel":
+                      - generic: Skip past carousel
+                    - list "Job cards carousel" [ref=e258]:
+                      - listitem [ref=e259]:
+                        - generic [ref=e262]:
+                          - generic [ref=e263]:
+                            - generic [ref=e265]:
+                              - heading "full details of Data Analyst - AI Trainer" [level=2] [ref=e266]:
+                                - button "full details of Data Analyst - AI Trainer" [ref=e267] [cursor=pointer]: Data Analyst - AI Trainer
+                              - generic [ref=e269]:
+                                - generic [ref=e272]: New
+                                - generic [ref=e275]: Multiple openings
+                            - generic [ref=e277]:
+                              - generic [ref=e280]: DataAnnotation
+                              - generic [ref=e282]: Remote in Auburn Hills, MI
+                            - list [ref=e284]:
+                              - listitem [ref=e285]:
+                                - generic [ref=e288]: $50 - $100 an hour
+                              - listitem [ref=e289]:
+                                - generic [ref=e292]: Contract
+                              - listitem [ref=e293]:
+                                - generic [ref=e296]: Flexible schedule
+                          - button "Save job Toggle" [ref=e298] [cursor=pointer]:
+                            - img [ref=e299]
+                      - listitem [ref=e302]:
+                        - generic [ref=e305]:
+                          - generic [ref=e306]:
+                            - generic [ref=e308]:
+                              - heading "full details of Image Analysis Data Scientist - Ann Arbor, MI" [level=2] [ref=e309]:
+                                - button "full details of Image Analysis Data Scientist - Ann Arbor, MI" [ref=e310] [cursor=pointer]: Image Analysis Data Scientist - Ann Arbor, MI
+                              - generic [ref=e315]: New
+                            - generic [ref=e316]:
+                              - img "Company logo" [ref=e318]
+                              - generic [ref=e319]:
+                                - generic [ref=e322]: Sartorius
+                                - generic [ref=e324]: Ann Arbor, MI
+                            - list [ref=e326]:
+                              - listitem [ref=e327]:
+                                - generic [ref=e330]: Full-time
+                              - listitem [ref=e331]:
+                                - generic [ref=e334]: AD&D insurance
+                              - listitem [ref=e335]:
+                                - generic [ref=e338]: 401(k)
+                              - listitem [ref=e339]:
+                                - generic [ref=e342]: Health insurance
+                              - listitem [ref=e343]:
+                                - generic [ref=e346]: 401(k) matching
+                              - listitem [ref=e347]:
+                                - generic [ref=e350]: Health savings account
+                              - listitem [ref=e351]:
+                                - generic [ref=e354]: Dental insurance
+                          - button "Save job Toggle" [ref=e356] [cursor=pointer]:
+                            - img [ref=e357]
+                      - listitem [ref=e360]:
+                        - generic [ref=e363]:
+                          - generic [ref=e364]:
+                            - generic [ref=e366]:
+                              - heading "full details of AI/ML Developer - AI Trainer" [level=2] [ref=e367]:
+                                - button "full details of AI/ML Developer - AI Trainer" [ref=e368] [cursor=pointer]: AI/ML Developer - AI Trainer
+                              - generic [ref=e370]:
+                                - generic [ref=e373]: New
+                                - generic [ref=e376]: Multiple openings
+                            - generic [ref=e378]:
+                              - generic [ref=e381]: DataAnnotation
+                              - generic [ref=e383]: Remote in Auburn Hills, MI
+                            - list [ref=e385]:
+                              - listitem [ref=e386]:
+                                - generic [ref=e389]: $50 - $100 an hour
+                              - listitem [ref=e390]:
+                                - generic [ref=e393]: Contract
+                              - listitem [ref=e394]:
+                                - generic [ref=e397]: Flexible schedule
+                          - button "Save job Toggle" [ref=e399] [cursor=pointer]:
+                            - img [ref=e400]
+                    - button "Go to beginning of carousel":
+                      - generic: Go to beginning of carousel
+              - listitem [ref=e403]:
+                - generic [ref=e405]:
+                  - generic:
+                    - generic [ref=e408]:
+                      - heading "full details of GenAI Solution Engineer (Databricks AI/Snowflake AI)" [level=2] [ref=e410]:
+                        - button "full details of GenAI Solution Engineer (Databricks AI/Snowflake AI)" [ref=e411] [cursor=pointer]: GenAI Solution Engineer (Databricks AI/Snowflake AI)
+                      - generic [ref=e412]:
+                        - generic [ref=e414]:
+                          - generic [ref=e416]: Deloitte
+                          - generic [ref=e417]:
+                            - text: Detroit, MI 48226
+                            - generic [ref=e418]: (Downtown area)
+                          - generic [ref=e419]:
+                            - img [ref=e420]
+                            - generic [ref=e422]: Campus Martius
+                        - list [ref=e424]:
+                          - listitem [ref=e425]:
+                            - generic [ref=e428]: $113,100 - $208,300 a year
+                          - listitem [ref=e429]:
+                            - generic [ref=e432]: Full-time
+                      - button "Save job Toggle" [ref=e434] [cursor=pointer]:
+                        - img [ref=e435]
+                    - generic [ref=e437]:
+                      - list [ref=e439]:
+                        - listitem [ref=e440]: You'll operate at the intersection of AI engineering, data engineering/data science, and delivery, translating ambiguous needs into working software and…
+                      - list [ref=e444]:
+                        - listitem [ref=e445]:
+                          - generic [ref=e446]:
+                            - text: View all
+                            - link "Deloitte jobs in Detroit, MI" [ref=e447] [cursor=pointer]:
+                              - /url: /q-deloitte-l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Detroit jobs" [ref=e448] [cursor=pointer]:
+                              - /url: /l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Solutions Engineer jobs in Detroit, MI" [ref=e449] [cursor=pointer]:
+                              - /url: /q-solutions-engineer-l-detroit,-mi-jobs.html
+                        - listitem [ref=e450]:
+                          - generic [ref=e451]:
+                            - text: "Salary Search:"
+                            - link "GenAI Solution Engineer (Databricks AI/Snowflake AI) salaries in Detroit, MI" [ref=e452] [cursor=pointer]:
+                              - /url: /career/solutions-engineer/salaries/Detroit--MI?campaignid=serp-more&fromjk=efcb0ec8dcb159a4&from=serp-more
+                        - listitem [ref=e453]:
+                          - generic [ref=e454]:
+                            - text: See popular
+                            - link "questions & answers about Deloitte" [ref=e455] [cursor=pointer]:
+                              - /url: /cmp/Deloitte/faq
+              - listitem [ref=e457]:
+                - generic [ref=e459]:
+                  - generic:
+                    - generic [ref=e462]:
+                      - heading "full details of Lead Forward Deployed Engineer, Microsoft AI & Data" [level=2] [ref=e464]:
+                        - button "full details of Lead Forward Deployed Engineer, Microsoft AI & Data" [ref=e465] [cursor=pointer]: Lead Forward Deployed Engineer, Microsoft AI & Data
+                      - generic [ref=e466]:
+                        - generic [ref=e468]:
+                          - generic [ref=e470]: Deloitte
+                          - generic [ref=e471]:
+                            - text: Detroit, MI 48226
+                            - generic [ref=e472]: (Downtown area)
+                          - generic [ref=e473]:
+                            - img [ref=e474]
+                            - generic [ref=e476]: Campus Martius
+                        - list [ref=e478]:
+                          - listitem [ref=e479]:
+                            - generic [ref=e482]: $167,000 - $307,500 a year
+                          - listitem [ref=e483]:
+                            - generic [ref=e486]: Full-time
+                      - button "Save job Toggle" [ref=e488] [cursor=pointer]:
+                        - img [ref=e489]
+                    - generic [ref=e491]:
+                      - list [ref=e493]:
+                        - listitem [ref=e494]: 7+ years of experience in software engineering, data engineering, data science, or analytics engineering.
+                        - listitem [ref=e495]: Guide architecture of data pipelines powering GenAI…
+                      - list [ref=e499]:
+                        - listitem [ref=e500]:
+                          - generic [ref=e501]:
+                            - text: View all
+                            - link "Deloitte jobs in Detroit, MI" [ref=e502] [cursor=pointer]:
+                              - /url: /q-deloitte-l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Detroit jobs" [ref=e503] [cursor=pointer]:
+                              - /url: /l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Lead Engineer jobs in Detroit, MI" [ref=e504] [cursor=pointer]:
+                              - /url: /q-lead-engineer-l-detroit,-mi-jobs.html
+                        - listitem [ref=e505]:
+                          - generic [ref=e506]:
+                            - text: "Salary Search:"
+                            - link "Lead Forward Deployed Engineer, Microsoft AI & Data salaries in Detroit, MI" [ref=e507] [cursor=pointer]:
+                              - /url: /career/lead-engineer/salaries/Detroit--MI?campaignid=serp-more&fromjk=a606f50eb2113e67&from=serp-more
+                        - listitem [ref=e508]:
+                          - generic [ref=e509]:
+                            - text: See popular
+                            - link "questions & answers about Deloitte" [ref=e510] [cursor=pointer]:
+                              - /url: /cmp/Deloitte/faq
+              - listitem
+              - listitem [ref=e512]:
+                - generic [ref=e514]:
+                  - generic:
+                    - generic [ref=e517]:
+                      - heading "full details of AI Data Engineer - Manager" [level=2] [ref=e519]:
+                        - button "full details of AI Data Engineer - Manager" [ref=e520] [cursor=pointer]: AI Data Engineer - Manager
+                      - generic [ref=e521]:
+                        - generic [ref=e523]:
+                          - generic [ref=e525]: Deloitte
+                          - generic [ref=e526]:
+                            - text: Detroit, MI 48226
+                            - generic [ref=e527]: (Downtown area)
+                          - generic [ref=e528]:
+                            - img [ref=e529]
+                            - generic [ref=e531]: Campus Martius
+                        - list [ref=e533]:
+                          - listitem [ref=e534]:
+                            - generic [ref=e537]: $130,800 - $241,000 a year
+                          - listitem [ref=e538]:
+                            - generic [ref=e541]: Full-time
+                      - button "Save job Toggle" [ref=e543] [cursor=pointer]:
+                        - img [ref=e544]
+                    - generic [ref=e546]:
+                      - list [ref=e548]:
+                        - listitem [ref=e549]: Tool Development and Data Management* Build tools and capabilities that assist with data ingestion, feature engineering, data management, and organization.
+                      - list [ref=e553]:
+                        - listitem [ref=e554]:
+                          - generic [ref=e555]:
+                            - text: View all
+                            - link "Deloitte jobs in Detroit, MI" [ref=e556] [cursor=pointer]:
+                              - /url: /q-deloitte-l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Detroit jobs" [ref=e557] [cursor=pointer]:
+                              - /url: /l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Data Engineer jobs in Detroit, MI" [ref=e558] [cursor=pointer]:
+                              - /url: /q-data-engineer-l-detroit,-mi-jobs.html
+                        - listitem [ref=e559]:
+                          - generic [ref=e560]:
+                            - text: "Salary Search:"
+                            - link "AI Data Engineer - Manager salaries in Detroit, MI" [ref=e561] [cursor=pointer]:
+                              - /url: /career/data-engineer/salaries/Detroit--MI?campaignid=serp-more&fromjk=eb26f26d9a206d7c&from=serp-more
+                        - listitem [ref=e562]:
+                          - generic [ref=e563]:
+                            - text: See popular
+                            - link "questions & answers about Deloitte" [ref=e564] [cursor=pointer]:
+                              - /url: /cmp/Deloitte/faq
+              - listitem [ref=e566]:
+                - generic [ref=e568]:
+                  - generic:
+                    - generic [ref=e571]:
+                      - generic [ref=e572]:
+                        - heading "full details of AI and Data Mid-Market Sales Engineer" [level=2] [ref=e573]:
+                          - button "full details of AI and Data Mid-Market Sales Engineer" [ref=e574] [cursor=pointer]: AI and Data Mid-Market Sales Engineer
+                        - generic [ref=e579]: Often replies in 6 days
+                      - generic [ref=e580]:
+                        - generic [ref=e582]:
+                          - generic [ref=e584]: Accenture
+                          - generic [ref=e585]: Hybrid work in Detroit, MI 48226
+                          - generic [ref=e586]:
+                            - img [ref=e587]
+                            - generic [ref=e589]: Campus Martius
+                        - list [ref=e591]:
+                          - listitem [ref=e592]:
+                            - generic [ref=e595]: $122,700 - $338,300 a year
+                          - listitem [ref=e596]:
+                            - generic [ref=e599]: Full-time
+                          - listitem [ref=e600]:
+                            - generic [ref=e603]: 401(k)
+                          - listitem [ref=e604]:
+                            - generic [ref=e607]: Health insurance
+                          - listitem [ref=e608]:
+                            - generic [ref=e611]: Paid time off
+                          - listitem [ref=e612]:
+                            - generic [ref=e615]: Vision insurance
+                          - listitem [ref=e616]:
+                            - generic [ref=e619]: Dental insurance
+                          - listitem [ref=e620]:
+                            - generic [ref=e623]: Disability insurance
+                      - button "Save job Toggle" [ref=e625] [cursor=pointer]:
+                        - img [ref=e626]
+                    - generic [ref=e628]:
+                      - list [ref=e630]:
+                        - listitem [ref=e631]: Familiarity with modern data systems, APIs, and *nixbased development environments.
+                        - listitem [ref=e632]: Minimum 7 years experience in computer science fundamentals, including data…
+                      - list [ref=e636]:
+                        - listitem [ref=e637]:
+                          - generic [ref=e638]:
+                            - text: View all
+                            - link "Accenture jobs in Detroit, MI" [ref=e639] [cursor=pointer]:
+                              - /url: /q-accenture-l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Detroit jobs" [ref=e640] [cursor=pointer]:
+                              - /url: /l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Data Engineer jobs in Detroit, MI" [ref=e641] [cursor=pointer]:
+                              - /url: /q-data-engineer-l-detroit,-mi-jobs.html
+                        - listitem [ref=e642]:
+                          - generic [ref=e643]:
+                            - text: "Salary Search:"
+                            - link "AI and Data Mid-Market Sales Engineer salaries in Detroit, MI" [ref=e644] [cursor=pointer]:
+                              - /url: /career/data-engineer/salaries/Detroit--MI?campaignid=serp-more&fromjk=6ef11acc139f6759&from=serp-more
+                        - listitem [ref=e645]:
+                          - generic [ref=e646]:
+                            - text: See popular
+                            - link "questions & answers about Accenture" [ref=e647] [cursor=pointer]:
+                              - /url: /cmp/Accenture/faq
+              - listitem [ref=e649]:
+                - generic [ref=e651]:
+                  - generic:
+                    - generic [ref=e654]:
+                      - generic [ref=e655]:
+                        - heading "full details of AWS Sales Engineer - Data & AI" [level=2] [ref=e656]:
+                          - button "full details of AWS Sales Engineer - Data & AI" [ref=e657] [cursor=pointer]: AWS Sales Engineer - Data & AI
+                        - generic [ref=e662]: Often replies in 6 days
+                      - generic [ref=e663]:
+                        - generic [ref=e665]:
+                          - generic [ref=e667]: Accenture
+                          - generic [ref=e668]: Hybrid work in Detroit, MI 48226
+                          - generic [ref=e669]:
+                            - img [ref=e670]
+                            - generic [ref=e672]: Campus Martius
+                        - list [ref=e674]:
+                          - listitem [ref=e675]:
+                            - generic [ref=e678]: Full-time
+                          - listitem [ref=e679]:
+                            - generic [ref=e682]: 401(k)
+                          - listitem [ref=e683]:
+                            - generic [ref=e686]: Health insurance
+                          - listitem [ref=e687]:
+                            - generic [ref=e690]: Paid time off
+                          - listitem [ref=e691]:
+                            - generic [ref=e694]: Vision insurance
+                          - listitem [ref=e695]:
+                            - generic [ref=e698]: Dental insurance
+                          - listitem [ref=e699]:
+                            - generic [ref=e702]: Disability insurance
+                      - button "Save job Toggle" [ref=e704] [cursor=pointer]:
+                        - img [ref=e705]
+                    - generic [ref=e707]:
+                      - list [ref=e709]:
+                        - listitem [ref=e710]: To accelerate our customers transformation leveraging omni cloud, we combine world-class learning and talent development expertise; deep experience in cloud…
+                      - list [ref=e714]:
+                        - listitem [ref=e715]:
+                          - generic [ref=e716]:
+                            - text: View all
+                            - link "Accenture jobs in Detroit, MI" [ref=e717] [cursor=pointer]:
+                              - /url: /q-accenture-l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Detroit jobs" [ref=e718] [cursor=pointer]:
+                              - /url: /l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Sales Engineer jobs in Detroit, MI" [ref=e719] [cursor=pointer]:
+                              - /url: /q-sales-engineer-l-detroit,-mi-jobs.html
+                        - listitem [ref=e720]:
+                          - generic [ref=e721]:
+                            - text: "Salary Search:"
+                            - link "AWS Sales Engineer - Data & AI salaries in Detroit, MI" [ref=e722] [cursor=pointer]:
+                              - /url: /career/sales-engineer/salaries/Detroit--MI?campaignid=serp-more&fromjk=e7520f24bd63ea0f&from=serp-more
+                        - listitem [ref=e723]:
+                          - generic [ref=e724]:
+                            - text: See popular
+                            - link "questions & answers about Accenture" [ref=e725] [cursor=pointer]:
+                              - /url: /cmp/Accenture/faq
+              - listitem [ref=e727]:
+                - generic [ref=e729]:
+                  - generic:
+                    - generic [ref=e732]:
+                      - generic [ref=e733]:
+                        - heading "full details of GCP Sales Engineer - Data & AI" [level=2] [ref=e734]:
+                          - button "full details of GCP Sales Engineer - Data & AI" [ref=e735] [cursor=pointer]: GCP Sales Engineer - Data & AI
+                        - generic [ref=e740]: Often replies in 6 days
+                      - generic [ref=e741]:
+                        - generic [ref=e743]:
+                          - generic [ref=e745]: Accenture
+                          - generic [ref=e746]: Hybrid work in Detroit, MI 48226
+                          - generic [ref=e747]:
+                            - img [ref=e748]
+                            - generic [ref=e750]: Campus Martius
+                        - list [ref=e752]:
+                          - listitem [ref=e753]:
+                            - generic [ref=e756]: $150,900 - $369,800 a year
+                          - listitem [ref=e757]:
+                            - generic [ref=e760]: Full-time
+                          - listitem [ref=e761]:
+                            - generic [ref=e764]: 401(k)
+                          - listitem [ref=e765]:
+                            - generic [ref=e768]: Health insurance
+                          - listitem [ref=e769]:
+                            - generic [ref=e772]: Paid time off
+                          - listitem [ref=e773]:
+                            - generic [ref=e776]: Vision insurance
+                          - listitem [ref=e777]:
+                            - generic [ref=e780]: Dental insurance
+                          - listitem [ref=e781]:
+                            - generic [ref=e784]: Disability insurance
+                      - button "Save job Toggle" [ref=e786] [cursor=pointer]:
+                        - img [ref=e787]
+                    - generic [ref=e789]:
+                      - list [ref=e791]:
+                        - listitem [ref=e792]: To accelerate our customers transformation leveraging omni cloud, we combine world-class learning and talent development expertise; deep experience in cloud…
+                      - list [ref=e796]:
+                        - listitem [ref=e797]:
+                          - generic [ref=e798]:
+                            - text: View all
+                            - link "Accenture jobs in Detroit, MI" [ref=e799] [cursor=pointer]:
+                              - /url: /q-accenture-l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Detroit jobs" [ref=e800] [cursor=pointer]:
+                              - /url: /l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Sales Engineer jobs in Detroit, MI" [ref=e801] [cursor=pointer]:
+                              - /url: /q-sales-engineer-l-detroit,-mi-jobs.html
+                        - listitem [ref=e802]:
+                          - generic [ref=e803]:
+                            - text: "Salary Search:"
+                            - link "GCP Sales Engineer - Data & AI salaries in Detroit, MI" [ref=e804] [cursor=pointer]:
+                              - /url: /career/sales-engineer/salaries/Detroit--MI?campaignid=serp-more&fromjk=a762d40a9ee6bd5b&from=serp-more
+                        - listitem [ref=e805]:
+                          - generic [ref=e806]:
+                            - text: See popular
+                            - link "questions & answers about Accenture" [ref=e807] [cursor=pointer]:
+                              - /url: /cmp/Accenture/faq
+              - listitem [ref=e809]:
+                - generic [ref=e811]:
+                  - generic:
+                    - generic [ref=e814]:
+                      - generic [ref=e815]:
+                        - heading "full details of ERP AI Engineer - Senior Associate" [level=2] [ref=e816]:
+                          - button "full details of ERP AI Engineer - Senior Associate" [ref=e817] [cursor=pointer]: ERP AI Engineer - Senior Associate
+                        - generic [ref=e822]: Often replies in 1 day
+                      - generic [ref=e823]:
+                        - generic [ref=e825]:
+                          - generic [ref=e827]: PRICE WATERHOUSE COOPERS
+                          - generic [ref=e828]:
+                            - text: Detroit, MI 48226
+                            - generic [ref=e829]: (Downtown area)
+                          - generic [ref=e830]:
+                            - img [ref=e831]
+                            - generic [ref=e833]: Congress St
+                        - list [ref=e835]:
+                          - listitem [ref=e836]:
+                            - generic [ref=e839]: $77,000 - $202,000 a year
+                          - listitem [ref=e840]:
+                            - generic [ref=e843]: 401(k)
+                          - listitem [ref=e844]:
+                            - generic [ref=e847]: Health insurance
+                          - listitem [ref=e848]:
+                            - generic [ref=e851]: Vision insurance
+                          - listitem [ref=e852]:
+                            - generic [ref=e855]: Dental insurance
+                          - listitem [ref=e856]:
+                            - generic [ref=e859]: Paid holidays
+                      - button "Save job Toggle" [ref=e861] [cursor=pointer]:
+                        - img [ref=e862]
+                    - generic [ref=e864]:
+                      - list [ref=e866]:
+                        - listitem [ref=e867]: You will be responsible for tasks such as data collection, data cleansing, data transformation, data modelling, data visualisation, and data analysis using…
+                      - list [ref=e871]:
+                        - listitem [ref=e872]:
+                          - generic [ref=e873]:
+                            - text: View all
+                            - link "PRICE WATERHOUSE COOPERS jobs in Detroit, MI" [ref=e874] [cursor=pointer]:
+                              - /url: /q-price-waterhouse-coopers-l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Detroit jobs" [ref=e875] [cursor=pointer]:
+                              - /url: /l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "AI Developer jobs in Detroit, MI" [ref=e876] [cursor=pointer]:
+                              - /url: /q-ai-developer-l-detroit,-mi-jobs.html
+                        - listitem [ref=e877]:
+                          - generic [ref=e878]:
+                            - text: "Salary Search:"
+                            - link "ERP AI Engineer - Senior Associate salaries in Detroit, MI" [ref=e879] [cursor=pointer]:
+                              - /url: /career/ai-developer/salaries/Detroit--MI?campaignid=serp-more&fromjk=60ab4bf09a20b4b5&from=serp-more
+                        - listitem [ref=e880]:
+                          - generic [ref=e881]:
+                            - text: See popular
+                            - link "questions & answers about PRICE WATERHOUSE COOPERS" [ref=e882] [cursor=pointer]:
+                              - /url: /cmp/Pwc/faq
+              - listitem
+              - listitem [ref=e884]:
+                - generic [ref=e886]:
+                  - generic:
+                    - generic [ref=e889]:
+                      - generic [ref=e890]:
+                        - heading "full details of AI Engineer - Senior Associate" [level=2] [ref=e891]:
+                          - button "full details of AI Engineer - Senior Associate" [ref=e892] [cursor=pointer]: AI Engineer - Senior Associate
+                        - generic [ref=e897]: Often replies in 1 day
+                      - generic [ref=e898]:
+                        - generic [ref=e900]:
+                          - generic [ref=e902]: PRICE WATERHOUSE COOPERS
+                          - generic [ref=e903]:
+                            - text: Detroit, MI 48226
+                            - generic [ref=e904]: (Downtown area)
+                          - generic [ref=e905]:
+                            - img [ref=e906]
+                            - generic [ref=e908]: Congress St
+                        - list [ref=e910]:
+                          - listitem [ref=e911]:
+                            - generic [ref=e914]: $77,000 - $202,000 a year
+                          - listitem [ref=e915]:
+                            - generic [ref=e918]: 401(k)
+                          - listitem [ref=e919]:
+                            - generic [ref=e922]: Health insurance
+                          - listitem [ref=e923]:
+                            - generic [ref=e926]: Vision insurance
+                          - listitem [ref=e927]:
+                            - generic [ref=e930]: Dental insurance
+                          - listitem [ref=e931]:
+                            - generic [ref=e934]: Paid holidays
+                      - button "Save job Toggle" [ref=e936] [cursor=pointer]:
+                        - img [ref=e937]
+                    - generic [ref=e939]:
+                      - list [ref=e941]:
+                        - listitem [ref=e942]: You will be responsible for tasks such as data collection, data cleansing, data transformation, data modelling, data visualisation, and data analysis using…
+                      - list [ref=e946]:
+                        - listitem [ref=e947]:
+                          - generic [ref=e948]:
+                            - text: View all
+                            - link "PRICE WATERHOUSE COOPERS jobs in Detroit, MI" [ref=e949] [cursor=pointer]:
+                              - /url: /q-price-waterhouse-coopers-l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Detroit jobs" [ref=e950] [cursor=pointer]:
+                              - /url: /l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "AI Developer jobs in Detroit, MI" [ref=e951] [cursor=pointer]:
+                              - /url: /q-ai-developer-l-detroit,-mi-jobs.html
+                        - listitem [ref=e952]:
+                          - generic [ref=e953]:
+                            - text: "Salary Search:"
+                            - link "AI Engineer - Senior Associate salaries in Detroit, MI" [ref=e954] [cursor=pointer]:
+                              - /url: /career/ai-developer/salaries/Detroit--MI?campaignid=serp-more&fromjk=f8004e93d03287e6&from=serp-more
+                        - listitem [ref=e955]:
+                          - generic [ref=e956]:
+                            - text: See popular
+                            - link "questions & answers about PRICE WATERHOUSE COOPERS" [ref=e957] [cursor=pointer]:
+                              - /url: /cmp/Pwc/faq
+              - listitem [ref=e959]:
+                - generic [ref=e961]:
+                  - generic:
+                    - generic [ref=e964]:
+                      - generic [ref=e965]:
+                        - heading "full details of AI Engineer / Data Scientist, AI Senior Associate" [level=2] [ref=e966]:
+                          - button "full details of AI Engineer / Data Scientist, AI Senior Associate" [ref=e967] [cursor=pointer]: AI Engineer / Data Scientist, AI Senior Associate
+                        - generic [ref=e972]: Often replies in 1 day
+                      - generic [ref=e973]:
+                        - generic [ref=e975]:
+                          - generic [ref=e977]: PRICE WATERHOUSE COOPERS
+                          - generic [ref=e978]:
+                            - text: Detroit, MI 48226
+                            - generic [ref=e979]: (Downtown area)
+                          - generic [ref=e980]:
+                            - img [ref=e981]
+                            - generic [ref=e983]: Congress St
+                        - list [ref=e985]:
+                          - listitem [ref=e986]:
+                            - generic [ref=e989]: $72,000 - $212,000 a year
+                          - listitem [ref=e990]:
+                            - generic [ref=e993]: 401(k)
+                          - listitem [ref=e994]:
+                            - generic [ref=e997]: Health insurance
+                          - listitem [ref=e998]:
+                            - generic [ref=e1001]: Vision insurance
+                          - listitem [ref=e1002]:
+                            - generic [ref=e1005]: Dental insurance
+                          - listitem [ref=e1006]:
+                            - generic [ref=e1009]: Paid holidays
+                      - button "Save job Toggle" [ref=e1011] [cursor=pointer]:
+                        - img [ref=e1012]
+                    - generic [ref=e1014]:
+                      - list [ref=e1016]:
+                        - listitem [ref=e1017]: Coaching teams on emerging data technologies.
+                        - listitem [ref=e1018]: Interpret data to inform insights and recommendations.
+                        - listitem [ref=e1019]: Familiarity with data science and AI lifecycle.
+                      - list [ref=e1023]:
+                        - listitem [ref=e1024]:
+                          - generic [ref=e1025]:
+                            - text: View all
+                            - link "PRICE WATERHOUSE COOPERS jobs in Detroit, MI" [ref=e1026] [cursor=pointer]:
+                              - /url: /q-price-waterhouse-coopers-l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "Detroit jobs" [ref=e1027] [cursor=pointer]:
+                              - /url: /l-detroit,-mi-jobs.html
+                            - text: "-"
+                            - link "AI Scientist jobs in Detroit, MI" [ref=e1028] [cursor=pointer]:
+                              - /url: /q-ai-scientist-l-detroit,-mi-jobs.html
+                        - listitem [ref=e1029]:
+                          - generic [ref=e1030]:
+                            - text: "Salary Search:"
+                            - link "AI Engineer / Data Scientist, AI Senior Associate salaries" [ref=e1031] [cursor=pointer]:
+                              - /url: /career/salaries/AI%20Scientist/Detroit,%20MI?campaignid=serp-more&fromjk=d4233c0ddc998a62&from=serp-more
+                        - listitem [ref=e1032]:
+                          - generic [ref=e1033]:
+                            - text: See popular
+                            - link "questions & answers about PRICE WATERHOUSE COOPERS" [ref=e1034] [cursor=pointer]:
+                              - /url: /cmp/Pwc/faq
+              - listitem [ref=e1036]:
+                - generic [ref=e1038]:
+                  - generic:
+                    - generic [ref=e1041]:
+                      - generic [ref=e1042]:
+                        - heading "full details of Data Engineer III/Senior (AI and Gen AI)" [level=2] [ref=e1043]:
+                          - button "full details of Data Engineer III/Senior (AI and Gen AI)" [ref=e1044] [cursor=pointer]: Data Engineer III/Senior (AI and Gen AI)
+                        - generic [ref=e1049]: Easily apply
+                      - generic [ref=e1050]:
+                        - generic [ref=e1052]:
+                          - generic [ref=e1054]: Expeditors
+                          - generic [ref=e1055]: Romulus, MI 48174
+                        - list [ref=e1057]:
+                          - listitem [ref=e1058]:
+                            - generic [ref=e1061]: $130,000 - $150,000 a year
+                          - listitem [ref=e1062]:
+                            - generic [ref=e1065]: Full-time
+                          - listitem [ref=e1066]:
+                            - generic [ref=e1069]: 40 hours per week
+                          - listitem [ref=e1070]:
+                            - generic [ref=e1073]:
+                              - text: Monday to Friday
+                              - generic [ref=e1074]: "+1"
+                          - listitem [ref=e1075]:
+                            - generic [ref=e1078]: Employee stock purchase plan
+                          - listitem [ref=e1079]:
+                            - generic [ref=e1082]: 401(k)
+                          - listitem [ref=e1083]:
+                            - generic [ref=e1086]: Health insurance
+                          - listitem [ref=e1087]:
+                            - generic [ref=e1090]: Vision insurance
+                          - listitem [ref=e1091]:
+                            - generic [ref=e1094]: Dental insurance
+                          - listitem [ref=e1095]:
+                            - generic [ref=e1098]: Disability insurance
+                      - button "Save job Toggle" [ref=e1100] [cursor=pointer]:
+                        - img [ref=e1101]
+                    - generic [ref=e1103]:
+                      - list [ref=e1105]:
+                        - listitem [ref=e1106]: Mentor engineers and reinforce data and engineering best practices.
+                        - listitem [ref=e1107]: Builds and operates production-grade data pipelines, data platforms, and data products.
+                      - list [ref=e1111]:
+                        - listitem [ref=e1112]:
+                          - generic [ref=e1113]:
+                            - text: View all
+                            - link "Expeditors jobs in Romulus, MI" [ref=e1114] [cursor=pointer]:
+                              - /url: /q-expeditors-l-romulus,-mi-jobs.html
+                            - text: "-"
+                            - link "Romulus jobs" [ref=e1115] [cursor=pointer]:
+                              - /url: /l-romulus,-mi-jobs.html
+                            - text: "-"
+                            - link "Data Engineer jobs in Romulus, MI" [ref=e1116] [cursor=pointer]:
+                              - /url: /q-data-engineer-l-romulus,-mi-jobs.html
+                        - listitem [ref=e1117]:
+                          - generic [ref=e1118]:
+                            - text: "Salary Search:"
+                            - link "Data Engineer III/Senior (AI and Gen AI) salaries" [ref=e1119] [cursor=pointer]:
+                              - /url: /career/salaries/Data%20Engineer/Romulus,%20MI?campaignid=serp-more&fromjk=3a9d2bbb0436fa34&from=serp-more
+                        - listitem [ref=e1120]:
+                          - generic [ref=e1121]:
+                            - text: See popular
+                            - link "questions & answers about Expeditors" [ref=e1122] [cursor=pointer]:
+                              - /url: /cmp/Expeditors/faq
+              - listitem [ref=e1124]:
+                - generic [ref=e1126]:
+                  - generic:
+                    - generic [ref=e1129]:
+                      - heading "full details of AI Data Engineer" [level=2] [ref=e1131]:
+                        - button "full details of AI Data Engineer" [ref=e1132] [cursor=pointer]: AI Data Engineer
+                      - generic [ref=e1133]:
+                        - generic [ref=e1135]:
+                          - generic [ref=e1137]: Plante Moran
+                          - generic [ref=e1138]: Hybrid work in Southfield, MI
+                        - list [ref=e1140]:
+                          - listitem [ref=e1141]:
+                            - generic [ref=e1144]: $80,000 - $120,000 a year
+                          - listitem [ref=e1145]:
+                            - generic [ref=e1148]: Full-time
+                          - listitem [ref=e1149]:
+                            - generic [ref=e1152]: Health insurance
+                          - listitem [ref=e1153]:
+                            - generic [ref=e1156]: Vision insurance
+                          - listitem [ref=e1157]:
+                            - generic [ref=e1160]: Dental insurance
+                          - listitem [ref=e1161]:
+                            - generic [ref=e1164]: Paid sick time
+                          - listitem [ref=e1165]:
+                            - generic [ref=e1168]: Life insurance
+                          - listitem [ref=e1169]:
+                            - generic [ref=e1172]: Disability insurance
+                      - button "Save job Toggle" [ref=e1174] [cursor=pointer]:
+                        - img [ref=e1175]
+                    - generic [ref=e1177]:
+                      - list [ref=e1179]:
+                        - listitem [ref=e1180]: Ingest data from APIs and enterprise systems into lakehouses and Azure SQL–based stores; model data to support reuse and AI/ML feature needs.
+                      - list [ref=e1184]:
+                        - listitem [ref=e1185]:
+                          - generic [ref=e1186]:
+                            - text: View all
+                            - link "Plante Moran jobs in Southfield, MI" [ref=e1187] [cursor=pointer]:
+                              - /url: /q-plante-moran-l-southfield,-mi-jobs.html
+                            - text: "-"
+                            - link "Southfield jobs" [ref=e1188] [cursor=pointer]:
+                              - /url: /l-southfield,-mi-jobs.html
+                            - text: "-"
+                            - link "Data Engineer jobs in Southfield, MI" [ref=e1189] [cursor=pointer]:
+                              - /url: /q-data-engineer-l-southfield,-mi-jobs.html
+                        - listitem [ref=e1190]:
+                          - generic [ref=e1191]:
+                            - text: "Salary Search:"
+                            - link "AI Data Engineer salaries in Southfield, MI" [ref=e1192] [cursor=pointer]:
+                              - /url: /career/data-engineer/salaries/Southfield--MI?campaignid=serp-more&fromjk=39cd370d20d11526&from=serp-more
+                        - listitem [ref=e1193]:
+                          - generic [ref=e1194]:
+                            - text: See popular
+                            - link "questions & answers about Plante Moran" [ref=e1195] [cursor=pointer]:
+                              - /url: /cmp/Plante-Moran/faq
+              - listitem [ref=e1197]:
+                - generic [ref=e1199]:
+                  - generic:
+                    - generic [ref=e1202]:
+                      - generic [ref=e1203]:
+                        - heading "full details of AI Engineer / Applied AI Developer" [level=2] [ref=e1204]:
+                          - button "full details of AI Engineer / Applied AI Developer" [ref=e1205] [cursor=pointer]: AI Engineer / Applied AI Developer
+                        - generic [ref=e1210]: Easily apply
+                      - generic [ref=e1211]:
+                        - generic [ref=e1213]:
+                          - generic [ref=e1215]: DATAMAXIS
+                          - generic [ref=e1216]: Farmington Hills, MI
+                        - list [ref=e1218]:
+                          - listitem [ref=e1219]:
+                            - generic [ref=e1222]: Contract
+                      - button "Save job Toggle" [ref=e1224] [cursor=pointer]:
+                        - img [ref=e1225]
+                    - generic [ref=e1227]:
+                      - list [ref=e1229]:
+                        - listitem [ref=e1230]: Experience integrating APIs and handling structured/unstructured data.
+                        - listitem [ref=e1231]: The candidate must be comfortable working in a fast-paced, research-driven environment,…
+                      - list [ref=e1235]:
+                        - listitem [ref=e1236]:
+                          - generic [ref=e1237]:
+                            - text: View all
+                            - link "DATAMAXIS jobs in Farmington Hills, MI" [ref=e1238] [cursor=pointer]:
+                              - /url: /q-datamaxis-l-farmington-hills,-mi-jobs.html
+                            - text: "-"
+                            - link "Farmington Hills jobs" [ref=e1239] [cursor=pointer]:
+                              - /url: /l-farmington-hills,-mi-jobs.html
+                            - text: "-"
+                            - link "AI Developer jobs in Farmington Hills, MI" [ref=e1240] [cursor=pointer]:
+                              - /url: /q-ai-developer-l-farmington-hills,-mi-jobs.html
+                        - listitem [ref=e1241]:
+                          - generic [ref=e1242]:
+                            - text: "Salary Search:"
+                            - link "AI Engineer / Applied AI Developer salaries" [ref=e1243] [cursor=pointer]:
+                              - /url: /career/salaries/AI%20Developer/Farmington%20Hills,%20MI?campaignid=serp-more&fromjk=0a0405e16917fa07&from=serp-more
+              - listitem
+              - listitem [ref=e1245]:
+                - generic [ref=e1247]:
+                  - generic:
+                    - generic [ref=e1250]:
+                      - heading "full details of Azure Data Engineer - AI Integration Specialist with Microsoft Fabric and Power BI Expertise" [level=2] [ref=e1252]:
+                        - button "full details of Azure Data Engineer - AI Integration Specialist with Microsoft Fabric and Power BI Expertise" [ref=e1253] [cursor=pointer]: Azure Data Engineer - AI Integration Specialist with Microsoft Fabric and Power BI Expertise
+                      - generic [ref=e1256]:
+                        - generic [ref=e1258]: HJ Software
+                        - generic [ref=e1259]: Farmington Hills, MI 48331
+                      - button "Save job Toggle" [ref=e1261] [cursor=pointer]:
+                        - img [ref=e1262]
+                    - generic [ref=e1264]:
+                      - list [ref=e1266]:
+                        - listitem [ref=e1267]: Hands-on experience with data modeling, ETL pipelines, and big data frameworks.
+                        - listitem [ref=e1268]: The ideal candidate will have a minimum of 5 years of experience in Azure data…
+                      - list [ref=e1272]:
+                        - listitem [ref=e1273]:
+                          - generic [ref=e1274]:
+                            - text: View all
+                            - link "HJ Software jobs in Farmington Hills, MI" [ref=e1275] [cursor=pointer]:
+                              - /url: /q-hj-software-l-farmington-hills,-mi-jobs.html
+                            - text: "-"
+                            - link "Farmington Hills jobs" [ref=e1276] [cursor=pointer]:
+                              - /url: /l-farmington-hills,-mi-jobs.html
+                            - text: "-"
+                            - link "Data Integration Specialist jobs in Farmington Hills, MI" [ref=e1277] [cursor=pointer]:
+                              - /url: /q-data-integration-specialist-l-farmington-hills,-mi-jobs.html
+                        - listitem [ref=e1278]:
+                          - generic [ref=e1279]:
+                            - text: "Salary Search:"
+                            - link "Azure Data Engineer - AI Integration Specialist with Microsoft Fabric and Power BI Expertise salaries" [ref=e1280] [cursor=pointer]:
+                              - /url: /career/salaries/Data%20Integration%20Specialist/Farmington%20Hills,%20MI?campaignid=serp-more&fromjk=aa11c751f85dedec&from=serp-more
+            - navigation "pagination" [ref=e1282]:
+              - list [ref=e1283]:
+                - listitem [ref=e1284]:
+                  - link "1" [ref=e1285] [cursor=pointer]:
+                    - /url: "#"
+                - listitem [ref=e1286]:
+                  - link "2" [ref=e1287] [cursor=pointer]:
+                    - /url: /jobs?q=data+engineer+ai&l=Detroit%2C+MI&radius=25&start=10
+                - listitem [ref=e1288]:
+                  - link "3" [ref=e1289] [cursor=pointer]:
+                    - /url: /jobs?q=data+engineer+ai&l=Detroit%2C+MI&radius=25&start=20
+                - listitem [ref=e1290]:
+                  - link "4" [ref=e1291] [cursor=pointer]:
+                    - /url: /jobs?q=data+engineer+ai&l=Detroit%2C+MI&radius=25&start=30
+                - listitem [ref=e1292]:
+                  - link "5" [ref=e1293] [cursor=pointer]:
+                    - /url: /jobs?q=data+engineer+ai&l=Detroit%2C+MI&radius=25&start=40
+                - listitem [ref=e1294]:
+                  - link "Next Page" [ref=e1295] [cursor=pointer]:
+                    - /url: /jobs?q=data+engineer+ai&l=Detroit%2C+MI&radius=25&start=10
+                    - img [ref=e1296]
+            - generic [ref=e1302]:
+              - generic [ref=e1303]:
+                - generic [ref=e1305]:
+                  - text: Get email updates for the latest
+                  - strong [ref=e1306]: data engineer ai
+                  - text: jobs in
+                  - strong [ref=e1307]: Detroit, MI
+                - generic [ref=e1308] [cursor=pointer]:
+                  - switch [ref=e1309]
+                  - img [ref=e1312]
+              - paragraph [ref=e1315]:
+                - text: By creating a job alert, you agree to our
+                - link "Terms (opens in a new tab)" [ref=e1316] [cursor=pointer]:
+                  - /url: /legal?hl=en
+                  - text: Terms
+                  - img [ref=e1317]
+                - text: . You can change your consent settings at any time by unsubscribing or as detailed in our terms.
+            - generic [ref=e1320]:
+              - heading "Resume Resources:" [level=2] [ref=e1321]
+              - list [ref=e1322]:
+                - listitem [ref=e1323]:
+                  - link "Resume Samples" [ref=e1324] [cursor=pointer]:
+                    - /url: https://www.indeed.com/career-advice/resume-samples?from=jobsearch_footer
+                - text: "-"
+                - listitem [ref=e1325]:
+                  - link "Resume Templates" [ref=e1326] [cursor=pointer]:
+                    - /url: https://www.indeed.com/profile/resume-templates?from=jobsearch_footer
+            - generic [ref=e1327]:
+              - heading "Career Resources:" [level=2] [ref=e1328]
+              - list [ref=e1329]:
+                - listitem [ref=e1330]:
+                  - link "Career Explorer" [ref=e1331] [cursor=pointer]:
+                    - /url: /career/salaries?from=jobsearch_footer
+                - text: "-"
+                - listitem [ref=e1332]:
+                  - link "Explore High Paying Jobs" [ref=e1333] [cursor=pointer]:
+                    - /url: /explorer/
+            - generic [ref=e1334]:
+              - heading "Employer Resources:" [level=2] [ref=e1335]
+              - list [ref=e1336]:
+                - listitem [ref=e1337]:
+                  - link "How to Write a Job Description" [ref=e1338] [cursor=pointer]:
+                    - /url: /hire/how-to-write-a-job-description?from=jobsearch_footer
+                - text: "-"
+                - listitem [ref=e1339]:
+                  - link "How to Hire Employees" [ref=e1340] [cursor=pointer]:
+                    - /url: /hire/how-to-hire?from=jobsearch_footer
+          - generic "Job Post Details" [ref=e1342]:
+            - button "Return to Search Result" [ref=e1343]
+            - heading "Job Post Details" [level=2] [ref=e1344]
+            - generic [ref=e1348]:
+              - generic [ref=e1350]:
+                - generic [ref=e1351]:
+                  - heading "Senior Forward Deployed Engineer, Microsoft AI & Data - job post" [level=2] [ref=e1353]:
+                    - generic [ref=e1354]:
+                      - text: Senior Forward Deployed Engineer, Microsoft AI & Data
+                      - generic [ref=e1355]: "- job post"
+                  - generic [ref=e1359]:
+                    - generic [ref=e1360]:
+                      - link "Deloitte (opens in a new tab)" [ref=e1363] [cursor=pointer]:
+                        - /url: https://www.indeed.com/cmp/Deloitte?campaignid=mobvjcmp&from=mobviewjob&tk=1jn5tie0vg3if800&fromjk=a683a071688950de
+                        - text: Deloitte
+                        - img [ref=e1364]
+                      - generic [ref=e1366]:
+                        - generic [ref=e1367]: · 3.9
+                        - generic [ref=e1368]: 3.9 out of 5 stars
+                        - img [ref=e1369]
+                    - generic [ref=e1372]: 1001 Woodward Ave Ste 700, Detroit, MI 48226
+                - generic [ref=e1375]:
+                  - generic [ref=e1376]: $130,800 - $241,000 a year
+                  - generic [ref=e1377]: "- Full-time"
+                - generic [ref=e1379]:
+                  - generic [ref=e1380]: You must create an Indeed account before continuing to the company website to apply
+                  - button "Apply on company site (opens in a new tab)" [ref=e1386] [cursor=pointer]:
+                    - generic [ref=e1387]: Apply on company site
+                    - img [ref=e1388]
+                  - button "Save job" [ref=e1393] [cursor=pointer]:
+                    - img "save-icon" [ref=e1394]
+                  - button "Share Job" [ref=e1396] [cursor=pointer]
+              - generic [ref=e1399]:
+                - generic [ref=e1400]:
+                  - generic [ref=e1406]:
+                    - generic [ref=e1407]:
+                      - generic [ref=e1408]:
+                        - heading "Profile insights" [level=2] [ref=e1409]
+                        - text: Find out how your skills align with the job description
+                      - generic [ref=e1410]:
+                        - group "Skills" [ref=e1411]:
+                          - img [ref=e1412]
+                          - generic [ref=e1414]:
+                            - heading "Skills" [level=3] [ref=e1415]
+                            - group "Do you have experience in Technical solutions implementation?" [ref=e1416]:
+                              - generic [ref=e1418]:
+                                - text: Do you have experience in
+                                - strong [ref=e1419]: Technical solutions implementation
+                                - text: "?"
+                              - generic [ref=e1420]:
+                                - button "Yes" [ref=e1421] [cursor=pointer]:
+                                  - generic [ref=e1422]: "Yes"
+                                - button "No" [ref=e1423] [cursor=pointer]:
+                                  - generic [ref=e1424]: "No"
+                        - group "Education" [ref=e1425]:
+                          - img [ref=e1426]
+                          - generic [ref=e1428]:
+                            - heading "Education" [level=3] [ref=e1429]
+                            - group "Do you have a Bachelor's degree?" [ref=e1430]:
+                              - generic [ref=e1432]:
+                                - text: Do you have a
+                                - strong [ref=e1433]: Bachelor's degree
+                                - text: "?"
+                              - generic [ref=e1434]:
+                                - button "Yes" [ref=e1435] [cursor=pointer]:
+                                  - generic [ref=e1436]: "Yes"
+                                - button "No" [ref=e1437] [cursor=pointer]:
+                                  - generic [ref=e1438]: "No"
+                    - separator [ref=e1439]:
+                      - generic [ref=e1440]: "&nbsp;"
+                  - generic [ref=e1446]:
+                    - generic [ref=e1447]:
+                      - heading "Job details" [level=2] [ref=e1449]
+                      - generic [ref=e1450]:
+                        - group "Pay" [ref=e1451]:
+                          - img [ref=e1452]
+                          - generic [ref=e1454]:
+                            - heading "Pay" [level=3] [ref=e1455]
+                            - list [ref=e1457]:
+                              - listitem [ref=e1458]:
+                                - generic [ref=e1463]: $130,800 - $241,000 a year
+                        - group "Job type" [ref=e1464]:
+                          - img [ref=e1465]
+                          - generic [ref=e1468]:
+                            - heading "Job type" [level=3] [ref=e1469]
+                            - list [ref=e1471]:
+                              - listitem [ref=e1472]:
+                                - generic [ref=e1477]: Full-time
+                    - separator [ref=e1478]:
+                      - generic [ref=e1479]: "&nbsp;"
+                  - heading "Full job description" [level=2] [ref=e1481]
+                  - generic [ref=e1483]:
+                    - text: At Deloitte, Forward Deployed Engineers (FDE) don't just build AI solutions, they help clients turn AI ambition into enterprise-scale impact, pairing leading class engineering with pod-based delivery and vertical expertise. If you thrive at the intersection of product, engineering, problem-solving, and client impact, this role puts you at the forefront of AI transformations.
+                    - text: Work you'll do
+                    - text: "As a Senior Microsoft AI&Data FDE, you will work side by side with senior functional and technical client team members to rapidly prototype and deliver high-impact GenAI-enabled solutions. This requires a highly motivated practitioner who moves with speed and precision, building working software, engaging confidently with senior stakeholders and engineers to bring measurable business impact from day one. Additional responsibilities include:"
+                    - text: Client Engagement
+                    - list [ref=e1484]:
+                      - listitem [ref=e1485]: Embed with clients to identify business needs and translate high-value GenAI use cases into solutions.
+                      - listitem [ref=e1486]: Partner with leaders, product owners, architects, and engineers to align priorities and delivery.
+                      - listitem [ref=e1487]: Lead working sessions to shape solutions and drive client outcomes.
+                      - listitem [ref=e1488]: Prototype and deliver working AI solutions using industry expertise and emerging capabilities.
+                      - listitem [ref=e1489]: Contribute independently within an FDE pod while mentoring newer team members.
+                      - listitem [ref=e1490]: Coach client teams and end users on platform capabilities and AI enablement, while building trusted relationships, managing expectations, and supporting long-term engagement success.
+                      - listitem [ref=e1491]: Drive end-to-end sales and delivery support by developing demos/POCs, contributing to proposals and orals, articulating business value, and documenting solutions for smooth client handoff and knowledge transfer.
+                      - listitem [ref=e1492]: Strengthen team and organizational impact by mentoring other FDEs through design/code reviews and feedback, while contributing reusable components to intellectual capital.
+                    - text: Solution Engineering
+                    - list [ref=e1493]:
+                      - listitem [ref=e1494]: Build AI-enabled solutions, agentic platforms, and workflows across enterprise AI platforms.
+                      - listitem [ref=e1495]: Develop scalable AI engineering patterns, tool-use approaches, and human-in-the-loop controls.
+                      - listitem [ref=e1496]: Apply architecture decisions that balance quality, safety, latency, cost, and model risk.
+                      - listitem [ref=e1497]: Deliver production-quality code using strong practices in testing, CI/CD, logging, versioning, and documentation.
+                      - listitem [ref=e1498]: Design extensible functionality, support sprint sizing, and align solutions with senior team members.
+                      - listitem [ref=e1499]: Contribute reusable assets including code, prompt libraries, runbooks, and reference implementations.
+                    - text: Recruiting for this role ends on 10/9/26.
+                    - text: The team
+                    - text: AI & Engineering leverages cutting-edge engineering capabilities to build, deploy, and operate integrated/verticalized sector solutions in software, data, AI, network, and hybrid cloud infrastructure. These solutions are powered by engineering for business advantage, transforming mission-critical operations. We enable clients to stay ahead with the latest advancements by transforming engineering teams and modernizing technology & data platforms. Our delivery models are tailored to meet each client's unique requirements.
+                    - text: Required qualifications
+                    - list [ref=e1500]:
+                      - listitem [ref=e1501]: Bachelor's degree (or equivalent) in Computer Science, Data Science or Engineering.
+                      - listitem [ref=e1502]: 5+ years of experience in software engineering, data engineering, data science, or analytics engineering.
+                    - list [ref=e1503]:
+                      - listitem [ref=e1504]: 1+ years of hands-on experience building and deploying GenAI/LLM-powered solutions in client or production environments
+                      - listitem [ref=e1505]: 1+ years of experience with Microsoft AI&Data including hands on experience with Azure AI Foundry.
+                      - listitem [ref=e1506]: 1+ years of experience leading project workstreams/engagements and translating business problems into AI solutions
+                      - listitem [ref=e1507]: 1+ years of experience building reliable, maintainable, and well-documented code
+                    - list [ref=e1508]:
+                      - listitem [ref=e1509]: Ability to travel 50%, on average, based on the work you do and the clients and industries/sectors you serve
+                      - listitem [ref=e1510]: Limited immigration sponsorship may be available
+                    - text: Preferred qualifications
+                    - list [ref=e1511]:
+                      - listitem [ref=e1512]: Experience with cloud environments (AWS, Azure, and/or Google Cloud) and common platform services (storage, compute, IAM, networking)
+                      - listitem [ref=e1513]: Demonstrated ability to work directly alongside client technical teams and program stakeholders in fast-paced, ambiguous delivery environments
+                    - list [ref=e1514]:
+                      - listitem [ref=e1515]: Data engineering experience with Spark, Airflow/dbt, streaming, data modeling or ML/data science background feature engineering, experimentation or model evaluation
+                      - listitem [ref=e1516]: "Experience with MLOps/LLMOps practices: evaluation frameworks, model monitoring, and prompt management"
+                      - listitem [ref=e1517]: Experience integrating LLM solutions with enterprise systems via APIs, microservices, or event-driven architectures
+                      - listitem [ref=e1518]: Experience operating within hybrid onshore/offshore teams
+                      - listitem [ref=e1519]: Familiarity with security, privacy, and compliance considerations
+                    - text: The wage range for this role takes into account the wide range of factors that are considered in making compensation decisions including but not limited to skill sets; experience and training; licensure and certifications; and other business and organizational needs. The disclosed range estimate has not been adjusted for the applicable geographic differential associated with the location at which the position may be filled. At Deloitte, it is not typical for an individual to be hired at or near the top of the range for their role and compensation decisions are dependent on the facts and circumstances of each case. A reasonable estimate of the current range is $130,800 - $241,000
+                    - text: You may also be eligible to participate in a discretionary annual incentive program, subject to the rules governing the program, whereby an award, if any, depends on various factors, including, without limitation, individual and organizational performance.
+                  - separator [ref=e1520]:
+                    - generic [ref=e1521]: "&nbsp;"
+                - generic [ref=e1522]:
+                  - generic [ref=e1523]:
+                    - heading "Explore other jobs" [level=2] [ref=e1524]
+                    - heading "Discover opportunities beyond Deloitte" [level=2] [ref=e1525]
+                  - separator:
+                    - generic [ref=e1526]: "&nbsp;"
+                - button "Report job" [ref=e1533] [cursor=pointer]: Report job
+            - button "Return to Search Result" [ref=e1535]
+      - contentinfo [ref=e1540]:
+        - generic [ref=e1541]:
+          - list [ref=e1542]:
+            - listitem [ref=e1543]:
+              - link "Hiring Lab" [ref=e1545] [cursor=pointer]:
+                - /url: https://www.hiringlab.org
+            - listitem [ref=e1546]:
+              - link "Career advice" [ref=e1548] [cursor=pointer]:
+                - /url: https://www.indeed.com/career-advice
+            - listitem [ref=e1549]:
+              - link "Browse jobs" [ref=e1551] [cursor=pointer]:
+                - /url: https://www.indeed.com/browsejobs
+            - listitem [ref=e1552]:
+              - link "Browse companies" [ref=e1554] [cursor=pointer]:
+                - /url: https://www.indeed.com/companies/browse-companies
+            - listitem [ref=e1555]:
+              - link "Salaries" [ref=e1557] [cursor=pointer]:
+                - /url: https://www.indeed.com/career/salaries
+            - listitem [ref=e1558]:
+              - link "Indeed Events" [ref=e1560] [cursor=pointer]:
+                - /url: https://www.indeedevents.com/
+            - listitem [ref=e1561]:
+              - link "Work at Indeed" [ref=e1563] [cursor=pointer]:
+                - /url: https://www.indeed.com/cmp/Indeed/about
+            - listitem [ref=e1564]:
+              - link "Countries" [ref=e1566] [cursor=pointer]:
+                - /url: https://www.indeed.com/worldwide
+            - listitem [ref=e1567]:
+              - link "About" [ref=e1569] [cursor=pointer]:
+                - /url: https://www.indeed.com/about
+            - listitem [ref=e1570]:
+              - link "Help" [ref=e1572] [cursor=pointer]:
+                - /url: https://www.indeed.com/help
+            - listitem [ref=e1573]:
+              - link "ESG at Indeed" [ref=e1575] [cursor=pointer]:
+                - /url: https://www.indeed.com/esg?from=gnav-jobsearch--indeedmobile
+          - list [ref=e1576]:
+            - listitem [ref=e1577]: © 2026 Indeed
+            - listitem [ref=e1578]:
+              - link "Your Privacy Choices" [ref=e1580] [cursor=pointer]:
+                - /url: https://www.indeed.com/legal/ccpa-dns?hl=en
+                - text: Your Privacy Choices
+                - img [ref=e1582]
+            - listitem [ref=e1587]:
+              - link "Accessibility at Indeed" [ref=e1589] [cursor=pointer]:
+                - /url: https://www.indeed.com/esg/accessibility?hl=en
+            - listitem [ref=e1590]:
+              - link "Privacy Center and Ad Choices" [ref=e1592] [cursor=pointer]:
+                - /url: https://hrtechprivacy.com/brands/indeed#privacypolicy
+            - listitem [ref=e1593]:
+              - link "Terms" [ref=e1595] [cursor=pointer]:
+                - /url: https://www.indeed.com/legal?hl=en
+          - list:
+            - listitem

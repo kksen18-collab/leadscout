@@ -1,0 +1,467 @@
+- generic [active] [ref=e1]:
+  - generic:
+    - generic:
+      - link "Skip to main content" [ref=e2] [cursor=pointer]
+      - link "Accessibility help" [ref=e3] [cursor=pointer]:
+        - /url: https://support.google.com/websearch/answer/181196?hl=en
+      - link "Accessibility feedback" [ref=e4] [cursor=pointer]
+  - generic [ref=e9]:
+    - search [ref=e10]:
+      - generic [ref=e12]:
+        - link "Go to Google Home" [ref=e14] [cursor=pointer]:
+          - /url: https://www.google.com/webhp?hl=en&sa=X&ved=0ahUKEwj8xcbDxYyUAxXdkokEHVAEEPoQPAgJ
+          - img [ref=e15]
+        - generic [ref=e22]:
+          - generic [ref=e23]:
+            - combobox "Search" [ref=e26]: "\"machine learning engineer\" Detroit jobs \"machine learning engineer\" Detroit jobs"
+            - generic [ref=e27]:
+              - button "Clear" [ref=e29] [cursor=pointer]:
+                - img [ref=e31]
+              - generic [ref=e34]:
+                - button "Search by voice" [ref=e35] [cursor=pointer]:
+                  - img [ref=e36]
+                - button "Search by image" [ref=e38] [cursor=pointer]:
+                  - img [ref=e39]
+          - button "Search" [ref=e41] [cursor=pointer]:
+            - img [ref=e44]
+    - generic [ref=e46]:
+      - button "Settings" [ref=e48] [cursor=pointer]:
+        - img [ref=e51]
+      - generic [ref=e54]:
+        - button "Google apps" [ref=e56] [cursor=pointer]:
+          - img [ref=e57]
+        - link "Sign in" [ref=e61] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/search%3Fq%3D%2522machine%2Blearning%2Bengineer%2522%2BDetroit%2Bjobs&ec=futura_srp_og_si_72236_p
+  - generic [ref=e63]:
+    - navigation [ref=e69]:
+      - generic [ref=e75]:
+        - list [ref=e76]:
+          - listitem [ref=e77]:
+            - link "AI Mode" [ref=e80] [cursor=pointer]:
+              - /url: /search?q=%22machine+learning+engineer%22+Detroit+jobs&sca_esv=f626b95a298d7988&udm=50&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpyjlKjHcf0Gfll8GFgal4hcH_CSbh-ecHF6e0DRcn9hDo8EnTC7dSiGxV1OvrrtAoOKU3IrqbVFkZfH19j1Gai9vUJWTzIQ7_f7bqjWhjB6ZmRxcBdDauq46MpoS5GDaPfpZv-wxGU8NZq7MdOXliGn3tUzXANI5K_pcYZP_14KDYACDp0MLlZZXMv_3zO0yCIj-U-Q&aep=1&ntc=1&sa=X&ved=2ahUKEwj8xcbDxYyUAxXdkokEHVAEEPoQ2J8OegQIDhAI
+              - generic [ref=e83]: AI Mode
+          - listitem [ref=e84]:
+            - link "All" [disabled] [ref=e85]:
+              - generic [ref=e87]: All
+          - listitem [ref=e88]:
+            - link "Jobs" [ref=e89] [cursor=pointer]:
+              - /url: /search?sca_esv=f626b95a298d7988&udm=8&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpyjlKjHcf0Gfll8GFgal4hcH_CSbh-ecHF6e0DRcn9hDo8EnTC7dSiGxV1OvrrtAoOKU3IrqbVFkZfH19j1Gai9vUJWTzIQ7_f7bqjWhjB6ZmRxcBdDauq46MpoS5GDaPfpZv-wxGU8NZq7MdOXliGn3tUzXANI5K_pcYZP_14KDYACDp0MLlZZXMv_3zO0yCIj-U-Q&q=%22machine+learning+engineer%22+Detroit+jobs&sa=X&ved=2ahUKEwj8xcbDxYyUAxXdkokEHVAEEPoQs6gLegQIExAB
+              - generic [ref=e91]: Jobs
+          - listitem [ref=e92]:
+            - link "News" [ref=e93] [cursor=pointer]:
+              - /url: /search?sca_esv=f626b95a298d7988&q=%22machine+learning+engineer%22+Detroit+jobs&tbm=nws&source=lnms&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpyjlKjHcf0Gfll8GFgal4hcH_CSbh-ecHF6e0DRcn9hDo8EnTC7dSiGxV1OvrrtAoOKU3IrqbVFkZfH19j1Gai9vUJWTzIQ7_f7bqjWhjB6ZmRxcBdDauq46MpoS5GDaPfpZv-wxGU8NZq7MdOXliGn3tUzXANI5K_pcYZP_14KDYACDp0MLlZZXMv_3zO0yCIj-U-Q&sa=X&ved=2ahUKEwj8xcbDxYyUAxXdkokEHVAEEPoQ0pQJegQIFBAB
+              - generic [ref=e95]: News
+          - listitem [ref=e96]:
+            - link "Images" [ref=e97] [cursor=pointer]:
+              - /url: /search?sca_esv=f626b95a298d7988&udm=2&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpyjlKjHcf0Gfll8GFgal4hcH_CSbh-ecHF6e0DRcn9hDo8EnTC7dSiGxV1OvrrtAoOKU3IrqbVFkZfH19j1Gai9vUJWTzIQ7_f7bqjWhjB6ZmRxcBdDauq46MpoS5GDaPfpZv-wxGU8NZq7MdOXliGn3tUzXANI5K_pcYZP_14KDYACDp0MLlZZXMv_3zO0yCIj-U-Q&q=%22machine+learning+engineer%22+Detroit+jobs&sa=X&ved=2ahUKEwj8xcbDxYyUAxXdkokEHVAEEPoQtKgLegQIEhAB
+              - generic [ref=e99]: Images
+          - listitem [ref=e100]:
+            - link "Forums" [ref=e101] [cursor=pointer]:
+              - /url: /search?sca_esv=f626b95a298d7988&udm=18&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpyjlKjHcf0Gfll8GFgal4hcH_CSbh-ecHF6e0DRcn9hDo8EnTC7dSiGxV1OvrrtAoOKU3IrqbVFkZfH19j1Gai9vUJWTzIQ7_f7bqjWhjB6ZmRxcBdDauq46MpoS5GDaPfpZv-wxGU8NZq7MdOXliGn3tUzXANI5K_pcYZP_14KDYACDp0MLlZZXMv_3zO0yCIj-U-Q&q=%22machine+learning+engineer%22+Detroit+jobs&sa=X&ved=2ahUKEwj8xcbDxYyUAxXdkokEHVAEEPoQs6gLegQIERAB
+              - generic [ref=e103]: Forums
+          - listitem [ref=e104]:
+            - link "Videos" [ref=e105] [cursor=pointer]:
+              - /url: /search?sca_esv=f626b95a298d7988&udm=7&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpyjlKjHcf0Gfll8GFgal4hcH_CSbh-ecHF6e0DRcn9hDo8EnTC7dSiGxV1OvrrtAoOKU3IrqbVFkZfH19j1Gai9vUJWTzIQ7_f7bqjWhjB6ZmRxcBdDauq46MpoS5GDaPfpZv-wxGU8NZq7MdOXliGn3tUzXANI5K_pcYZP_14KDYACDp0MLlZZXMv_3zO0yCIj-U-Q&q=%22machine+learning+engineer%22+Detroit+jobs&sa=X&ved=2ahUKEwj8xcbDxYyUAxXdkokEHVAEEPoQtKgLegQIEBAB
+              - generic [ref=e107]: Videos
+          - listitem [ref=e108]:
+            - button "More filters" [ref=e109] [cursor=pointer]:
+              - generic "More filters" [ref=e110]:
+                - generic [ref=e111]:
+                  - generic [ref=e112]: More
+                  - img [ref=e114]
+        - button "Tools" [ref=e117] [cursor=pointer]:
+          - generic [ref=e119]:
+            - generic [ref=e120]: Tools
+            - img [ref=e122]
+    - navigation [ref=e125]:
+      - navigation [ref=e128]:
+        - list [ref=e135]:
+          - listitem [ref=e136]:
+            - link "Add Remote" [ref=e137] [cursor=pointer]:
+              - /url: /search?sca_esv=f626b95a298d7988&q=%22machine+learning+engineer%22+Detroit+jobs+remote&uds=ALYpb_ncDc7jTlmw6Mmq7NjuX5c-IIbmuN17vZnJaP4VY6fO-CQMozdhg-thMf_B-ApLNAug9qsO3TdRcCyXycT9etVQySUVgpwzXAh4QQOBszEldGyN1WF4a66NQaGoLU1i9s7SH5Olx2306Q5jWwJBu5_wzhEkYHX4ySKZfylY2nmBdsduoztzctFid62IjtirK-cupXrQ&sa=X&ved=2ahUKEwj8xcbDxYyUAxXdkokEHVAEEPoQxKsJKAB6BAgXEAE&ictx=0
+              - generic [ref=e139]: Remote
+          - listitem [ref=e140]:
+            - link "Add No degree" [ref=e141] [cursor=pointer]:
+              - /url: /search?sca_esv=f626b95a298d7988&q=%22machine+learning+engineer%22+Detroit+jobs+no+degree&uds=ALYpb_ncDc7jTlmw6Mmq7NjuX5c-e0T4soZBXa8N_OTZtfQIXp9W-hXorDyH1nK-_xtrfbMWvh62Qj-qvSz_-g2lGfwOn1j2mISXs-BAd4FE28-YOXWEkNAiEfG9l_KwITlyJJ3VRux9Pycrr9KhOFuS9XIIM-0kFSYMfQ7rR3azu7Cie5vlrxvru6_-BO-pBfH2ogrTHKRm&sa=X&ved=2ahUKEwj8xcbDxYyUAxXdkokEHVAEEPoQxKsJKAF6BAgYEAE&ictx=0
+              - generic [ref=e143]: No degree
+          - listitem [ref=e144]:
+            - listitem [ref=e146]:
+              - button "Job type" [ref=e148] [cursor=pointer]:
+                - generic [ref=e149]:
+                  - generic [ref=e150]: Job type
+                  - img [ref=e153]
+          - listitem [ref=e155]:
+            - listitem [ref=e157]:
+              - button "Date posted" [ref=e159] [cursor=pointer]:
+                - generic [ref=e160]:
+                  - generic [ref=e161]: Date posted
+                  - img [ref=e164]
+    - heading "Search Results" [level=1] [ref=e166]
+    - main [ref=e172]:
+      - generic [ref=e178]:
+        - heading "Results for Detroit, MI" [level=2] [ref=e179]:
+          - generic [ref=e180]:
+            - text: Results for
+            - text: Detroit, MI
+        - generic [ref=e182]:
+          - text: ∙
+          - button "Choose area" [ref=e183] [cursor=pointer]
+        - button "How location is used" [ref=e186] [cursor=pointer]:
+          - img [ref=e188]
+      - generic [ref=e193]:
+        - generic [ref=e196]:
+          - heading "Web results" [level=2] [ref=e197]
+          - generic [ref=e198]:
+            - generic [ref=e201]:
+              - link "Machine Learning Jobs, Employment in Detroit, MI Indeed https://www.indeed.com › q-machine-learning-l-detroit,-..." [ref=e203] [cursor=pointer]:
+                - /url: https://www.indeed.com/q-machine-learning-l-detroit,-mi-jobs.html
+                - heading "Machine Learning Jobs, Employment in Detroit, MI" [level=3] [ref=e204]
+                - generic [ref=e209]:
+                  - generic [ref=e211]: Indeed
+                  - generic [ref=e213]: https://www.indeed.com › q-machine-learning-l-detroit,-...
+              - button "About this result" [ref=e214] [cursor=pointer]:
+                - img [ref=e217]
+            - generic [ref=e220]:
+              - generic [ref=e221]:
+                - text: Applied Scientist - AI Trainer. Multiple openings. DataAnnotation. Remote in United States. $40 - $60 an hour ·
+                - emphasis [ref=e222]: Machine Learning Engineer
+                - text: . Easily apply. Often ...
+              - link "Read more" [ref=e223] [cursor=pointer]:
+                - /url: https://www.indeed.com/q-machine-learning-l-detroit,-mi-jobs.html#:~:text=Applied%20Scientist%20%2D%20AI%20Trainer,%2440%20%2D%20%2460%20an%20hour&text=Machine%20Learning%20Engineer,Easily%20apply
+        - generic [ref=e227]:
+          - generic [ref=e230]:
+            - link "Machine Learning Engineer jobs in Detroit, Michigan, ... LinkedIn https://www.linkedin.com › jobs › machine-learning-eng..." [ref=e232] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/machine-learning-engineer-jobs-detroit-mi
+              - heading "Machine Learning Engineer jobs in Detroit, Michigan, ..." [level=3] [ref=e233]
+              - generic [ref=e238]:
+                - generic [ref=e240]: LinkedIn
+                - generic [ref=e242]: https://www.linkedin.com › jobs › machine-learning-eng...
+            - button "About this result" [ref=e243] [cursor=pointer]:
+              - img [ref=e246]
+          - generic [ref=e249]:
+            - generic [ref=e250]:
+              - text: "436"
+              - emphasis [ref=e251]: Machine Learning Engineer Jobs
+              - text: in
+              - emphasis [ref=e252]: Detroit
+              - text: ", Michigan, United States (34 new). Senior AI/ML Engineer. Senior AI/ML Engineer. General Motors."
+            - link "Read more" [ref=e253] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/machine-learning-engineer-jobs-detroit-mi#:~:text=436%20Machine%20Learning%20Engineer%20Jobs,General%20Motors
+        - generic [ref=e257]:
+          - generic [ref=e260]:
+            - link "$100k-$240k Machine Learning Engineer Jobs in Detroit, MI ZipRecruiter https://www.ziprecruiter.com › Jobs › -in-Detroit,MI" [ref=e262] [cursor=pointer]:
+              - /url: https://www.ziprecruiter.com/Jobs/Machine-Learning-Engineer/-in-Detroit,MI
+              - heading "$100k-$240k Machine Learning Engineer Jobs in Detroit, MI" [level=3] [ref=e263]
+              - generic [ref=e268]:
+                - generic [ref=e270]: ZipRecruiter
+                - generic [ref=e272]: https://www.ziprecruiter.com › Jobs › -in-Detroit,MI
+            - button "About this result" [ref=e273] [cursor=pointer]:
+              - img [ref=e276]
+          - generic [ref=e280]:
+            - text: Browse 1000+
+            - emphasis [ref=e281]: DETROIT
+            - text: ", MI"
+            - emphasis [ref=e282]: MACHINE LEARNING ENGINEER jobs
+            - text: ($100k-$240k) from companies now hiring with openings.
+        - generic [ref=e287]:
+          - generic [ref=e288]:
+            - heading "Jobs" [level=2] [ref=e290]
+            - button "Follow" [ref=e292]:
+              - generic [ref=e294]: Follow
+          - tablist [ref=e296]:
+            - generic [ref=e298]:
+              - tab "Job postings" [selected] [ref=e300] [cursor=pointer]:
+                - generic [ref=e302]: Job postings
+              - tab "Saved jobs" [ref=e303] [cursor=pointer]:
+                - generic [ref=e306]: Saved jobs
+              - tab "Following" [ref=e307] [cursor=pointer]:
+                - generic [ref=e309]: Following
+          - generic [ref=e311]:
+            - generic [ref=e314]:
+              - button "AI/ML Engineer (AWS) Reply Detroit, MI • via Indeed Add AI/ML Engineer (AWS) to saves list Share Posted 4 days ago Salary $120K–$155K a year Employment Type Full-time" [ref=e318] [cursor=pointer]:
+                - generic [ref=e323]:
+                  - generic [ref=e324]:
+                    - generic [ref=e325]:
+                      - generic [ref=e326]: AI/ML Engineer (AWS)
+                      - generic [ref=e327]: Reply
+                      - generic [ref=e328]: Detroit, MI • via Indeed
+                    - generic [ref=e329]:
+                      - button "Add AI/ML Engineer (AWS) to saves list" [ref=e331]:
+                        - img [ref=e335]
+                      - button "Share" [ref=e337]:
+                        - img [ref=e341]
+                  - generic [ref=e343]:
+                    - generic [ref=e344]:
+                      - img [ref=e346]
+                      - generic "Posted 4 days ago" [ref=e349]: 4 days ago
+                    - generic [ref=e350]:
+                      - img [ref=e352]
+                      - generic "Salary $120K–$155K a year" [ref=e354]: 120K–155K a year
+                    - generic [ref=e355]:
+                      - img [ref=e357]
+                      - generic "Employment Type Full-time" [ref=e359]: Full-time
+              - button "AI/Machine Learning Engineer (MLLM) - Automotive industry Akkodis Detroit, MI • via WhatJobs Add AI/Machine Learning Engineer (MLLM) - Automotive industry to saves list Share Posted 5 days ago Employment Type Full-time Dental insurance Health insurance Paid time off" [ref=e364] [cursor=pointer]:
+                - generic [ref=e369]:
+                  - generic [ref=e370]:
+                    - generic [ref=e371]:
+                      - generic [ref=e372]: AI/Machine Learning Engineer (MLLM) - Automotive industry
+                      - generic [ref=e373]: Akkodis
+                      - generic [ref=e374]: Detroit, MI • via WhatJobs
+                    - generic [ref=e375]:
+                      - button "Add AI/Machine Learning Engineer (MLLM) - Automotive industry to saves list" [ref=e377]:
+                        - img [ref=e381]
+                      - button "Share" [ref=e383]:
+                        - img [ref=e387]
+                  - generic [ref=e389]:
+                    - generic [ref=e390]:
+                      - img [ref=e392]
+                      - generic "Posted 5 days ago" [ref=e395]: 5 days ago
+                    - generic [ref=e396]:
+                      - img [ref=e398]
+                      - generic "Employment Type Full-time" [ref=e400]: Full-time
+                    - generic [ref=e401]:
+                      - img [ref=e403]
+                      - generic [ref=e408]: Dental insurance
+                    - generic [ref=e409]:
+                      - img [ref=e411]
+                      - generic [ref=e414]: Health insurance
+                    - generic [ref=e415]:
+                      - img [ref=e417]
+                      - generic [ref=e419]: Paid time off
+              - button "Senior ML Engineer, AV Simulation & RL (Remote) General Motors Detroit, MI • via BeBee Add Senior ML Engineer, AV Simulation & RL (Remote) to saves list Share Posted 3 days ago Employment Type Full-time Health insurance" [ref=e424] [cursor=pointer]:
+                - generic [ref=e429]:
+                  - generic [ref=e430]:
+                    - generic [ref=e431]:
+                      - generic [ref=e432]: Senior ML Engineer, AV Simulation & RL (Remote)
+                      - generic [ref=e433]: General Motors
+                      - generic [ref=e434]: Detroit, MI • via BeBee
+                    - generic [ref=e435]:
+                      - button "Add Senior ML Engineer, AV Simulation & RL (Remote) to saves list" [ref=e437]:
+                        - img [ref=e441]
+                      - button "Share" [ref=e443]:
+                        - img [ref=e447]
+                  - generic [ref=e449]:
+                    - generic [ref=e450]:
+                      - img [ref=e452]
+                      - generic "Posted 3 days ago" [ref=e455]: 3 days ago
+                    - generic [ref=e456]:
+                      - img [ref=e458]
+                      - generic "Employment Type Full-time" [ref=e460]: Full-time
+                    - generic [ref=e461]:
+                      - img [ref=e463]
+                      - generic [ref=e466]: Health insurance
+            - link "100+ more jobs" [ref=e471] [cursor=pointer]:
+              - /url: /search?q=%22machine+learning+engineer%22+Detroit+jobs&sca_esv=f626b95a298d7988&udm=8&sa=X&ved=2ahUKEwj8xcbDxYyUAxXdkokEHVAEEPoQ3L8LegQIKRAM
+              - separator [ref=e472]
+              - generic [ref=e473]:
+                - generic [ref=e474]: 100+ more jobs
+                - img [ref=e476]
+          - generic [ref=e479]:
+            - group [ref=e480]:
+              - button "Feedback" [ref=e481] [cursor=pointer]
+            - link "Learn more" [ref=e482] [cursor=pointer]:
+              - /url: https://support.google.com/websearch/?p=job_search_box&hl=en
+        - generic [ref=e485]:
+          - heading "Web results" [level=2] [ref=e486]
+          - generic [ref=e487]:
+            - generic [ref=e490]:
+              - link "165 machine learning engineer Jobs in Detroit, MI, April 2026 Glassdoor https://www.glassdoor.com › Job › detroit-machine-lear..." [ref=e492] [cursor=pointer]:
+                - /url: https://www.glassdoor.com/Job/detroit-machine-learning-engineer-jobs-SRCH_IL.0,7_IM236_KO8,33.htm
+                - heading "165 machine learning engineer Jobs in Detroit, MI, April 2026" [level=3] [ref=e493]
+                - generic [ref=e498]:
+                  - generic [ref=e500]: Glassdoor
+                  - generic [ref=e502]: https://www.glassdoor.com › Job › detroit-machine-lear...
+              - button "About this result" [ref=e503] [cursor=pointer]:
+                - img [ref=e506]
+            - generic [ref=e510]:
+              - text: Search
+              - emphasis [ref=e511]: Machine learning engineer jobs
+              - text: in
+              - emphasis [ref=e512]: Detroit
+              - text: ", MI with company ratings & salaries. 165 open"
+              - emphasis [ref=e513]: jobs
+              - text: for
+              - emphasis [ref=e514]: Machine learning engineer
+              - text: in
+              - emphasis [ref=e515]: Detroit
+              - text: .
+        - generic [ref=e519]:
+          - generic [ref=e522]:
+            - link "Machine Learning jobs in Detroit LinkedIn https://www.linkedin.com › jobs › machine-learning-jobs..." [ref=e524] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/machine-learning-jobs-detroit-mi
+              - heading "Machine Learning jobs in Detroit" [level=3] [ref=e525]
+              - generic [ref=e530]:
+                - generic [ref=e532]: LinkedIn
+                - generic [ref=e534]: https://www.linkedin.com › jobs › machine-learning-jobs...
+            - button "About this result" [ref=e535] [cursor=pointer]:
+              - img [ref=e538]
+          - generic [ref=e541]:
+            - generic [ref=e542]:
+              - text: Today's top Machine Learning
+              - emphasis [ref=e543]: jobs
+              - text: in
+              - emphasis [ref=e544]: Detroit
+              - text: . Leverage your professional ...
+              - emphasis [ref=e545]: Machine Learning Engineer
+              - text: .
+              - emphasis [ref=e546]: Machine Learning Engineer
+              - text: . HTC Global Services.
+            - link "Read more" [ref=e547] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/machine-learning-jobs-detroit-mi#:~:text=Machine%20Learning%20Engineer,HTC%20Global%20Services
+        - generic [ref=e551]:
+          - generic [ref=e554]:
+            - link "Machine Learning Engineer jobs in Detroit, Mi Indeed https://www.indeed.com › q-machine-learning-engineer-l..." [ref=e556] [cursor=pointer]:
+              - /url: https://www.indeed.com/q-machine-learning-engineer-l-detroit,-mi-jobs.html
+              - heading "Machine Learning Engineer jobs in Detroit, Mi" [level=3] [ref=e557]
+              - generic [ref=e562]:
+                - generic [ref=e564]: Indeed
+                - generic [ref=e566]: https://www.indeed.com › q-machine-learning-engineer-l...
+            - button "About this result" [ref=e567] [cursor=pointer]:
+              - img [ref=e570]
+          - generic [ref=e574]:
+            - text: "365"
+            - emphasis [ref=e575]: Machine Learning Engineer jobs
+            - text: available in
+            - emphasis [ref=e576]: Detroit
+            - text: ", MI on Indeed.com. Apply to Senior Engineer, Lead Engineer, Engineer and more!"
+        - generic [ref=e580]:
+          - generic [ref=e583]:
+            - link "Machine Learning Engineer at Detroit, MI 48208 - Job Code Pure Michigan Talent Connect https://jobs.mitalent.org › job-seeker › job-details › JobC..." [ref=e585] [cursor=pointer]:
+              - /url: https://jobs.mitalent.org/job-seeker/job-details/JobCode/376534535
+              - heading "Machine Learning Engineer at Detroit, MI 48208 - Job Code" [level=3] [ref=e586]
+              - generic [ref=e591]:
+                - generic [ref=e593]: Pure Michigan Talent Connect
+                - generic [ref=e595]: https://jobs.mitalent.org › job-seeker › job-details › JobC...
+            - button "About this result" [ref=e596] [cursor=pointer]:
+              - img [ref=e599]
+          - generic [ref=e602]:
+            - generic [ref=e603]:
+              - text: As a
+              - emphasis [ref=e604]: Machine Learning Engineer
+              - text: ", you will prepare datasets, train and optimize models, and maintain and improve model inference services. You will learn and ..."
+            - link "Read more" [ref=e605] [cursor=pointer]:
+              - /url: https://jobs.mitalent.org/job-seeker/job-details/JobCode/376534535#:~:text=As%20a%20Machine%20Learning%20Engineer%2C,solving%20business%20problems%20across%20Indeed.
+        - generic [ref=e609]:
+          - generic [ref=e612]:
+            - link "machine learning engineer jobs in detroit, mi Dice https://www.dice.com › jobs › q-machine+learning+eng..." [ref=e614] [cursor=pointer]:
+              - /url: https://www.dice.com/jobs/q-machine+learning+engineer-l-detroit%2C+mi-jobs
+              - heading "machine learning engineer jobs in detroit, mi" [level=3] [ref=e615]
+              - generic [ref=e620]:
+                - generic [ref=e622]: Dice
+                - generic [ref=e624]: https://www.dice.com › jobs › q-machine+learning+eng...
+            - button "About this result" [ref=e625] [cursor=pointer]:
+              - img [ref=e628]
+          - generic [ref=e632]:
+            - emphasis [ref=e633]: machine learning engineer jobs
+            - text: in
+            - emphasis [ref=e634]: Detroit
+            - text: ", MI, USA. 238 results (7 new). Stefanini · Easy Apply ·"
+            - emphasis [ref=e635]: Machine Learning Engineer
+            - text: . Dearborn, Michigan. •. Today.
+        - generic [ref=e639]:
+          - generic [ref=e642]:
+            - link "machine learning engineer jobs in detroit, mi SimplyHired https://www.simplyhired.com › search › l=detroit,+mi" [ref=e644] [cursor=pointer]:
+              - /url: https://www.simplyhired.com/search?q=machine+learning+engineer&l=detroit%2C+mi
+              - heading "machine learning engineer jobs in detroit, mi" [level=3] [ref=e645]
+              - generic [ref=e650]:
+                - generic [ref=e652]: SimplyHired
+                - generic [ref=e654]: https://www.simplyhired.com › search › l=detroit,+mi
+            - button "About this result" [ref=e655] [cursor=pointer]:
+              - img [ref=e658]
+          - generic [ref=e662]:
+            - text: "Find your next career move: 159"
+            - emphasis [ref=e663]: machine learning engineer jobs
+            - text: are available in
+            - emphasis [ref=e664]: detroit
+            - text: ", mi. C++ Engineer - AI Trainer, R&D Firmware Engineer and more."
+      - generic [ref=e666]:
+        - generic [ref=e671]:
+          - heading "People also search for" [level=2] [ref=e673]
+          - generic [ref=e675]:
+            - generic [ref=e676]:
+              - link "Machine learning engineer detroit jobs salary" [ref=e680] [cursor=pointer]:
+                - /url: /search?sca_esv=f626b95a298d7988&q=Machine+learning+engineer+detroit+jobs+salary&sa=X&ved=2ahUKEwj8xcbDxYyUAxXdkokEHVAEEPoQ1QJ6BAgtEAE
+                - generic [ref=e681]:
+                  - generic [ref=e686]: Machine learning engineer detroit jobs salary
+                  - img [ref=e690]
+              - link "Machine learning engineer detroit jobs remote" [ref=e695] [cursor=pointer]:
+                - /url: /search?sca_esv=f626b95a298d7988&q=Machine+learning+engineer+detroit+jobs+remote&sa=X&ved=2ahUKEwj8xcbDxYyUAxXdkokEHVAEEPoQ1QJ6BAgxEAE
+                - generic [ref=e696]:
+                  - generic [ref=e701]: Machine learning engineer detroit jobs remote
+                  - img [ref=e705]
+              - link "Entry level machine learning engineer detroit jobs" [ref=e710] [cursor=pointer]:
+                - /url: /search?sca_esv=f626b95a298d7988&q=Entry+level+machine+learning+engineer+detroit+jobs&sa=X&ved=2ahUKEwj8xcbDxYyUAxXdkokEHVAEEPoQ1QJ6BAgwEAE
+                - generic [ref=e711]:
+                  - generic [ref=e716]: Entry level machine learning engineer detroit jobs
+                  - img [ref=e720]
+            - generic [ref=e722]:
+              - link "Machine learning engineer detroit jobs no experience needed" [ref=e726] [cursor=pointer]:
+                - /url: /search?sca_esv=f626b95a298d7988&q=Machine+learning+engineer+detroit+jobs+no+experience+needed&sa=X&ved=2ahUKEwj8xcbDxYyUAxXdkokEHVAEEPoQ1QJ6BAgvEAE
+                - generic [ref=e727]:
+                  - generic [ref=e732]: Machine learning engineer detroit jobs no experience needed
+                  - img [ref=e736]
+              - link "Machine learning engineer detroit jobs no experience" [ref=e741] [cursor=pointer]:
+                - /url: /search?sca_esv=f626b95a298d7988&q=Machine+learning+engineer+detroit+jobs+no+experience&sa=X&ved=2ahUKEwj8xcbDxYyUAxXdkokEHVAEEPoQ1QJ6BAguEAE
+                - generic [ref=e742]:
+                  - generic [ref=e747]: Machine learning engineer detroit jobs no experience
+                  - img [ref=e751]
+              - link "Junior machine learning engineer detroit jobs" [ref=e756] [cursor=pointer]:
+                - /url: /search?sca_esv=f626b95a298d7988&q=Junior+machine+learning+engineer+detroit+jobs&sa=X&ved=2ahUKEwj8xcbDxYyUAxXdkokEHVAEEPoQ1QJ6BAgsEAE
+                - generic [ref=e757]:
+                  - generic [ref=e762]: Junior machine learning engineer detroit jobs
+                  - img [ref=e766]
+        - navigation [ref=e768]:
+          - heading "Page Navigation" [level=1] [ref=e769]
+          - text: "1"
+          - link "Page 2" [ref=e772] [cursor=pointer]:
+            - /url: /search?q=%22machine+learning+engineer%22+Detroit+jobs&sca_esv=f626b95a298d7988&ei=q47uabzEA92lptQP0IjA0A8&start=10&sa=N&sstk=Af77f_dR1ua4iWm8oVB9NingS-Zr87giRTwL7Rw-gqDG7C6HhETme6rqCiof2guv-udPEo3Ufl6zAO1rSOIbpuJrA_6tGz19VU67fg&ved=2ahUKEwj8xcbDxYyUAxXdkokEHVAEEPoQ8tMDegQIKhAE
+            - text: "2"
+          - link "Page 3" [ref=e774] [cursor=pointer]:
+            - /url: /search?q=%22machine+learning+engineer%22+Detroit+jobs&sca_esv=f626b95a298d7988&ei=q47uabzEA92lptQP0IjA0A8&start=20&sa=N&sstk=Af77f_dR1ua4iWm8oVB9NingS-Zr87giRTwL7Rw-gqDG7C6HhETme6rqCiof2guv-udPEo3Ufl6zAO1rSOIbpuJrA_6tGz19VU67fg&ved=2ahUKEwj8xcbDxYyUAxXdkokEHVAEEPoQ8tMDegQIKhAG
+            - text: "3"
+          - link "Page 4" [ref=e776] [cursor=pointer]:
+            - /url: /search?q=%22machine+learning+engineer%22+Detroit+jobs&sca_esv=f626b95a298d7988&ei=q47uabzEA92lptQP0IjA0A8&start=30&sa=N&sstk=Af77f_dR1ua4iWm8oVB9NingS-Zr87giRTwL7Rw-gqDG7C6HhETme6rqCiof2guv-udPEo3Ufl6zAO1rSOIbpuJrA_6tGz19VU67fg&ved=2ahUKEwj8xcbDxYyUAxXdkokEHVAEEPoQ8tMDegQIKhAI
+            - text: "4"
+          - link "Page 5" [ref=e778] [cursor=pointer]:
+            - /url: /search?q=%22machine+learning+engineer%22+Detroit+jobs&sca_esv=f626b95a298d7988&ei=q47uabzEA92lptQP0IjA0A8&start=40&sa=N&sstk=Af77f_dR1ua4iWm8oVB9NingS-Zr87giRTwL7Rw-gqDG7C6HhETme6rqCiof2guv-udPEo3Ufl6zAO1rSOIbpuJrA_6tGz19VU67fg&ved=2ahUKEwj8xcbDxYyUAxXdkokEHVAEEPoQ8tMDegQIKhAK
+            - text: "5"
+          - link "Page 6" [ref=e780] [cursor=pointer]:
+            - /url: /search?q=%22machine+learning+engineer%22+Detroit+jobs&sca_esv=f626b95a298d7988&ei=q47uabzEA92lptQP0IjA0A8&start=50&sa=N&sstk=Af77f_dR1ua4iWm8oVB9NingS-Zr87giRTwL7Rw-gqDG7C6HhETme6rqCiof2guv-udPEo3Ufl6zAO1rSOIbpuJrA_6tGz19VU67fg&ved=2ahUKEwj8xcbDxYyUAxXdkokEHVAEEPoQ8tMDegQIKhAM
+            - text: "6"
+          - link "Page 7" [ref=e782] [cursor=pointer]:
+            - /url: /search?q=%22machine+learning+engineer%22+Detroit+jobs&sca_esv=f626b95a298d7988&ei=q47uabzEA92lptQP0IjA0A8&start=60&sa=N&sstk=Af77f_dR1ua4iWm8oVB9NingS-Zr87giRTwL7Rw-gqDG7C6HhETme6rqCiof2guv-udPEo3Ufl6zAO1rSOIbpuJrA_6tGz19VU67fg&ved=2ahUKEwj8xcbDxYyUAxXdkokEHVAEEPoQ8tMDegQIKhAO
+            - text: "7"
+          - link "Page 8" [ref=e784] [cursor=pointer]:
+            - /url: /search?q=%22machine+learning+engineer%22+Detroit+jobs&sca_esv=f626b95a298d7988&ei=q47uabzEA92lptQP0IjA0A8&start=70&sa=N&sstk=Af77f_dR1ua4iWm8oVB9NingS-Zr87giRTwL7Rw-gqDG7C6HhETme6rqCiof2guv-udPEo3Ufl6zAO1rSOIbpuJrA_6tGz19VU67fg&ved=2ahUKEwj8xcbDxYyUAxXdkokEHVAEEPoQ8tMDegQIKhAQ
+            - text: "8"
+          - link "Page 9" [ref=e786] [cursor=pointer]:
+            - /url: /search?q=%22machine+learning+engineer%22+Detroit+jobs&sca_esv=f626b95a298d7988&ei=q47uabzEA92lptQP0IjA0A8&start=80&sa=N&sstk=Af77f_dR1ua4iWm8oVB9NingS-Zr87giRTwL7Rw-gqDG7C6HhETme6rqCiof2guv-udPEo3Ufl6zAO1rSOIbpuJrA_6tGz19VU67fg&ved=2ahUKEwj8xcbDxYyUAxXdkokEHVAEEPoQ8tMDegQIKhAS
+            - text: "9"
+          - link "Page 10" [ref=e788] [cursor=pointer]:
+            - /url: /search?q=%22machine+learning+engineer%22+Detroit+jobs&sca_esv=f626b95a298d7988&ei=q47uabzEA92lptQP0IjA0A8&start=90&sa=N&sstk=Af77f_dR1ua4iWm8oVB9NingS-Zr87giRTwL7Rw-gqDG7C6HhETme6rqCiof2guv-udPEo3Ufl6zAO1rSOIbpuJrA_6tGz19VU67fg&ved=2ahUKEwj8xcbDxYyUAxXdkokEHVAEEPoQ8tMDegQIKhAU
+            - text: "10"
+          - heading "Next" [level=2] [ref=e790]:
+            - link "Next" [ref=e791] [cursor=pointer]:
+              - /url: /search?q=%22machine+learning+engineer%22+Detroit+jobs&sca_esv=f626b95a298d7988&ei=q47uabzEA92lptQP0IjA0A8&start=10&sa=N&sstk=Af77f_dR1ua4iWm8oVB9NingS-Zr87giRTwL7Rw-gqDG7C6HhETme6rqCiof2guv-udPEo3Ufl6zAO1rSOIbpuJrA_6tGz19VU67fg&ved=2ahUKEwj8xcbDxYyUAxXdkokEHVAEEPoQ8NMDegQIKhAW
+              - generic [ref=e793]: Next
+      - navigation
+    - contentinfo [ref=e794]:
+      - heading "Footer Links" [level=1] [ref=e795]
+      - generic [ref=e799]:
+        - generic [ref=e803]:
+          - button "Rochester, Michigan - From your IP address" [ref=e805] [cursor=pointer]:
+            - generic [ref=e806]: Rochester, Michigan
+            - generic [ref=e808]:
+              - text: "-"
+              - generic [ref=e809]: From your IP address
+          - text: "-"
+          - button "Update location" [ref=e811] [cursor=pointer]: Update location
+        - generic [ref=e814]:
+          - link "Help" [ref=e815] [cursor=pointer]:
+            - /url: https://support.google.com/websearch/?p=ws_results_help&hl=en&fg=1
+          - link "Send feedback" [ref=e816] [cursor=pointer]:
+            - /url: "#"
+          - link "Privacy" [ref=e817] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy?hl=en&fg=1
+          - link "Terms" [ref=e818] [cursor=pointer]:
+            - /url: https://policies.google.com/terms?hl=en&fg=1

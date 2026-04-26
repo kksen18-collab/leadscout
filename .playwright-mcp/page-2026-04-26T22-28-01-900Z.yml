@@ -1,0 +1,250 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#main_content"
+  - banner "header" [ref=e3]:
+    - region "Official government website" [ref=e4]:
+      - generic [ref=e7]:
+        - img "U.S. flag" [ref=e8]
+        - button "An official website of the United States government" [ref=e10] [cursor=pointer]
+    - navigation "primary navigation" [ref=e11]:
+      - generic [ref=e12]:
+        - link "USAJOBS Logo" [ref=e13] [cursor=pointer]:
+          - /url: https://www.usajobs.gov/
+          - img "USAJOBS Logo" [ref=e14]
+        - list [ref=e16]:
+          - listitem [ref=e17]:
+            - link "Sign in" [ref=e18] [cursor=pointer]:
+              - /url: /applicant/profile/dashboard/
+              - generic [ref=e20]: Sign in
+          - listitem [ref=e21]:
+            - link "Events" [ref=e22] [cursor=pointer]:
+              - /url: https://www.usajobs.gov/Event
+              - generic [ref=e24]: Events
+          - listitem [ref=e25]:
+            - link "Help Center (opens in a new window)" [ref=e26] [cursor=pointer]:
+              - /url: https://help.usajobs.gov/how-to
+              - generic [ref=e28]: Help Center
+          - listitem [ref=e29]:
+            - link "Search" [ref=e30] [cursor=pointer]:
+              - /url: https://www.usajobs.gov/Search/Results
+              - generic [ref=e32]: Search
+  - group "Find your federal government job Search tips" [ref=e35]:
+    - generic [ref=e36]:
+      - generic [ref=e37]: Find your federal government job
+      - link "Search tips" [ref=e40] [cursor=pointer]:
+        - /url: https://help.usajobs.gov/how-to/search
+    - generic [ref=e41]:
+      - generic [ref=e43]:
+        - generic [ref=e44] [cursor=pointer]: Enter a job or keyword to start searching
+        - combobox "Enter a job or keyword to start searching" [ref=e46]
+      - generic [ref=e48]:
+        - generic [ref=e49] [cursor=pointer]: Where do you want to work?
+        - combobox "Where do you want to work?" [ref=e51]
+      - button "Search" [ref=e52] [cursor=pointer]
+  - generic [ref=e53]:
+    - generic [ref=e56]:
+      - heading "Shape America's future" [level=1] [ref=e57]
+      - list [ref=e59]:
+        - listitem [ref=e60]: Save your favorite jobs and searches
+        - listitem [ref=e62]: Upload your resumes and documents
+        - listitem [ref=e64]: Make your resume searchable
+        - listitem [ref=e66]: Apply for jobs in the federal government
+      - generic [ref=e68]:
+        - link "Create profile" [ref=e69] [cursor=pointer]:
+          - /url: /applicant/profile/dashboard/
+        - generic [ref=e70]:
+          - text: or
+          - link "Sign in" [ref=e71] [cursor=pointer]:
+            - /url: /applicant/profile/dashboard/
+    - generic [ref=e72]:
+      - generic [ref=e77]:
+        - generic [ref=e78]:
+          - banner [ref=e79]:
+            - heading "Discover federal jobs with the Career Explorer" [level=2] [ref=e80]
+          - generic [ref=e81]: Tell us what you're interested in and we'll match you with federal jobs.
+        - link "Take the quiz" [ref=e83] [cursor=pointer]:
+          - /url: https://www.usajobs.gov/careerexplorer
+          - text: Take the quiz
+      - generic [ref=e87]:
+        - article [ref=e88]:
+          - heading "Start your career with the federal government." [level=2] [ref=e91]:
+            - button "Start your career with the federal government." [ref=e92] [cursor=pointer]:
+              - generic [ref=e95]: Start your career with the federal government.
+        - article [ref=e96]:
+          - heading "Explore career fields that are hiring now." [level=2] [ref=e99]:
+            - button "Explore career fields that are hiring now." [ref=e100] [cursor=pointer]:
+              - generic [ref=e103]: Explore career fields that are hiring now.
+        - article [ref=e104]:
+          - heading "Learn more about the federal hiring process." [level=2] [ref=e107]:
+            - button "Learn more about the federal hiring process." [ref=e108] [cursor=pointer]:
+              - generic [ref=e111]: Learn more about the federal hiring process.
+      - generic [ref=e113]:
+        - heading "What jobs can you apply for?" [level=2] [ref=e114]
+        - paragraph [ref=e115]: Hiring paths help you understand what jobs you are eligible to apply for and why. You may fall under multiple hiring paths.
+        - generic [ref=e116]:
+          - link "Open to public" [ref=e118] [cursor=pointer]:
+            - /url: https://help.usajobs.gov/working-in-government/unique-hiring-paths/public
+            - generic [ref=e121]: Open to public
+          - link "Students" [ref=e123] [cursor=pointer]:
+            - /url: https://help.usajobs.gov/working-in-government/unique-hiring-paths/students
+            - generic [ref=e126]: Students
+          - link "Federal employees" [ref=e128] [cursor=pointer]:
+            - /url: https://help.usajobs.gov/working-in-government/unique-hiring-paths/federal-employees
+            - generic [ref=e131]: Federal employees
+          - link "Veterans" [ref=e133] [cursor=pointer]:
+            - /url: https://help.usajobs.gov/working-in-government/unique-hiring-paths/veterans
+            - generic [ref=e136]: Veterans
+          - link "Learn about all hiring paths" [ref=e138] [cursor=pointer]:
+            - /url: https://help.usajobs.gov/working-in-government/unique-hiring-paths
+      - generic [ref=e139]:
+        - heading "Explore unique careers with the government" [level=2] [ref=e140]
+        - generic [ref=e141]:
+          - generic [ref=e145]:
+            - generic [ref=e146]:
+              - heading "Start your career today" [level=3] [ref=e148]
+              - generic [ref=e149]: Bring what you know, learn what you don't and do meaningful work that impacts millions from your first day.
+            - link "Join the Talent Network" [ref=e151] [cursor=pointer]:
+              - /url: https://earlycareers.gov/
+          - generic [ref=e155]:
+            - generic [ref=e156]:
+              - heading "The federal government needs attorneys" [level=3] [ref=e158]
+              - generic [ref=e159]: Your legal skills directly impact American citizens and shape the government that serves them.
+            - link "Learn about attorney jobs" [ref=e161] [cursor=pointer]:
+              - /url: https://talent.opm.gov/attorney
+        - link "View more career fields" [ref=e163] [cursor=pointer]:
+          - /url: /explorecareerpaths/
+      - article [ref=e165]:
+        - generic [ref=e166]:
+          - generic [ref=e167]:
+            - generic [ref=e168]:
+              - heading "Events" [level=2] [ref=e169]:
+                - generic [ref=e170]: Events
+              - img "Events"
+            - article [ref=e171]:
+              - heading "May 05, 2026 Joint Base Lewis McChord NAF Hiring Fair (May)" [level=3] [ref=e172]:
+                - generic [ref=e173]: May 05, 2026
+                - link "Joint Base Lewis McChord NAF Hiring Fair (May)" [ref=e175] [cursor=pointer]:
+                  - /url: /event/5523
+              - generic [ref=e176]:
+                - generic [ref=e177]: Dupont, WA
+                - generic [ref=e178]:
+                  - text: Hosted by
+                  - link "US Army Civilian Human Resources Agency" [ref=e179] [cursor=pointer]:
+                    - /url: ""
+                - link "More information about this event - Joint Base Lewis McChord NAF Hiring Fair (May)" [ref=e181] [cursor=pointer]:
+                  - /url: /Event/5523
+                  - text: More information
+          - generic [ref=e182]:
+            - article [ref=e183]:
+              - heading "May 05, 2026 U.S Space Force (USSF) STARCOM Professional Hiring Event" [level=3] [ref=e184]:
+                - generic [ref=e185]: May 05, 2026
+                - link "U.S Space Force (USSF) STARCOM Professional Hiring Event" [ref=e187] [cursor=pointer]:
+                  - /url: /Event/5496
+              - generic [ref=e188]:
+                - generic [ref=e189]: Lompoc, CA
+                - generic [ref=e190]:
+                  - text: Hosted by
+                  - link "Space Training and Readiness Command" [ref=e191] [cursor=pointer]:
+                    - /url: https://www.starcom.spaceforce.mil/STARCOM-Careers/
+                - link "More information about this event - U.S Space Force (USSF) STARCOM Professional Hiring Event" [ref=e193] [cursor=pointer]:
+                  - /url: /Event/5496
+                  - text: More information
+            - article [ref=e194]:
+              - heading "May 14, 2026 U.S Space Force (USSF) STARCOM Professional Hiring Event" [level=3] [ref=e195]:
+                - generic [ref=e196]: May 14, 2026
+                - link "U.S Space Force (USSF) STARCOM Professional Hiring Event" [ref=e198] [cursor=pointer]:
+                  - /url: /Event/5510
+              - generic [ref=e199]:
+                - generic [ref=e200]: Colorado Springs, CO
+                - generic [ref=e201]:
+                  - text: Hosted by
+                  - link "Space Training and Readiness Command" [ref=e202] [cursor=pointer]:
+                    - /url: https://www.starcom.spaceforce.mil/STARCOM-Careers/
+                - link "More information about this event - U.S Space Force (USSF) STARCOM Professional Hiring Event" [ref=e204] [cursor=pointer]:
+                  - /url: /Event/5510
+                  - text: More information
+            - link "View more events" [ref=e206] [cursor=pointer]:
+              - /url: /notification/events/
+    - generic [ref=e208]:
+      - generic [ref=e211]:
+        - link "Help Center (opens in new window)" [ref=e212] [cursor=pointer]:
+          - /url: https://help.usajobs.gov/how-to
+          - text: Help Center
+        - generic [ref=e213]: Learn about how to complete tasks, FAQs, and working in the government.
+      - generic [ref=e216]:
+        - link "Get Started" [ref=e217] [cursor=pointer]:
+          - /url: https://help.usajobs.gov/Get-Started
+        - generic [ref=e218]: Learn how to find the right federal job and apply with USAJOBS.gov tools and resources.
+  - contentinfo [ref=e219]:
+    - button "Return to top" [ref=e222] [cursor=pointer]
+    - generic [ref=e223]:
+      - generic [ref=e224]:
+        - generic [ref=e225]:
+          - img [ref=e226]
+          - paragraph [ref=e227]:
+            - text: USAJOBS is a
+            - link "Opens in a new window United States Office of Personnel Management" [ref=e228] [cursor=pointer]:
+              - /url: https://www.opm.gov
+              - generic [ref=e229]: Opens in a new window
+              - text: United States Office of Personnel Management
+            - text: website.
+        - generic [ref=e230]:
+          - link "(Opens in a new window) OPM on LinkedIn" [ref=e231] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/usajobs
+            - generic [ref=e232]: (Opens in a new window) OPM on LinkedIn
+            - img [ref=e233]
+          - link "(Opens in a new window) OPM YouTube channel" [ref=e235] [cursor=pointer]:
+            - /url: https://www.youtube.com/playlist?list=PLuzWeT0b0ErDyLedfJgutdV1_sf9q-2rZ
+            - generic [ref=e236]: (Opens in a new window) OPM YouTube channel
+            - img [ref=e237]
+      - generic [ref=e239]:
+        - list [ref=e240]:
+          - listitem [ref=e241]:
+            - link "Opens in a new window About USAJOBS" [ref=e242] [cursor=pointer]:
+              - /url: https://help.usajobs.gov/About
+              - generic [ref=e243]: Opens in a new window
+              - text: About USAJOBS
+          - listitem [ref=e244]:
+            - link "Opens in a new window Accessibility" [ref=e245] [cursor=pointer]:
+              - /url: https://help.usajobs.gov/faq/policy/accessibility-policy
+              - generic [ref=e246]: Opens in a new window
+              - text: Accessibility
+          - listitem [ref=e247]:
+            - link "Opens in a new window FOIA" [ref=e248] [cursor=pointer]:
+              - /url: https://www.opm.gov/information-management/freedom-of-information-act/
+              - generic [ref=e249]: Opens in a new window
+              - text: FOIA
+          - listitem [ref=e250]:
+            - link "Opens in a new window Inspector general" [ref=e251] [cursor=pointer]:
+              - /url: https://www.opm.gov/our-inspector-general/
+              - generic [ref=e252]: Opens in a new window
+              - text: Inspector general
+          - listitem [ref=e253]:
+            - link "Opens in a new window No Fear Act Data" [ref=e254] [cursor=pointer]:
+              - /url: https://www.opm.gov/information-management/no-fear-act/
+              - generic [ref=e255]: Opens in a new window
+              - text: No Fear Act Data
+          - listitem [ref=e256]:
+            - link "Opens in a new window Privacy policy" [ref=e257] [cursor=pointer]:
+              - /url: https://help.usajobs.gov/privacy
+              - generic [ref=e258]: Opens in a new window
+              - text: Privacy policy
+          - listitem [ref=e259]:
+            - link "Opens in a new window Reports and publications" [ref=e260] [cursor=pointer]:
+              - /url: https://www.opm.gov/about-us/reports-publications/
+              - generic [ref=e261]: Opens in a new window
+              - text: Reports and publications
+          - listitem [ref=e262]:
+            - link "Opens in a new window Terms and conditions" [ref=e263] [cursor=pointer]:
+              - /url: https://help.usajobs.gov/terms-and-conditions
+              - generic [ref=e264]: Opens in a new window
+              - text: Terms and conditions
+          - listitem [ref=e265]:
+            - link "Opens in a new window USA.gov" [ref=e266] [cursor=pointer]:
+              - /url: http://www.usa.gov/
+              - generic [ref=e267]: Opens in a new window
+              - text: USA.gov
+        - link "Opens in a new window Vote.gov" [ref=e269] [cursor=pointer]:
+          - /url: https://vote.gov/
+          - generic [ref=e270]: Opens in a new window
+          - text: Vote.gov

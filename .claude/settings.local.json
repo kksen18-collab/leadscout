@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(claude-api)",
+      "Bash(uv sync *)",
+      "Bash(uv run *)",
+      "Bash(.venv/Scripts/python.exe -m leadscout)",
+      "Bash(echo \"EXIT: $?\")",
+      "Bash(netstat -ano)",
+      "Bash(tasklist)",
+      "Bash(.venv/Scripts/python.exe -c \"from leadscout.app import main; print\\('import OK'\\)\")",
+      "Bash(.venv/Scripts/python.exe -c ' *)",
+      "Bash(timeout 15 .venv/Scripts/python.exe -c ' *)",
+      "Bash(echo \"exit: $?\")"
+    ]
+  }
+}
